@@ -11,16 +11,16 @@ export async function deleteRoutingAssessment(client, assessmentId, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/assessments/{assessmentId}';
-  path = path.replace('{' + 'assessmentId' + '}', encodeURIComponent(String(assessmentId)));
+  let _path = '/api/v2/routing/assessments/{assessmentId}';
+  _path = _path.replace('{' + 'assessmentId' + '}', encodeURIComponent(String(assessmentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -35,15 +35,15 @@ export async function deleteRoutingDirectroutingbackupSettingsMe(client, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/directroutingbackup/settings/me';
+  const _path = '/api/v2/routing/directroutingbackup/settings/me';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -59,16 +59,16 @@ export async function deleteRoutingEmailDomain(client, domainId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/domains/{domainId}';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/routing/email/domains/{domainId}';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -85,17 +85,17 @@ export async function deleteRoutingEmailDomainRoute(client, domainName, routeId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/domains/{domainName}/routes/{routeId}';
-  path = path.replace('{' + 'domainName' + '}', encodeURIComponent(String(domainName)));
-  path = path.replace('{' + 'routeId' + '}', encodeURIComponent(String(routeId)));
+  let _path = '/api/v2/routing/email/domains/{domainName}/routes/{routeId}';
+  _path = _path.replace('{' + 'domainName' + '}', encodeURIComponent(String(domainName)));
+  _path = _path.replace('{' + 'routeId' + '}', encodeURIComponent(String(routeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -111,16 +111,16 @@ export async function deleteRoutingEmailOutboundDomain(client, domainId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/outbound/domains/{domainId}';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/routing/email/outbound/domains/{domainId}';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -136,16 +136,16 @@ export async function deleteRoutingEmailSettingEmailSettingId(client, emailSetti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/setting/{emailSettingId}';
-  path = path.replace('{' + 'emailSettingId' + '}', encodeURIComponent(String(emailSettingId)));
+  let _path = '/api/v2/routing/email/setting/{emailSettingId}';
+  _path = _path.replace('{' + 'emailSettingId' + '}', encodeURIComponent(String(emailSettingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -161,16 +161,16 @@ export async function deleteRoutingLanguage(client, languageId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/languages/{languageId}';
-  path = path.replace('{' + 'languageId' + '}', encodeURIComponent(String(languageId)));
+  let _path = '/api/v2/routing/languages/{languageId}';
+  _path = _path.replace('{' + 'languageId' + '}', encodeURIComponent(String(languageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -186,16 +186,16 @@ export async function deleteRoutingPredictor(client, predictorId, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/predictors/{predictorId}';
-  path = path.replace('{' + 'predictorId' + '}', encodeURIComponent(String(predictorId)));
+  let _path = '/api/v2/routing/predictors/{predictorId}';
+  _path = _path.replace('{' + 'predictorId' + '}', encodeURIComponent(String(predictorId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -211,16 +211,16 @@ export async function deleteRoutingPredictorsKeyperformanceindicator(client, kpi
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/predictors/keyperformanceindicators/{kpiId}';
-  path = path.replace('{' + 'kpiId' + '}', encodeURIComponent(String(kpiId)));
+  let _path = '/api/v2/routing/predictors/keyperformanceindicators/{kpiId}';
+  _path = _path.replace('{' + 'kpiId' + '}', encodeURIComponent(String(kpiId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -236,19 +236,19 @@ export async function deleteRoutingQueue(client, queueId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceDelete, signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  let _path = '/api/v2/routing/queues/{queueId}';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceDelete !== undefined && forceDelete !== null) {
-    query.set('forceDelete', String(forceDelete));
+    _query.set('forceDelete', String(forceDelete));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -265,17 +265,17 @@ export async function deleteRoutingQueueMember(client, queueId, memberId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}/members/{memberId}';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
-  path = path.replace('{' + 'memberId' + '}', encodeURIComponent(String(memberId)));
+  let _path = '/api/v2/routing/queues/{queueId}/members/{memberId}';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  _path = _path.replace('{' + 'memberId' + '}', encodeURIComponent(String(memberId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -293,17 +293,17 @@ export async function deleteRoutingQueueUser(client, queueId, memberId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}/users/{memberId}';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
-  path = path.replace('{' + 'memberId' + '}', encodeURIComponent(String(memberId)));
+  let _path = '/api/v2/routing/queues/{queueId}/users/{memberId}';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  _path = _path.replace('{' + 'memberId' + '}', encodeURIComponent(String(memberId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -320,17 +320,17 @@ export async function deleteRoutingQueueWrapupcode(client, queueId, codeId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}/wrapupcodes/{codeId}';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
-  path = path.replace('{' + 'codeId' + '}', encodeURIComponent(String(codeId)));
+  let _path = '/api/v2/routing/queues/{queueId}/wrapupcodes/{codeId}';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  _path = _path.replace('{' + 'codeId' + '}', encodeURIComponent(String(codeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -345,15 +345,15 @@ export async function deleteRoutingSettings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/settings';
+  const _path = '/api/v2/routing/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -369,16 +369,16 @@ export async function deleteRoutingSkill(client, skillId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/skills/{skillId}';
-  path = path.replace('{' + 'skillId' + '}', encodeURIComponent(String(skillId)));
+  let _path = '/api/v2/routing/skills/{skillId}';
+  _path = _path.replace('{' + 'skillId' + '}', encodeURIComponent(String(skillId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -394,16 +394,16 @@ export async function deleteRoutingSkillexpression(client, expressionId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/skillexpressions/{expressionId}';
-  path = path.replace('{' + 'expressionId' + '}', encodeURIComponent(String(expressionId)));
+  let _path = '/api/v2/routing/skillexpressions/{expressionId}';
+  _path = _path.replace('{' + 'expressionId' + '}', encodeURIComponent(String(expressionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -418,20 +418,20 @@ export async function deleteRoutingSkillexpressions(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { id, signal } = options || {};
-  const path = '/api/v2/routing/skillexpressions';
+  const _path = '/api/v2/routing/skillexpressions';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -447,16 +447,16 @@ export async function deleteRoutingSkillgroup(client, skillGroupId, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/skillgroups/{skillGroupId}';
-  path = path.replace('{' + 'skillGroupId' + '}', encodeURIComponent(String(skillGroupId)));
+  let _path = '/api/v2/routing/skillgroups/{skillGroupId}';
+  _path = _path.replace('{' + 'skillGroupId' + '}', encodeURIComponent(String(skillGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -472,16 +472,16 @@ export async function deleteRoutingSmsAddress(client, addressId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/sms/addresses/{addressId}';
-  path = path.replace('{' + 'addressId' + '}', encodeURIComponent(String(addressId)));
+  let _path = '/api/v2/routing/sms/addresses/{addressId}';
+  _path = _path.replace('{' + 'addressId' + '}', encodeURIComponent(String(addressId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -497,16 +497,16 @@ export async function deleteRoutingSmsPhonenumber(client, phoneNumberId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/sms/phonenumbers/{phoneNumberId}';
-  path = path.replace('{' + 'phoneNumberId' + '}', encodeURIComponent(String(phoneNumberId)));
+  let _path = '/api/v2/routing/sms/phonenumbers/{phoneNumberId}';
+  _path = _path.replace('{' + 'phoneNumberId' + '}', encodeURIComponent(String(phoneNumberId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -522,16 +522,16 @@ export async function deleteRoutingUserDirectroutingbackupSettings(client, userI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/users/{userId}/directroutingbackup/settings';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/routing/users/{userId}/directroutingbackup/settings';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -547,16 +547,16 @@ export async function deleteRoutingUserUtilization(client, userId, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/users/{userId}/utilization';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/routing/users/{userId}/utilization';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -571,15 +571,15 @@ export async function deleteRoutingUtilization(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/utilization';
+  const _path = '/api/v2/routing/utilization';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -595,19 +595,19 @@ export async function deleteRoutingUtilizationLabel(client, labelId, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceDelete, signal } = options || {};
-  let path = '/api/v2/routing/utilization/labels/{labelId}';
-  path = path.replace('{' + 'labelId' + '}', encodeURIComponent(String(labelId)));
+  let _path = '/api/v2/routing/utilization/labels/{labelId}';
+  _path = _path.replace('{' + 'labelId' + '}', encodeURIComponent(String(labelId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceDelete !== undefined && forceDelete !== null) {
-    query.set('forceDelete', String(forceDelete));
+    _query.set('forceDelete', String(forceDelete));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -623,16 +623,16 @@ export async function deleteRoutingWrapupcode(client, codeId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/wrapupcodes/{codeId}';
-  path = path.replace('{' + 'codeId' + '}', encodeURIComponent(String(codeId)));
+  let _path = '/api/v2/routing/wrapupcodes/{codeId}';
+  _path = _path.replace('{' + 'codeId' + '}', encodeURIComponent(String(codeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -648,16 +648,16 @@ export async function getRoutingAssessment(client, assessmentId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/assessments/{assessmentId}';
-  path = path.replace('{' + 'assessmentId' + '}', encodeURIComponent(String(assessmentId)));
+  let _path = '/api/v2/routing/assessments/{assessmentId}';
+  _path = _path.replace('{' + 'assessmentId' + '}', encodeURIComponent(String(assessmentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -672,32 +672,32 @@ export async function getRoutingAssessments(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, limit, pageSize, queueId, signal } = options || {};
-  const path = '/api/v2/routing/assessments';
+  const _path = '/api/v2/routing/assessments';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (limit !== undefined && limit !== null) {
-    query.set('limit', String(limit));
+    _query.set('limit', String(limit));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (Array.isArray(queueId)) {
     for (const item of queueId) {
-      if (item !== undefined && item !== null) query.append('queueId', String(item));
+      if (item !== undefined && item !== null) _query.append('queueId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -713,16 +713,16 @@ export async function getRoutingAssessmentsJob(client, jobId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/assessments/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/routing/assessments/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -737,20 +737,20 @@ export async function getRoutingAssessmentsJobs(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { divisionId, signal } = options || {};
-  const path = '/api/v2/routing/assessments/jobs';
+  const _path = '/api/v2/routing/assessments/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -765,15 +765,15 @@ export async function getRoutingAvailablemediatypes(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/availablemediatypes';
+  const _path = '/api/v2/routing/availablemediatypes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -788,15 +788,15 @@ export async function getRoutingDirectroutingbackupSettingsMe(client, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/directroutingbackup/settings/me';
+  const _path = '/api/v2/routing/directroutingbackup/settings/me';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -812,19 +812,19 @@ export async function getRoutingEmailDomain(client, domainId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/routing/email/domains/{domainId}';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/routing/email/domains/{domainId}';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -840,16 +840,16 @@ export async function getRoutingEmailDomainDkim(client, domainId, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/domains/{domainId}/dkim';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/routing/email/domains/{domainId}/dkim';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -865,16 +865,16 @@ export async function getRoutingEmailDomainMailfrom(client, domainId, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/domains/{domainId}/mailfrom';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/routing/email/domains/{domainId}/mailfrom';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -891,22 +891,22 @@ export async function getRoutingEmailDomainRoute(client, domainName, routeId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/routing/email/domains/{domainName}/routes/{routeId}';
-  path = path.replace('{' + 'domainName' + '}', encodeURIComponent(String(domainName)));
-  path = path.replace('{' + 'routeId' + '}', encodeURIComponent(String(routeId)));
+  let _path = '/api/v2/routing/email/domains/{domainName}/routes/{routeId}';
+  _path = _path.replace('{' + 'domainName' + '}', encodeURIComponent(String(domainName)));
+  _path = _path.replace('{' + 'routeId' + '}', encodeURIComponent(String(routeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -923,17 +923,17 @@ export async function getRoutingEmailDomainRouteIdentityresolution(client, domai
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/domains/{domainName}/routes/{routeId}/identityresolution';
-  path = path.replace('{' + 'domainName' + '}', encodeURIComponent(String(domainName)));
-  path = path.replace('{' + 'routeId' + '}', encodeURIComponent(String(routeId)));
+  let _path = '/api/v2/routing/email/domains/{domainName}/routes/{routeId}/identityresolution';
+  _path = _path.replace('{' + 'domainName' + '}', encodeURIComponent(String(domainName)));
+  _path = _path.replace('{' + 'routeId' + '}', encodeURIComponent(String(routeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -949,30 +949,30 @@ export async function getRoutingEmailDomainRoutes(client, domainName, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, pattern, expand, signal } = options || {};
-  let path = '/api/v2/routing/email/domains/{domainName}/routes';
-  path = path.replace('{' + 'domainName' + '}', encodeURIComponent(String(domainName)));
+  let _path = '/api/v2/routing/email/domains/{domainName}/routes';
+  _path = _path.replace('{' + 'domainName' + '}', encodeURIComponent(String(domainName)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pattern !== undefined && pattern !== null) {
-    query.set('pattern', String(pattern));
+    _query.set('pattern', String(pattern));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1013,16 +1013,16 @@ export async function getRoutingEmailDomainVerification(client, domainId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/domains/{domainId}/verification';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/routing/email/domains/{domainId}/verification';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1037,30 +1037,30 @@ export async function getRoutingEmailDomains(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, excludeStatus, filter, expand, signal } = options || {};
-  const path = '/api/v2/routing/email/domains';
+  const _path = '/api/v2/routing/email/domains';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (excludeStatus !== undefined && excludeStatus !== null) {
-    query.set('excludeStatus', String(excludeStatus));
+    _query.set('excludeStatus', String(excludeStatus));
   }
   if (filter !== undefined && filter !== null) {
-    query.set('filter', String(filter));
+    _query.set('filter', String(filter));
   }
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1100,19 +1100,19 @@ export async function getRoutingEmailOutboundDomain(client, domainId, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/routing/email/outbound/domains/{domainId}';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/routing/email/outbound/domains/{domainId}';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1128,16 +1128,16 @@ export async function getRoutingEmailOutboundDomainActivation(client, domainId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/outbound/domains/{domainId}/activation';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/routing/email/outbound/domains/{domainId}/activation';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1152,27 +1152,27 @@ export async function getRoutingEmailOutboundDomains(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, filter, expand, signal } = options || {};
-  const path = '/api/v2/routing/email/outbound/domains';
+  const _path = '/api/v2/routing/email/outbound/domains';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (filter !== undefined && filter !== null) {
-    query.set('filter', String(filter));
+    _query.set('filter', String(filter));
   }
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1211,21 +1211,21 @@ export async function getRoutingEmailSetting(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/routing/email/setting';
+  const _path = '/api/v2/routing/email/setting';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1265,16 +1265,16 @@ export async function getRoutingEmailSettingEmailSettingId(client, emailSettingI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/setting/{emailSettingId}';
-  path = path.replace('{' + 'emailSettingId' + '}', encodeURIComponent(String(emailSettingId)));
+  let _path = '/api/v2/routing/email/setting/{emailSettingId}';
+  _path = _path.replace('{' + 'emailSettingId' + '}', encodeURIComponent(String(emailSettingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1289,15 +1289,15 @@ export async function getRoutingEmailSetup(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/email/setup';
+  const _path = '/api/v2/routing/email/setup';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1313,16 +1313,16 @@ export async function getRoutingLanguage(client, languageId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/languages/{languageId}';
-  path = path.replace('{' + 'languageId' + '}', encodeURIComponent(String(languageId)));
+  let _path = '/api/v2/routing/languages/{languageId}';
+  _path = _path.replace('{' + 'languageId' + '}', encodeURIComponent(String(languageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1337,32 +1337,32 @@ export async function getRoutingLanguages(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortOrder, name, id, signal } = options || {};
-  const path = '/api/v2/routing/languages';
+  const _path = '/api/v2/routing/languages';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1402,16 +1402,16 @@ export async function getRoutingMessageRecipient(client, recipientId, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/message/recipients/{recipientId}';
-  path = path.replace('{' + 'recipientId' + '}', encodeURIComponent(String(recipientId)));
+  let _path = '/api/v2/routing/message/recipients/{recipientId}';
+  _path = _path.replace('{' + 'recipientId' + '}', encodeURIComponent(String(recipientId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1426,27 +1426,27 @@ export async function getRoutingMessageRecipients(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { messengerType, name, pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/routing/message/recipients';
+  const _path = '/api/v2/routing/message/recipients';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (messengerType !== undefined && messengerType !== null) {
-    query.set('messengerType', String(messengerType));
+    _query.set('messengerType', String(messengerType));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1486,16 +1486,16 @@ export async function getRoutingPredictor(client, predictorId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/predictors/{predictorId}';
-  path = path.replace('{' + 'predictorId' + '}', encodeURIComponent(String(predictorId)));
+  let _path = '/api/v2/routing/predictors/{predictorId}';
+  _path = _path.replace('{' + 'predictorId' + '}', encodeURIComponent(String(predictorId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1512,17 +1512,17 @@ export async function getRoutingPredictorModelFeatures(client, predictorId, mode
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/predictors/{predictorId}/models/{modelId}/features';
-  path = path.replace('{' + 'predictorId' + '}', encodeURIComponent(String(predictorId)));
-  path = path.replace('{' + 'modelId' + '}', encodeURIComponent(String(modelId)));
+  let _path = '/api/v2/routing/predictors/{predictorId}/models/{modelId}/features';
+  _path = _path.replace('{' + 'predictorId' + '}', encodeURIComponent(String(predictorId)));
+  _path = _path.replace('{' + 'modelId' + '}', encodeURIComponent(String(modelId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1538,16 +1538,16 @@ export async function getRoutingPredictorModels(client, predictorId, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/predictors/{predictorId}/models';
-  path = path.replace('{' + 'predictorId' + '}', encodeURIComponent(String(predictorId)));
+  let _path = '/api/v2/routing/predictors/{predictorId}/models';
+  _path = _path.replace('{' + 'predictorId' + '}', encodeURIComponent(String(predictorId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1562,38 +1562,38 @@ export async function getRoutingPredictors(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, limit, pageSize, queueId, kpiId, state, signal } = options || {};
-  const path = '/api/v2/routing/predictors';
+  const _path = '/api/v2/routing/predictors';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (limit !== undefined && limit !== null) {
-    query.set('limit', String(limit));
+    _query.set('limit', String(limit));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (Array.isArray(queueId)) {
     for (const item of queueId) {
-      if (item !== undefined && item !== null) query.append('queueId', String(item));
+      if (item !== undefined && item !== null) _query.append('queueId', String(item));
     }
   }
   if (kpiId !== undefined && kpiId !== null) {
-    query.set('kpiId', String(kpiId));
+    _query.set('kpiId', String(kpiId));
   }
   if (state !== undefined && state !== null) {
-    query.set('state', String(state));
+    _query.set('state', String(state));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1609,21 +1609,21 @@ export async function getRoutingPredictorsKeyperformanceindicator(client, kpiId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/routing/predictors/keyperformanceindicators/{kpiId}';
-  path = path.replace('{' + 'kpiId' + '}', encodeURIComponent(String(kpiId)));
+  let _path = '/api/v2/routing/predictors/keyperformanceindicators/{kpiId}';
+  _path = _path.replace('{' + 'kpiId' + '}', encodeURIComponent(String(kpiId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1638,23 +1638,23 @@ export async function getRoutingPredictorsKeyperformanceindicators(client, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { kpiGroup, expand, signal } = options || {};
-  const path = '/api/v2/routing/predictors/keyperformanceindicators';
+  const _path = '/api/v2/routing/predictors/keyperformanceindicators';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (kpiGroup !== undefined && kpiGroup !== null) {
-    query.set('kpiGroup', String(kpiGroup));
+    _query.set('kpiGroup', String(kpiGroup));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1669,15 +1669,15 @@ export async function getRoutingPredictorsKeyperformanceindicatortypes(client, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/predictors/keyperformanceindicatortypes';
+  const _path = '/api/v2/routing/predictors/keyperformanceindicatortypes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1693,24 +1693,24 @@ export async function getRoutingQueue(client, queueId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, forceMemberRecount, signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  let _path = '/api/v2/routing/queues/{queueId}';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (forceMemberRecount !== undefined && forceMemberRecount !== null) {
-    query.set('forceMemberRecount', String(forceMemberRecount));
+    _query.set('forceMemberRecount', String(forceMemberRecount));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1726,27 +1726,27 @@ export async function getRoutingQueueAssistant(client, queueId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, languageVariation, fallbackToPrimaryAssistant, signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}/assistant';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  let _path = '/api/v2/routing/queues/{queueId}/assistant';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (languageVariation !== undefined && languageVariation !== null) {
-    query.set('languageVariation', String(languageVariation));
+    _query.set('languageVariation', String(languageVariation));
   }
   if (fallbackToPrimaryAssistant !== undefined && fallbackToPrimaryAssistant !== null) {
-    query.set('fallbackToPrimaryAssistant', String(fallbackToPrimaryAssistant));
+    _query.set('fallbackToPrimaryAssistant', String(fallbackToPrimaryAssistant));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1763,17 +1763,17 @@ export async function getRoutingQueueComparisonperiod(client, queueId, compariso
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}/comparisonperiods/{comparisonPeriodId}';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
-  path = path.replace('{' + 'comparisonPeriodId' + '}', encodeURIComponent(String(comparisonPeriodId)));
+  let _path = '/api/v2/routing/queues/{queueId}/comparisonperiods/{comparisonPeriodId}';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  _path = _path.replace('{' + 'comparisonPeriodId' + '}', encodeURIComponent(String(comparisonPeriodId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1789,16 +1789,16 @@ export async function getRoutingQueueComparisonperiods(client, queueId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}/comparisonperiods';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  let _path = '/api/v2/routing/queues/{queueId}/comparisonperiods';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1814,19 +1814,19 @@ export async function getRoutingQueueEstimatedwaittime(client, queueId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { conversationId, signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}/estimatedwaittime';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  let _path = '/api/v2/routing/queues/{queueId}/estimatedwaittime';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (conversationId !== undefined && conversationId !== null) {
-    query.set('conversationId', String(conversationId));
+    _query.set('conversationId', String(conversationId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1842,16 +1842,16 @@ export async function getRoutingQueueIdentityresolution(client, queueId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}/identityresolution';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  let _path = '/api/v2/routing/queues/{queueId}/identityresolution';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1868,20 +1868,20 @@ export async function getRoutingQueueMediatypeEstimatedwaittime(client, queueId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { labelId, signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}/mediatypes/{mediaType}/estimatedwaittime';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
-  path = path.replace('{' + 'mediaType' + '}', encodeURIComponent(String(mediaType)));
+  let _path = '/api/v2/routing/queues/{queueId}/mediatypes/{mediaType}/estimatedwaittime';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  _path = _path.replace('{' + 'mediaType' + '}', encodeURIComponent(String(mediaType)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (labelId !== undefined && labelId !== null) {
-    query.set('labelId', String(labelId));
+    _query.set('labelId', String(labelId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1897,64 +1897,64 @@ export async function getRoutingQueueMembers(client, queueId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortOrder, expand, name, profileSkills, skills, languages, routingStatus, presence, memberBy, joined, signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}/members';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  let _path = '/api/v2/routing/queues/{queueId}/members';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(profileSkills)) {
     for (const item of profileSkills) {
-      if (item !== undefined && item !== null) query.append('profileSkills', String(item));
+      if (item !== undefined && item !== null) _query.append('profileSkills', String(item));
     }
   }
   if (Array.isArray(skills)) {
     for (const item of skills) {
-      if (item !== undefined && item !== null) query.append('skills', String(item));
+      if (item !== undefined && item !== null) _query.append('skills', String(item));
     }
   }
   if (Array.isArray(languages)) {
     for (const item of languages) {
-      if (item !== undefined && item !== null) query.append('languages', String(item));
+      if (item !== undefined && item !== null) _query.append('languages', String(item));
     }
   }
   if (Array.isArray(routingStatus)) {
     for (const item of routingStatus) {
-      if (item !== undefined && item !== null) query.append('routingStatus', String(item));
+      if (item !== undefined && item !== null) _query.append('routingStatus', String(item));
     }
   }
   if (Array.isArray(presence)) {
     for (const item of presence) {
-      if (item !== undefined && item !== null) query.append('presence', String(item));
+      if (item !== undefined && item !== null) _query.append('presence', String(item));
     }
   }
   if (memberBy !== undefined && memberBy !== null) {
-    query.set('memberBy', String(memberBy));
+    _query.set('memberBy', String(memberBy));
   }
   if (joined !== undefined && joined !== null) {
-    query.set('joined', String(joined));
+    _query.set('joined', String(joined));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1971,61 +1971,61 @@ export async function getRoutingQueueUsers(client, queueId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortOrder, expand, joined, name, profileSkills, skills, languages, routingStatus, presence, signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}/users';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  let _path = '/api/v2/routing/queues/{queueId}/users';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (joined !== undefined && joined !== null) {
-    query.set('joined', String(joined));
+    _query.set('joined', String(joined));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(profileSkills)) {
     for (const item of profileSkills) {
-      if (item !== undefined && item !== null) query.append('profileSkills', String(item));
+      if (item !== undefined && item !== null) _query.append('profileSkills', String(item));
     }
   }
   if (Array.isArray(skills)) {
     for (const item of skills) {
-      if (item !== undefined && item !== null) query.append('skills', String(item));
+      if (item !== undefined && item !== null) _query.append('skills', String(item));
     }
   }
   if (Array.isArray(languages)) {
     for (const item of languages) {
-      if (item !== undefined && item !== null) query.append('languages', String(item));
+      if (item !== undefined && item !== null) _query.append('languages', String(item));
     }
   }
   if (Array.isArray(routingStatus)) {
     for (const item of routingStatus) {
-      if (item !== undefined && item !== null) query.append('routingStatus', String(item));
+      if (item !== undefined && item !== null) _query.append('routingStatus', String(item));
     }
   }
   if (Array.isArray(presence)) {
     for (const item of presence) {
-      if (item !== undefined && item !== null) query.append('presence', String(item));
+      if (item !== undefined && item !== null) _query.append('presence', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2066,25 +2066,25 @@ export async function getRoutingQueueWrapupcodes(client, queueId, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, name, signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}/wrapupcodes';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  let _path = '/api/v2/routing/queues/{queueId}/wrapupcodes';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2124,53 +2124,53 @@ export async function getRoutingQueues(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortOrder, name, id, divisionId, peerId, cannedResponseLibraryId, hasPeer, expand, signal } = options || {};
-  const path = '/api/v2/routing/queues';
+  const _path = '/api/v2/routing/queues';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
   if (Array.isArray(peerId)) {
     for (const item of peerId) {
-      if (item !== undefined && item !== null) query.append('peerId', String(item));
+      if (item !== undefined && item !== null) _query.append('peerId', String(item));
     }
   }
   if (cannedResponseLibraryId !== undefined && cannedResponseLibraryId !== null) {
-    query.set('cannedResponseLibraryId', String(cannedResponseLibraryId));
+    _query.set('cannedResponseLibraryId', String(cannedResponseLibraryId));
   }
   if (hasPeer !== undefined && hasPeer !== null) {
-    query.set('hasPeer', String(hasPeer));
+    _query.set('hasPeer', String(hasPeer));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2209,40 +2209,40 @@ export async function getRoutingQueuesDivisionviews(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, sortOrder, name, id, divisionId, signal } = options || {};
-  const path = '/api/v2/routing/queues/divisionviews';
+  const _path = '/api/v2/routing/queues/divisionviews';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2281,24 +2281,24 @@ export async function getRoutingQueuesDivisionviewsAll(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortOrder, signal } = options || {};
-  const path = '/api/v2/routing/queues/divisionviews/all';
+  const _path = '/api/v2/routing/queues/divisionviews/all';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2337,27 +2337,27 @@ export async function getRoutingQueuesMe(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, joined, sortOrder, signal } = options || {};
-  const path = '/api/v2/routing/queues/me';
+  const _path = '/api/v2/routing/queues/me';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (joined !== undefined && joined !== null) {
-    query.set('joined', String(joined));
+    _query.set('joined', String(joined));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2396,15 +2396,15 @@ export async function getRoutingSettings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/settings';
+  const _path = '/api/v2/routing/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2419,15 +2419,15 @@ export async function getRoutingSettingsContactcenter(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/settings/contactcenter';
+  const _path = '/api/v2/routing/settings/contactcenter';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2442,15 +2442,15 @@ export async function getRoutingSettingsTranscription(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/settings/transcription';
+  const _path = '/api/v2/routing/settings/transcription';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2466,16 +2466,16 @@ export async function getRoutingSkill(client, skillId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/skills/{skillId}';
-  path = path.replace('{' + 'skillId' + '}', encodeURIComponent(String(skillId)));
+  let _path = '/api/v2/routing/skills/{skillId}';
+  _path = _path.replace('{' + 'skillId' + '}', encodeURIComponent(String(skillId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2491,22 +2491,22 @@ export async function getRoutingSkillexpression(client, expressionId, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeArchived, format, signal } = options || {};
-  let path = '/api/v2/routing/skillexpressions/{expressionId}';
-  path = path.replace('{' + 'expressionId' + '}', encodeURIComponent(String(expressionId)));
+  let _path = '/api/v2/routing/skillexpressions/{expressionId}';
+  _path = _path.replace('{' + 'expressionId' + '}', encodeURIComponent(String(expressionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeArchived !== undefined && includeArchived !== null) {
-    query.set('includeArchived', String(includeArchived));
+    _query.set('includeArchived', String(includeArchived));
   }
   if (format !== undefined && format !== null) {
-    query.set('format', String(format));
+    _query.set('format', String(format));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2521,26 +2521,26 @@ export async function getRoutingSkillexpressions(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { format, includeArchived, id, signal } = options || {};
-  const path = '/api/v2/routing/skillexpressions';
+  const _path = '/api/v2/routing/skillexpressions';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (format !== undefined && format !== null) {
-    query.set('format', String(format));
+    _query.set('format', String(format));
   }
   if (includeArchived !== undefined && includeArchived !== null) {
-    query.set('includeArchived', String(includeArchived));
+    _query.set('includeArchived', String(includeArchived));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2556,22 +2556,22 @@ export async function getRoutingSkillexpressionsQueueQueueId(client, queueId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { format, includeArchived, signal } = options || {};
-  let path = '/api/v2/routing/skillexpressions/queue/{queueId}';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  let _path = '/api/v2/routing/skillexpressions/queue/{queueId}';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (format !== undefined && format !== null) {
-    query.set('format', String(format));
+    _query.set('format', String(format));
   }
   if (includeArchived !== undefined && includeArchived !== null) {
-    query.set('includeArchived', String(includeArchived));
+    _query.set('includeArchived', String(includeArchived));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2587,16 +2587,16 @@ export async function getRoutingSkillgroup(client, skillGroupId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/skillgroups/{skillGroupId}';
-  path = path.replace('{' + 'skillGroupId' + '}', encodeURIComponent(String(skillGroupId)));
+  let _path = '/api/v2/routing/skillgroups/{skillGroupId}';
+  _path = _path.replace('{' + 'skillGroupId' + '}', encodeURIComponent(String(skillGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2612,28 +2612,28 @@ export async function getRoutingSkillgroupMembers(client, skillGroupId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, after, before, expand, signal } = options || {};
-  let path = '/api/v2/routing/skillgroups/{skillGroupId}/members';
-  path = path.replace('{' + 'skillGroupId' + '}', encodeURIComponent(String(skillGroupId)));
+  let _path = '/api/v2/routing/skillgroups/{skillGroupId}/members';
+  _path = _path.replace('{' + 'skillGroupId' + '}', encodeURIComponent(String(skillGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2649,19 +2649,19 @@ export async function getRoutingSkillgroupMembersDivisions(client, skillGroupId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/routing/skillgroups/{skillGroupId}/members/divisions';
-  path = path.replace('{' + 'skillGroupId' + '}', encodeURIComponent(String(skillGroupId)));
+  let _path = '/api/v2/routing/skillgroups/{skillGroupId}/members/divisions';
+  _path = _path.replace('{' + 'skillGroupId' + '}', encodeURIComponent(String(skillGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2676,27 +2676,27 @@ export async function getRoutingSkillgroups(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, name, after, before, signal } = options || {};
-  const path = '/api/v2/routing/skillgroups';
+  const _path = '/api/v2/routing/skillgroups';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2711,29 +2711,29 @@ export async function getRoutingSkills(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, name, id, signal } = options || {};
-  const path = '/api/v2/routing/skills';
+  const _path = '/api/v2/routing/skills';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2773,16 +2773,16 @@ export async function getRoutingSmsAddress(client, addressId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/sms/addresses/{addressId}';
-  path = path.replace('{' + 'addressId' + '}', encodeURIComponent(String(addressId)));
+  let _path = '/api/v2/routing/sms/addresses/{addressId}';
+  _path = _path.replace('{' + 'addressId' + '}', encodeURIComponent(String(addressId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2797,21 +2797,21 @@ export async function getRoutingSmsAddresses(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/routing/sms/addresses';
+  const _path = '/api/v2/routing/sms/addresses';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2854,36 +2854,36 @@ export async function getRoutingSmsAvailablephonenumbers(client, countryCode, ph
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { region, city, areaCode, pattern, addressRequirement, signal } = options || {};
-  const path = '/api/v2/routing/sms/availablephonenumbers';
+  const _path = '/api/v2/routing/sms/availablephonenumbers';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (countryCode !== undefined && countryCode !== null) {
-    query.set('countryCode', String(countryCode));
+    _query.set('countryCode', String(countryCode));
   }
   if (phoneNumberType !== undefined && phoneNumberType !== null) {
-    query.set('phoneNumberType', String(phoneNumberType));
+    _query.set('phoneNumberType', String(phoneNumberType));
   }
   if (region !== undefined && region !== null) {
-    query.set('region', String(region));
+    _query.set('region', String(region));
   }
   if (city !== undefined && city !== null) {
-    query.set('city', String(city));
+    _query.set('city', String(city));
   }
   if (areaCode !== undefined && areaCode !== null) {
-    query.set('areaCode', String(areaCode));
+    _query.set('areaCode', String(areaCode));
   }
   if (pattern !== undefined && pattern !== null) {
-    query.set('pattern', String(pattern));
+    _query.set('pattern', String(pattern));
   }
   if (addressRequirement !== undefined && addressRequirement !== null) {
-    query.set('addressRequirement', String(addressRequirement));
+    _query.set('addressRequirement', String(addressRequirement));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2899,16 +2899,16 @@ export async function getRoutingSmsIdentityresolutionPhonenumber(client, address
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/sms/identityresolution/phonenumbers/{addressId}';
-  path = path.replace('{' + 'addressId' + '}', encodeURIComponent(String(addressId)));
+  let _path = '/api/v2/routing/sms/identityresolution/phonenumbers/{addressId}';
+  _path = _path.replace('{' + 'addressId' + '}', encodeURIComponent(String(addressId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2926,19 +2926,19 @@ export async function getRoutingSmsPhonenumber(client, phoneNumberId, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/routing/sms/phonenumbers/{phoneNumberId}';
-  path = path.replace('{' + 'phoneNumberId' + '}', encodeURIComponent(String(phoneNumberId)));
+  let _path = '/api/v2/routing/sms/phonenumbers/{phoneNumberId}';
+  _path = _path.replace('{' + 'phoneNumberId' + '}', encodeURIComponent(String(phoneNumberId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2955,59 +2955,59 @@ export async function getRoutingSmsPhonenumbers(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { phoneNumber, phoneNumberType, phoneNumberStatus, countryCode, pageSize, pageNumber, sortBy, sortOrder, language, integrationId, supportedContentId, expand, signal } = options || {};
-  const path = '/api/v2/routing/sms/phonenumbers';
+  const _path = '/api/v2/routing/sms/phonenumbers';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (phoneNumber !== undefined && phoneNumber !== null) {
-    query.set('phoneNumber', String(phoneNumber));
+    _query.set('phoneNumber', String(phoneNumber));
   }
   if (Array.isArray(phoneNumberType)) {
     for (const item of phoneNumberType) {
-      if (item !== undefined && item !== null) query.append('phoneNumberType', String(item));
+      if (item !== undefined && item !== null) _query.append('phoneNumberType', String(item));
     }
   }
   if (Array.isArray(phoneNumberStatus)) {
     for (const item of phoneNumberStatus) {
-      if (item !== undefined && item !== null) query.append('phoneNumberStatus', String(item));
+      if (item !== undefined && item !== null) _query.append('phoneNumberStatus', String(item));
     }
   }
   if (Array.isArray(countryCode)) {
     for (const item of countryCode) {
-      if (item !== undefined && item !== null) query.append('countryCode', String(item));
+      if (item !== undefined && item !== null) _query.append('countryCode', String(item));
     }
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (language !== undefined && language !== null) {
-    query.set('language', String(language));
+    _query.set('language', String(language));
   }
   if (integrationId !== undefined && integrationId !== null) {
-    query.set('integration.id', String(integrationId));
+    _query.set('integration.id', String(integrationId));
   }
   if (supportedContentId !== undefined && supportedContentId !== null) {
-    query.set('supportedContent.id', String(supportedContentId));
+    _query.set('supportedContent.id', String(supportedContentId));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3047,16 +3047,16 @@ export async function getRoutingUserDirectroutingbackupSettings(client, userId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/users/{userId}/directroutingbackup/settings';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/routing/users/{userId}/directroutingbackup/settings';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3072,16 +3072,16 @@ export async function getRoutingUserUtilization(client, userId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/users/{userId}/utilization';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/routing/users/{userId}/utilization';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3096,15 +3096,15 @@ export async function getRoutingUtilization(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/utilization';
+  const _path = '/api/v2/routing/utilization';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3120,16 +3120,16 @@ export async function getRoutingUtilizationLabel(client, labelId, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/utilization/labels/{labelId}';
-  path = path.replace('{' + 'labelId' + '}', encodeURIComponent(String(labelId)));
+  let _path = '/api/v2/routing/utilization/labels/{labelId}';
+  _path = _path.replace('{' + 'labelId' + '}', encodeURIComponent(String(labelId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3145,16 +3145,16 @@ export async function getRoutingUtilizationLabelAgents(client, labelId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/utilization/labels/{labelId}/agents';
-  path = path.replace('{' + 'labelId' + '}', encodeURIComponent(String(labelId)));
+  let _path = '/api/v2/routing/utilization/labels/{labelId}/agents';
+  _path = _path.replace('{' + 'labelId' + '}', encodeURIComponent(String(labelId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3169,27 +3169,27 @@ export async function getRoutingUtilizationLabels(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortOrder, name, signal } = options || {};
-  const path = '/api/v2/routing/utilization/labels';
+  const _path = '/api/v2/routing/utilization/labels';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3229,16 +3229,16 @@ export async function getRoutingWrapupcode(client, codeId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/wrapupcodes/{codeId}';
-  path = path.replace('{' + 'codeId' + '}', encodeURIComponent(String(codeId)));
+  let _path = '/api/v2/routing/wrapupcodes/{codeId}';
+  _path = _path.replace('{' + 'codeId' + '}', encodeURIComponent(String(codeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3253,40 +3253,40 @@ export async function getRoutingWrapupcodes(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, sortOrder, name, id, divisionId, signal } = options || {};
-  const path = '/api/v2/routing/wrapupcodes';
+  const _path = '/api/v2/routing/wrapupcodes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3326,16 +3326,16 @@ export async function getRoutingWrapupcodesDivisionview(client, codeId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/wrapupcodes/divisionviews/{codeId}';
-  path = path.replace('{' + 'codeId' + '}', encodeURIComponent(String(codeId)));
+  let _path = '/api/v2/routing/wrapupcodes/divisionviews/{codeId}';
+  _path = _path.replace('{' + 'codeId' + '}', encodeURIComponent(String(codeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3352,37 +3352,37 @@ export async function getRoutingWrapupcodesDivisionviews(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, name, id, divisionId, includeState, signal } = options || {};
-  const path = '/api/v2/routing/wrapupcodes/divisionviews';
+  const _path = '/api/v2/routing/wrapupcodes/divisionviews';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
   if (includeState !== undefined && includeState !== null) {
-    query.set('includeState', String(includeState));
+    _query.set('includeState', String(includeState));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3422,30 +3422,30 @@ export async function getUserQueues(client, userId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, joined, divisionId, signal } = options || {};
-  let path = '/api/v2/users/{userId}/queues';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/users/{userId}/queues';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (joined !== undefined && joined !== null) {
-    query.set('joined', String(joined));
+    _query.set('joined', String(joined));
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3486,25 +3486,25 @@ export async function getUserSkillgroups(client, userId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, after, before, signal } = options || {};
-  let path = '/api/v2/users/{userId}/skillgroups';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/users/{userId}/skillgroups';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3523,16 +3523,16 @@ export async function patchRoutingConversation(client, conversationId, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/conversations/{conversationId}';
-  path = path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
+  let _path = '/api/v2/routing/conversations/{conversationId}';
+  _path = _path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3550,16 +3550,16 @@ export async function patchRoutingEmailDomain(client, domainId, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/domains/{domainId}';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/routing/email/domains/{domainId}';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3577,16 +3577,16 @@ export async function patchRoutingEmailDomainValidate(client, domainId, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/domains/{domainId}/validate';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/routing/email/domains/{domainId}/validate';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3604,16 +3604,16 @@ export async function patchRoutingEmailOutboundDomain(client, domainId, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/outbound/domains/{domainId}';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/routing/email/outbound/domains/{domainId}';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3631,16 +3631,16 @@ export async function patchRoutingEmailSettingEmailSettingId(client, emailSettin
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/setting/{emailSettingId}';
-  path = path.replace('{' + 'emailSettingId' + '}', encodeURIComponent(String(emailSettingId)));
+  let _path = '/api/v2/routing/email/setting/{emailSettingId}';
+  _path = _path.replace('{' + 'emailSettingId' + '}', encodeURIComponent(String(emailSettingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3658,16 +3658,16 @@ export async function patchRoutingPredictor(client, predictorId, body, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/predictors/{predictorId}';
-  path = path.replace('{' + 'predictorId' + '}', encodeURIComponent(String(predictorId)));
+  let _path = '/api/v2/routing/predictors/{predictorId}';
+  _path = _path.replace('{' + 'predictorId' + '}', encodeURIComponent(String(predictorId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3685,16 +3685,16 @@ export async function patchRoutingPredictorsKeyperformanceindicator(client, kpiI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/predictors/keyperformanceindicators/{kpiId}';
-  path = path.replace('{' + 'kpiId' + '}', encodeURIComponent(String(kpiId)));
+  let _path = '/api/v2/routing/predictors/keyperformanceindicators/{kpiId}';
+  _path = _path.replace('{' + 'kpiId' + '}', encodeURIComponent(String(kpiId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3713,17 +3713,17 @@ export async function patchRoutingQueueMember(client, queueId, memberId, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}/members/{memberId}';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
-  path = path.replace('{' + 'memberId' + '}', encodeURIComponent(String(memberId)));
+  let _path = '/api/v2/routing/queues/{queueId}/members/{memberId}';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  _path = _path.replace('{' + 'memberId' + '}', encodeURIComponent(String(memberId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3743,16 +3743,16 @@ export async function patchRoutingQueueMembers(client, queueId, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}/members';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  let _path = '/api/v2/routing/queues/{queueId}/members';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3772,17 +3772,17 @@ export async function patchRoutingQueueUser(client, queueId, memberId, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}/users/{memberId}';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
-  path = path.replace('{' + 'memberId' + '}', encodeURIComponent(String(memberId)));
+  let _path = '/api/v2/routing/queues/{queueId}/users/{memberId}';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  _path = _path.replace('{' + 'memberId' + '}', encodeURIComponent(String(memberId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3801,16 +3801,16 @@ export async function patchRoutingQueueUsers(client, queueId, body, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}/users';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  let _path = '/api/v2/routing/queues/{queueId}/users';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3827,15 +3827,15 @@ export async function patchRoutingSettingsContactcenter(client, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/settings/contactcenter';
+  const _path = '/api/v2/routing/settings/contactcenter';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3852,15 +3852,15 @@ export async function patchRoutingSettingsTranscription(client, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/settings/transcription';
+  const _path = '/api/v2/routing/settings/transcription';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3878,16 +3878,16 @@ export async function patchRoutingSkill(client, skillId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/skills/{skillId}';
-  path = path.replace('{' + 'skillId' + '}', encodeURIComponent(String(skillId)));
+  let _path = '/api/v2/routing/skills/{skillId}';
+  _path = _path.replace('{' + 'skillId' + '}', encodeURIComponent(String(skillId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3905,16 +3905,16 @@ export async function patchRoutingSkillgroup(client, skillGroupId, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/skillgroups/{skillGroupId}';
-  path = path.replace('{' + 'skillGroupId' + '}', encodeURIComponent(String(skillGroupId)));
+  let _path = '/api/v2/routing/skillgroups/{skillGroupId}';
+  _path = _path.replace('{' + 'skillGroupId' + '}', encodeURIComponent(String(skillGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3934,16 +3934,16 @@ export async function patchRoutingSmsPhonenumber(client, phoneNumberId, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/sms/phonenumbers/{phoneNumberId}';
-  path = path.replace('{' + 'phoneNumberId' + '}', encodeURIComponent(String(phoneNumberId)));
+  let _path = '/api/v2/routing/sms/phonenumbers/{phoneNumberId}';
+  _path = _path.replace('{' + 'phoneNumberId' + '}', encodeURIComponent(String(phoneNumberId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3962,17 +3962,17 @@ export async function patchUserQueue(client, queueId, userId, body, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/users/{userId}/queues/{queueId}';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/users/{userId}/queues/{queueId}';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3992,21 +3992,21 @@ export async function patchUserQueues(client, userId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { divisionId, signal } = options || {};
-  let path = '/api/v2/users/{userId}/queues';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/users/{userId}/queues';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4023,15 +4023,15 @@ export async function postRoutingAssessments(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/assessments';
+  const _path = '/api/v2/routing/assessments';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4050,15 +4050,15 @@ export async function postRoutingAssessmentsJobs(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/assessments/jobs';
+  const _path = '/api/v2/routing/assessments/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4075,16 +4075,16 @@ export async function postRoutingEmailDomainDkim(client, domainId, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/domains/{domainId}/dkim';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/routing/email/domains/{domainId}/dkim';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4101,16 +4101,16 @@ export async function postRoutingEmailDomainMailfrom(client, domainId, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/domains/{domainId}/mailfrom';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/routing/email/domains/{domainId}/mailfrom';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4128,16 +4128,16 @@ export async function postRoutingEmailDomainRoutes(client, domainName, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/domains/{domainName}/routes';
-  path = path.replace('{' + 'domainName' + '}', encodeURIComponent(String(domainName)));
+  let _path = '/api/v2/routing/email/domains/{domainName}/routes';
+  _path = _path.replace('{' + 'domainName' + '}', encodeURIComponent(String(domainName)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4157,16 +4157,16 @@ export async function postRoutingEmailDomainTestconnection(client, domainId, bod
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/domains/{domainId}/testconnection';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/routing/email/domains/{domainId}/testconnection';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4183,16 +4183,16 @@ export async function postRoutingEmailDomainVerification(client, domainId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/domains/{domainId}/verification';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/routing/email/domains/{domainId}/verification';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4208,15 +4208,15 @@ export async function postRoutingEmailDomains(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/email/domains';
+  const _path = '/api/v2/routing/email/domains';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4236,16 +4236,16 @@ export async function postRoutingEmailOutboundDomainTestconnection(client, domai
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/outbound/domains/{domainId}/testconnection';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/routing/email/outbound/domains/{domainId}/testconnection';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4262,15 +4262,15 @@ export async function postRoutingEmailOutboundDomains(client, body, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/email/outbound/domains';
+  const _path = '/api/v2/routing/email/outbound/domains';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4287,15 +4287,15 @@ export async function postRoutingEmailOutboundDomainsSimulated(client, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/email/outbound/domains/simulated';
+  const _path = '/api/v2/routing/email/outbound/domains/simulated';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4312,15 +4312,15 @@ export async function postRoutingEmailSetting(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/email/setting';
+  const _path = '/api/v2/routing/email/setting';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4337,15 +4337,15 @@ export async function postRoutingLanguages(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/languages';
+  const _path = '/api/v2/routing/languages';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4362,15 +4362,15 @@ export async function postRoutingPredictors(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/predictors';
+  const _path = '/api/v2/routing/predictors';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4387,15 +4387,15 @@ export async function postRoutingPredictorsKeyperformanceindicators(client, body
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/predictors/keyperformanceindicators';
+  const _path = '/api/v2/routing/predictors/keyperformanceindicators';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4413,19 +4413,19 @@ export async function postRoutingQueueMembers(client, queueId, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { deleteParam, signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}/members';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  let _path = '/api/v2/routing/queues/{queueId}/members';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (deleteParam !== undefined && deleteParam !== null) {
-    query.set('delete', String(deleteParam));
+    _query.set('delete', String(deleteParam));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4444,19 +4444,19 @@ export async function postRoutingQueueUsers(client, queueId, body, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { deleteParam, signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}/users';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  let _path = '/api/v2/routing/queues/{queueId}/users';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (deleteParam !== undefined && deleteParam !== null) {
-    query.set('delete', String(deleteParam));
+    _query.set('delete', String(deleteParam));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4474,16 +4474,16 @@ export async function postRoutingQueueWrapupcodes(client, queueId, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}/wrapupcodes';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  let _path = '/api/v2/routing/queues/{queueId}/wrapupcodes';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4500,15 +4500,15 @@ export async function postRoutingQueues(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/queues';
+  const _path = '/api/v2/routing/queues';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4525,15 +4525,15 @@ export async function postRoutingSkillexpressionsValidate(client, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/skillexpressions/validate';
+  const _path = '/api/v2/routing/skillexpressions/validate';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4551,16 +4551,16 @@ export async function postRoutingSkillgroupMembersDivisions(client, skillGroupId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/skillgroups/{skillGroupId}/members/divisions';
-  path = path.replace('{' + 'skillGroupId' + '}', encodeURIComponent(String(skillGroupId)));
+  let _path = '/api/v2/routing/skillgroups/{skillGroupId}/members/divisions';
+  _path = _path.replace('{' + 'skillGroupId' + '}', encodeURIComponent(String(skillGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4577,15 +4577,15 @@ export async function postRoutingSkillgroups(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/skillgroups';
+  const _path = '/api/v2/routing/skillgroups';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4602,15 +4602,15 @@ export async function postRoutingSkills(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/skills';
+  const _path = '/api/v2/routing/skills';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4627,15 +4627,15 @@ export async function postRoutingSmsAddresses(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/sms/addresses';
+  const _path = '/api/v2/routing/sms/addresses';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4654,15 +4654,15 @@ export async function postRoutingSmsPhonenumbers(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/sms/phonenumbers';
+  const _path = '/api/v2/routing/sms/phonenumbers';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4679,15 +4679,15 @@ export async function postRoutingSmsPhonenumbersImport(client, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/sms/phonenumbers/import';
+  const _path = '/api/v2/routing/sms/phonenumbers/import';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4704,15 +4704,15 @@ export async function postRoutingUtilizationLabels(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/utilization/labels';
+  const _path = '/api/v2/routing/utilization/labels';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4729,15 +4729,15 @@ export async function postRoutingWrapupcodes(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/wrapupcodes';
+  const _path = '/api/v2/routing/wrapupcodes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4754,15 +4754,15 @@ export async function putRoutingDirectroutingbackupSettingsMe(client, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/directroutingbackup/settings/me';
+  const _path = '/api/v2/routing/directroutingbackup/settings/me';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4781,17 +4781,17 @@ export async function putRoutingEmailDomainRoute(client, domainName, routeId, bo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/domains/{domainName}/routes/{routeId}';
-  path = path.replace('{' + 'domainName' + '}', encodeURIComponent(String(domainName)));
-  path = path.replace('{' + 'routeId' + '}', encodeURIComponent(String(routeId)));
+  let _path = '/api/v2/routing/email/domains/{domainName}/routes/{routeId}';
+  _path = _path.replace('{' + 'domainName' + '}', encodeURIComponent(String(domainName)));
+  _path = _path.replace('{' + 'routeId' + '}', encodeURIComponent(String(routeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4810,17 +4810,17 @@ export async function putRoutingEmailDomainRouteIdentityresolution(client, domai
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/domains/{domainName}/routes/{routeId}/identityresolution';
-  path = path.replace('{' + 'domainName' + '}', encodeURIComponent(String(domainName)));
-  path = path.replace('{' + 'routeId' + '}', encodeURIComponent(String(routeId)));
+  let _path = '/api/v2/routing/email/domains/{domainName}/routes/{routeId}/identityresolution';
+  _path = _path.replace('{' + 'domainName' + '}', encodeURIComponent(String(domainName)));
+  _path = _path.replace('{' + 'routeId' + '}', encodeURIComponent(String(routeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4837,16 +4837,16 @@ export async function putRoutingEmailOutboundDomainActivation(client, domainId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/email/outbound/domains/{domainId}/activation';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/routing/email/outbound/domains/{domainId}/activation';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4863,16 +4863,16 @@ export async function putRoutingMessageRecipient(client, recipientId, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/message/recipients/{recipientId}';
-  path = path.replace('{' + 'recipientId' + '}', encodeURIComponent(String(recipientId)));
+  let _path = '/api/v2/routing/message/recipients/{recipientId}';
+  _path = _path.replace('{' + 'recipientId' + '}', encodeURIComponent(String(recipientId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4890,16 +4890,16 @@ export async function putRoutingQueue(client, queueId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  let _path = '/api/v2/routing/queues/{queueId}';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4917,16 +4917,16 @@ export async function putRoutingQueueIdentityresolution(client, queueId, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/queues/{queueId}/identityresolution';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  let _path = '/api/v2/routing/queues/{queueId}/identityresolution';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4943,15 +4943,15 @@ export async function putRoutingSettings(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/settings';
+  const _path = '/api/v2/routing/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4968,15 +4968,15 @@ export async function putRoutingSettingsTranscription(client, body, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/settings/transcription';
+  const _path = '/api/v2/routing/settings/transcription';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4994,16 +4994,16 @@ export async function putRoutingSmsIdentityresolutionPhonenumber(client, address
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/sms/identityresolution/phonenumbers/{addressId}';
-  path = path.replace('{' + 'addressId' + '}', encodeURIComponent(String(addressId)));
+  let _path = '/api/v2/routing/sms/identityresolution/phonenumbers/{addressId}';
+  _path = _path.replace('{' + 'addressId' + '}', encodeURIComponent(String(addressId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5021,16 +5021,16 @@ export async function putRoutingUserDirectroutingbackupSettings(client, userId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/users/{userId}/directroutingbackup/settings';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/routing/users/{userId}/directroutingbackup/settings';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5048,16 +5048,16 @@ export async function putRoutingUserUtilization(client, userId, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/users/{userId}/utilization';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/routing/users/{userId}/utilization';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5074,15 +5074,15 @@ export async function putRoutingUtilization(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/routing/utilization';
+  const _path = '/api/v2/routing/utilization';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5100,16 +5100,16 @@ export async function putRoutingUtilizationLabel(client, labelId, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/utilization/labels/{labelId}';
-  path = path.replace('{' + 'labelId' + '}', encodeURIComponent(String(labelId)));
+  let _path = '/api/v2/routing/utilization/labels/{labelId}';
+  _path = _path.replace('{' + 'labelId' + '}', encodeURIComponent(String(labelId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5127,16 +5127,16 @@ export async function putRoutingWrapupcode(client, codeId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/routing/wrapupcodes/{codeId}';
-  path = path.replace('{' + 'codeId' + '}', encodeURIComponent(String(codeId)));
+  let _path = '/api/v2/routing/wrapupcodes/{codeId}';
+  _path = _path.replace('{' + 'codeId' + '}', encodeURIComponent(String(codeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

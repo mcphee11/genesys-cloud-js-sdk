@@ -12,34 +12,34 @@ export async function getTextbotsBotsSearch(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { botType, botName, botId, virtualAgentEnabled, pageSize, signal } = options || {};
-  const path = '/api/v2/textbots/bots/search';
+  const _path = '/api/v2/textbots/bots/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(botType)) {
     for (const item of botType) {
-      if (item !== undefined && item !== null) query.append('botType', String(item));
+      if (item !== undefined && item !== null) _query.append('botType', String(item));
     }
   }
   if (botName !== undefined && botName !== null) {
-    query.set('botName', String(botName));
+    _query.set('botName', String(botName));
   }
   if (Array.isArray(botId)) {
     for (const item of botId) {
-      if (item !== undefined && item !== null) query.append('botId', String(item));
+      if (item !== undefined && item !== null) _query.append('botId', String(item));
     }
   }
   if (virtualAgentEnabled !== undefined && virtualAgentEnabled !== null) {
-    query.set('virtualAgentEnabled', String(virtualAgentEnabled));
+    _query.set('virtualAgentEnabled', String(virtualAgentEnabled));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -58,16 +58,16 @@ export async function postTextbotsBotflowsSessionTurns(client, sessionId, body, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/textbots/botflows/sessions/{sessionId}/turns';
-  path = path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
+  let _path = '/api/v2/textbots/botflows/sessions/{sessionId}/turns';
+  _path = _path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -86,15 +86,15 @@ export async function postTextbotsBotflowsSessions(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/textbots/botflows/sessions';
+  const _path = '/api/v2/textbots/botflows/sessions';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -113,15 +113,15 @@ export async function postTextbotsBotsExecute(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/textbots/bots/execute';
+  const _path = '/api/v2/textbots/bots/execute';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

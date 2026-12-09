@@ -11,16 +11,16 @@ export async function deleteArchitectEmergencygroup(client, emergencyGroupId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/emergencygroups/{emergencyGroupId}';
-  path = path.replace('{' + 'emergencyGroupId' + '}', encodeURIComponent(String(emergencyGroupId)));
+  let _path = '/api/v2/architect/emergencygroups/{emergencyGroupId}';
+  _path = _path.replace('{' + 'emergencyGroupId' + '}', encodeURIComponent(String(emergencyGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,16 +36,16 @@ export async function deleteArchitectGrammar(client, grammarId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/grammars/{grammarId}';
-  path = path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
+  let _path = '/api/v2/architect/grammars/{grammarId}';
+  _path = _path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -62,17 +62,17 @@ export async function deleteArchitectGrammarLanguage(client, grammarId, language
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/grammars/{grammarId}/languages/{languageCode}';
-  path = path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
-  path = path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
+  let _path = '/api/v2/architect/grammars/{grammarId}/languages/{languageCode}';
+  _path = _path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
+  _path = _path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -89,17 +89,17 @@ export async function deleteArchitectGrammarLanguageFilesDtmf(client, grammarId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/grammars/{grammarId}/languages/{languageCode}/files/dtmf';
-  path = path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
-  path = path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
+  let _path = '/api/v2/architect/grammars/{grammarId}/languages/{languageCode}/files/dtmf';
+  _path = _path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
+  _path = _path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -116,17 +116,17 @@ export async function deleteArchitectGrammarLanguageFilesVoice(client, grammarId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/grammars/{grammarId}/languages/{languageCode}/files/voice';
-  path = path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
-  path = path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
+  let _path = '/api/v2/architect/grammars/{grammarId}/languages/{languageCode}/files/voice';
+  _path = _path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
+  _path = _path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -142,16 +142,16 @@ export async function deleteArchitectIvr(client, ivrId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/ivrs/{ivrId}';
-  path = path.replace('{' + 'ivrId' + '}', encodeURIComponent(String(ivrId)));
+  let _path = '/api/v2/architect/ivrs/{ivrId}';
+  _path = _path.replace('{' + 'ivrId' + '}', encodeURIComponent(String(ivrId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -167,19 +167,19 @@ export async function deleteArchitectPrompt(client, promptId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { allResources, signal } = options || {};
-  let path = '/api/v2/architect/prompts/{promptId}';
-  path = path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
+  let _path = '/api/v2/architect/prompts/{promptId}';
+  _path = _path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (allResources !== undefined && allResources !== null) {
-    query.set('allResources', String(allResources));
+    _query.set('allResources', String(allResources));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -196,17 +196,17 @@ export async function deleteArchitectPromptResource(client, promptId, languageCo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/prompts/{promptId}/resources/{languageCode}';
-  path = path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
-  path = path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
+  let _path = '/api/v2/architect/prompts/{promptId}/resources/{languageCode}';
+  _path = _path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
+  _path = _path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -223,17 +223,17 @@ export async function deleteArchitectPromptResourceAudio(client, promptId, langu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/prompts/{promptId}/resources/{languageCode}/audio';
-  path = path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
-  path = path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
+  let _path = '/api/v2/architect/prompts/{promptId}/resources/{languageCode}/audio';
+  _path = _path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
+  _path = _path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -251,20 +251,20 @@ export async function deleteArchitectPrompts(client, id, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/architect/prompts';
+  const _path = '/api/v2/architect/prompts';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -280,16 +280,16 @@ export async function deleteArchitectSchedule(client, scheduleId, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/schedules/{scheduleId}';
-  path = path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
+  let _path = '/api/v2/architect/schedules/{scheduleId}';
+  _path = _path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -305,16 +305,16 @@ export async function deleteArchitectSchedulegroup(client, scheduleGroupId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/schedulegroups/{scheduleGroupId}';
-  path = path.replace('{' + 'scheduleGroupId' + '}', encodeURIComponent(String(scheduleGroupId)));
+  let _path = '/api/v2/architect/schedulegroups/{scheduleGroupId}';
+  _path = _path.replace('{' + 'scheduleGroupId' + '}', encodeURIComponent(String(scheduleGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -331,17 +331,17 @@ export async function deleteArchitectSystempromptResource(client, promptId, lang
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/systemprompts/{promptId}/resources/{languageCode}';
-  path = path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
-  path = path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
+  let _path = '/api/v2/architect/systemprompts/{promptId}/resources/{languageCode}';
+  _path = _path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
+  _path = _path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -357,16 +357,16 @@ export async function deleteFlow(client, flowId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/{flowId}';
-  path = path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
+  let _path = '/api/v2/flows/{flowId}';
+  _path = _path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -384,16 +384,16 @@ export async function deleteFlowInstancesSettingsLoglevels(client, flowId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/{flowId}/instances/settings/loglevels';
-  path = path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
+  let _path = '/api/v2/flows/{flowId}/instances/settings/loglevels';
+  _path = _path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -411,20 +411,20 @@ export async function deleteFlows(client, id, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/flows';
+  const _path = '/api/v2/flows';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -442,19 +442,19 @@ export async function deleteFlowsDatatable(client, datatableId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { force, signal } = options || {};
-  let path = '/api/v2/flows/datatables/{datatableId}';
-  path = path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
+  let _path = '/api/v2/flows/datatables/{datatableId}';
+  _path = _path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (force !== undefined && force !== null) {
-    query.set('force', String(force));
+    _query.set('force', String(force));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -473,17 +473,17 @@ export async function deleteFlowsDatatableRow(client, datatableId, rowId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/datatables/{datatableId}/rows/{rowId}';
-  path = path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
-  path = path.replace('{' + 'rowId' + '}', encodeURIComponent(String(rowId)));
+  let _path = '/api/v2/flows/datatables/{datatableId}/rows/{rowId}';
+  _path = _path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
+  _path = _path.replace('{' + 'rowId' + '}', encodeURIComponent(String(rowId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -498,15 +498,15 @@ export async function deleteFlowsInstancesSettingsLoglevelsDefault(client, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/flows/instances/settings/loglevels/default';
+  const _path = '/api/v2/flows/instances/settings/loglevels/default';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -522,16 +522,16 @@ export async function deleteFlowsMilestone(client, milestoneId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/milestones/{milestoneId}';
-  path = path.replace('{' + 'milestoneId' + '}', encodeURIComponent(String(milestoneId)));
+  let _path = '/api/v2/flows/milestones/{milestoneId}';
+  _path = _path.replace('{' + 'milestoneId' + '}', encodeURIComponent(String(milestoneId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -546,25 +546,25 @@ export async function getArchitectCapabilities(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, language, signal } = options || {};
-  const path = '/api/v2/architect/capabilities';
+  const _path = '/api/v2/architect/capabilities';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (Array.isArray(language)) {
     for (const item of language) {
-      if (item !== undefined && item !== null) query.append('language', String(item));
+      if (item !== undefined && item !== null) _query.append('language', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -580,45 +580,45 @@ export async function getArchitectDependencytracking(client, name, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, objectType, consumedResources, consumingResources, consumedResourceType, consumingResourceType, signal } = options || {};
-  const path = '/api/v2/architect/dependencytracking';
+  const _path = '/api/v2/architect/dependencytracking';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (Array.isArray(objectType)) {
     for (const item of objectType) {
-      if (item !== undefined && item !== null) query.append('objectType', String(item));
+      if (item !== undefined && item !== null) _query.append('objectType', String(item));
     }
   }
   if (consumedResources !== undefined && consumedResources !== null) {
-    query.set('consumedResources', String(consumedResources));
+    _query.set('consumedResources', String(consumedResources));
   }
   if (consumingResources !== undefined && consumingResources !== null) {
-    query.set('consumingResources', String(consumingResources));
+    _query.set('consumingResources', String(consumingResources));
   }
   if (Array.isArray(consumedResourceType)) {
     for (const item of consumedResourceType) {
-      if (item !== undefined && item !== null) query.append('consumedResourceType', String(item));
+      if (item !== undefined && item !== null) _query.append('consumedResourceType', String(item));
     }
   }
   if (Array.isArray(consumingResourceType)) {
     for (const item of consumingResourceType) {
-      if (item !== undefined && item !== null) query.append('consumingResourceType', String(item));
+      if (item !== undefined && item !== null) _query.append('consumingResourceType', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -658,15 +658,15 @@ export async function getArchitectDependencytrackingBuild(client, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/architect/dependencytracking/build';
+  const _path = '/api/v2/architect/dependencytracking/build';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -684,35 +684,35 @@ export async function getArchitectDependencytrackingConsumedresources(client, id
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { resourceType, pageNumber, pageSize, signal } = options || {};
-  const path = '/api/v2/architect/dependencytracking/consumedresources';
+  const _path = '/api/v2/architect/dependencytracking/consumedresources';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (id !== undefined && id !== null) {
-    query.set('id', String(id));
+    _query.set('id', String(id));
   }
   if (version !== undefined && version !== null) {
-    query.set('version', String(version));
+    _query.set('version', String(version));
   }
   if (objectType !== undefined && objectType !== null) {
-    query.set('objectType', String(objectType));
+    _query.set('objectType', String(objectType));
   }
   if (Array.isArray(resourceType)) {
     for (const item of resourceType) {
-      if (item !== undefined && item !== null) query.append('resourceType', String(item));
+      if (item !== undefined && item !== null) _query.append('resourceType', String(item));
     }
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -756,38 +756,38 @@ export async function getArchitectDependencytrackingConsumingresources(client, i
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { resourceType, version, pageNumber, pageSize, flowFilter, signal } = options || {};
-  const path = '/api/v2/architect/dependencytracking/consumingresources';
+  const _path = '/api/v2/architect/dependencytracking/consumingresources';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (id !== undefined && id !== null) {
-    query.set('id', String(id));
+    _query.set('id', String(id));
   }
   if (objectType !== undefined && objectType !== null) {
-    query.set('objectType', String(objectType));
+    _query.set('objectType', String(objectType));
   }
   if (Array.isArray(resourceType)) {
     for (const item of resourceType) {
-      if (item !== undefined && item !== null) query.append('resourceType', String(item));
+      if (item !== undefined && item !== null) _query.append('resourceType', String(item));
     }
   }
   if (version !== undefined && version !== null) {
-    query.set('version', String(version));
+    _query.set('version', String(version));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (flowFilter !== undefined && flowFilter !== null) {
-    query.set('flowFilter', String(flowFilter));
+    _query.set('flowFilter', String(flowFilter));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -828,40 +828,40 @@ export async function getArchitectDependencytrackingDeletedresourceconsumers(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { name, objectType, flowFilter, consumedResources, consumedResourceType, pageNumber, pageSize, signal } = options || {};
-  const path = '/api/v2/architect/dependencytracking/deletedresourceconsumers';
+  const _path = '/api/v2/architect/dependencytracking/deletedresourceconsumers';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(objectType)) {
     for (const item of objectType) {
-      if (item !== undefined && item !== null) query.append('objectType', String(item));
+      if (item !== undefined && item !== null) _query.append('objectType', String(item));
     }
   }
   if (flowFilter !== undefined && flowFilter !== null) {
-    query.set('flowFilter', String(flowFilter));
+    _query.set('flowFilter', String(flowFilter));
   }
   if (consumedResources !== undefined && consumedResources !== null) {
-    query.set('consumedResources', String(consumedResources));
+    _query.set('consumedResources', String(consumedResources));
   }
   if (Array.isArray(consumedResourceType)) {
     for (const item of consumedResourceType) {
-      if (item !== undefined && item !== null) query.append('consumedResourceType', String(item));
+      if (item !== undefined && item !== null) _query.append('consumedResourceType', String(item));
     }
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -901,43 +901,43 @@ export async function getArchitectDependencytrackingObject(client, id, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { version, objectType, consumedResources, consumingResources, consumedResourceType, consumingResourceType, consumedResourceRequest, signal } = options || {};
-  const path = '/api/v2/architect/dependencytracking/object';
+  const _path = '/api/v2/architect/dependencytracking/object';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (id !== undefined && id !== null) {
-    query.set('id', String(id));
+    _query.set('id', String(id));
   }
   if (version !== undefined && version !== null) {
-    query.set('version', String(version));
+    _query.set('version', String(version));
   }
   if (objectType !== undefined && objectType !== null) {
-    query.set('objectType', String(objectType));
+    _query.set('objectType', String(objectType));
   }
   if (consumedResources !== undefined && consumedResources !== null) {
-    query.set('consumedResources', String(consumedResources));
+    _query.set('consumedResources', String(consumedResources));
   }
   if (consumingResources !== undefined && consumingResources !== null) {
-    query.set('consumingResources', String(consumingResources));
+    _query.set('consumingResources', String(consumingResources));
   }
   if (Array.isArray(consumedResourceType)) {
     for (const item of consumedResourceType) {
-      if (item !== undefined && item !== null) query.append('consumedResourceType', String(item));
+      if (item !== undefined && item !== null) _query.append('consumedResourceType', String(item));
     }
   }
   if (Array.isArray(consumingResourceType)) {
     for (const item of consumingResourceType) {
-      if (item !== undefined && item !== null) query.append('consumingResourceType', String(item));
+      if (item !== undefined && item !== null) _query.append('consumingResourceType', String(item));
     }
   }
   if (consumedResourceRequest !== undefined && consumedResourceRequest !== null) {
-    query.set('consumedResourceRequest', String(consumedResourceRequest));
+    _query.set('consumedResourceRequest', String(consumedResourceRequest));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -953,16 +953,16 @@ export async function getArchitectDependencytrackingType(client, typeId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/dependencytracking/types/{typeId}';
-  path = path.replace('{' + 'typeId' + '}', encodeURIComponent(String(typeId)));
+  let _path = '/api/v2/architect/dependencytracking/types/{typeId}';
+  _path = _path.replace('{' + 'typeId' + '}', encodeURIComponent(String(typeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -977,21 +977,21 @@ export async function getArchitectDependencytrackingTypes(client, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  const path = '/api/v2/architect/dependencytracking/types';
+  const _path = '/api/v2/architect/dependencytracking/types';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1030,37 +1030,37 @@ export async function getArchitectDependencytrackingUpdatedresourceconsumers(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { name, objectType, consumedResources, consumedResourceType, pageNumber, pageSize, signal } = options || {};
-  const path = '/api/v2/architect/dependencytracking/updatedresourceconsumers';
+  const _path = '/api/v2/architect/dependencytracking/updatedresourceconsumers';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(objectType)) {
     for (const item of objectType) {
-      if (item !== undefined && item !== null) query.append('objectType', String(item));
+      if (item !== undefined && item !== null) _query.append('objectType', String(item));
     }
   }
   if (consumedResources !== undefined && consumedResources !== null) {
-    query.set('consumedResources', String(consumedResources));
+    _query.set('consumedResources', String(consumedResources));
   }
   if (Array.isArray(consumedResourceType)) {
     for (const item of consumedResourceType) {
-      if (item !== undefined && item !== null) query.append('consumedResourceType', String(item));
+      if (item !== undefined && item !== null) _query.append('consumedResourceType', String(item));
     }
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1100,16 +1100,16 @@ export async function getArchitectEmergencygroup(client, emergencyGroupId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/emergencygroups/{emergencyGroupId}';
-  path = path.replace('{' + 'emergencyGroupId' + '}', encodeURIComponent(String(emergencyGroupId)));
+  let _path = '/api/v2/architect/emergencygroups/{emergencyGroupId}';
+  _path = _path.replace('{' + 'emergencyGroupId' + '}', encodeURIComponent(String(emergencyGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1124,30 +1124,30 @@ export async function getArchitectEmergencygroups(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, name, signal } = options || {};
-  const path = '/api/v2/architect/emergencygroups';
+  const _path = '/api/v2/architect/emergencygroups';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1188,40 +1188,40 @@ export async function getArchitectEmergencygroupsDivisionviews(client, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, id, name, divisionId, signal } = options || {};
-  const path = '/api/v2/architect/emergencygroups/divisionviews';
+  const _path = '/api/v2/architect/emergencygroups/divisionviews';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1263,19 +1263,19 @@ export async function getArchitectGrammar(client, grammarId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeFileUrls, signal } = options || {};
-  let path = '/api/v2/architect/grammars/{grammarId}';
-  path = path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
+  let _path = '/api/v2/architect/grammars/{grammarId}';
+  _path = _path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeFileUrls !== undefined && includeFileUrls !== null) {
-    query.set('includeFileUrls', String(includeFileUrls));
+    _query.set('includeFileUrls', String(includeFileUrls));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1292,17 +1292,17 @@ export async function getArchitectGrammarLanguage(client, grammarId, languageCod
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/grammars/{grammarId}/languages/{languageCode}';
-  path = path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
-  path = path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
+  let _path = '/api/v2/architect/grammars/{grammarId}/languages/{languageCode}';
+  _path = _path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
+  _path = _path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1319,44 +1319,44 @@ export async function getArchitectGrammars(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, id, name, description, nameOrDescription, includeFileUrls, signal } = options || {};
-  const path = '/api/v2/architect/grammars';
+  const _path = '/api/v2/architect/grammars';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (description !== undefined && description !== null) {
-    query.set('description', String(description));
+    _query.set('description', String(description));
   }
   if (nameOrDescription !== undefined && nameOrDescription !== null) {
-    query.set('nameOrDescription', String(nameOrDescription));
+    _query.set('nameOrDescription', String(nameOrDescription));
   }
   if (includeFileUrls !== undefined && includeFileUrls !== null) {
-    query.set('includeFileUrls', String(includeFileUrls));
+    _query.set('includeFileUrls', String(includeFileUrls));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1396,16 +1396,16 @@ export async function getArchitectIvr(client, ivrId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/ivrs/{ivrId}';
-  path = path.replace('{' + 'ivrId' + '}', encodeURIComponent(String(ivrId)));
+  let _path = '/api/v2/architect/ivrs/{ivrId}';
+  _path = _path.replace('{' + 'ivrId' + '}', encodeURIComponent(String(ivrId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1421,16 +1421,16 @@ export async function getArchitectIvrIdentityresolution(client, ivrId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/ivrs/{ivrId}/identityresolution';
-  path = path.replace('{' + 'ivrId' + '}', encodeURIComponent(String(ivrId)));
+  let _path = '/api/v2/architect/ivrs/{ivrId}/identityresolution';
+  _path = _path.replace('{' + 'ivrId' + '}', encodeURIComponent(String(ivrId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1445,41 +1445,41 @@ export async function getArchitectIvrs(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, name, dnis, scheduleGroup, expand, signal } = options || {};
-  const path = '/api/v2/architect/ivrs';
+  const _path = '/api/v2/architect/ivrs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (dnis !== undefined && dnis !== null) {
-    query.set('dnis', String(dnis));
+    _query.set('dnis', String(dnis));
   }
   if (scheduleGroup !== undefined && scheduleGroup !== null) {
-    query.set('scheduleGroup', String(scheduleGroup));
+    _query.set('scheduleGroup', String(scheduleGroup));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1518,40 +1518,40 @@ export async function getArchitectIvrsDivisionviews(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, id, name, divisionId, signal } = options || {};
-  const path = '/api/v2/architect/ivrs/divisionviews';
+  const _path = '/api/v2/architect/ivrs/divisionviews';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1591,27 +1591,27 @@ export async function getArchitectPrompt(client, promptId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeMediaUris, includeResources, language, signal } = options || {};
-  let path = '/api/v2/architect/prompts/{promptId}';
-  path = path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
+  let _path = '/api/v2/architect/prompts/{promptId}';
+  _path = _path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeMediaUris !== undefined && includeMediaUris !== null) {
-    query.set('includeMediaUris', String(includeMediaUris));
+    _query.set('includeMediaUris', String(includeMediaUris));
   }
   if (includeResources !== undefined && includeResources !== null) {
-    query.set('includeResources', String(includeResources));
+    _query.set('includeResources', String(includeResources));
   }
   if (Array.isArray(language)) {
     for (const item of language) {
-      if (item !== undefined && item !== null) query.append('language', String(item));
+      if (item !== undefined && item !== null) _query.append('language', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1628,34 +1628,34 @@ export async function getArchitectPromptHistoryHistoryId(client, promptId, histo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortOrder, sortBy, action, signal } = options || {};
-  let path = '/api/v2/architect/prompts/{promptId}/history/{historyId}';
-  path = path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
-  path = path.replace('{' + 'historyId' + '}', encodeURIComponent(String(historyId)));
+  let _path = '/api/v2/architect/prompts/{promptId}/history/{historyId}';
+  _path = _path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
+  _path = _path.replace('{' + 'historyId' + '}', encodeURIComponent(String(historyId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (Array.isArray(action)) {
     for (const item of action) {
-      if (item !== undefined && item !== null) query.append('action', String(item));
+      if (item !== undefined && item !== null) _query.append('action', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1698,17 +1698,17 @@ export async function getArchitectPromptResource(client, promptId, languageCode,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/prompts/{promptId}/resources/{languageCode}';
-  path = path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
-  path = path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
+  let _path = '/api/v2/architect/prompts/{promptId}/resources/{languageCode}';
+  _path = _path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
+  _path = _path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1726,22 +1726,22 @@ export async function getArchitectPromptResources(client, promptId, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  let path = '/api/v2/architect/prompts/{promptId}/resources';
-  path = path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
+  let _path = '/api/v2/architect/prompts/{promptId}/resources';
+  _path = _path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1783,54 +1783,54 @@ export async function getArchitectPrompts(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, name, description, nameOrDescription, sortBy, sortOrder, includeMediaUris, includeResources, language, divisionId, signal } = options || {};
-  const path = '/api/v2/architect/prompts';
+  const _path = '/api/v2/architect/prompts';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (Array.isArray(name)) {
     for (const item of name) {
-      if (item !== undefined && item !== null) query.append('name', String(item));
+      if (item !== undefined && item !== null) _query.append('name', String(item));
     }
   }
   if (description !== undefined && description !== null) {
-    query.set('description', String(description));
+    _query.set('description', String(description));
   }
   if (nameOrDescription !== undefined && nameOrDescription !== null) {
-    query.set('nameOrDescription', String(nameOrDescription));
+    _query.set('nameOrDescription', String(nameOrDescription));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (includeMediaUris !== undefined && includeMediaUris !== null) {
-    query.set('includeMediaUris', String(includeMediaUris));
+    _query.set('includeMediaUris', String(includeMediaUris));
   }
   if (includeResources !== undefined && includeResources !== null) {
-    query.set('includeResources', String(includeResources));
+    _query.set('includeResources', String(includeResources));
   }
   if (Array.isArray(language)) {
     for (const item of language) {
-      if (item !== undefined && item !== null) query.append('language', String(item));
+      if (item !== undefined && item !== null) _query.append('language', String(item));
     }
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1870,16 +1870,16 @@ export async function getArchitectSchedule(client, scheduleId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/schedules/{scheduleId}';
-  path = path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
+  let _path = '/api/v2/architect/schedules/{scheduleId}';
+  _path = _path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1895,16 +1895,16 @@ export async function getArchitectSchedulegroup(client, scheduleGroupId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/schedulegroups/{scheduleGroupId}';
-  path = path.replace('{' + 'scheduleGroupId' + '}', encodeURIComponent(String(scheduleGroupId)));
+  let _path = '/api/v2/architect/schedulegroups/{scheduleGroupId}';
+  _path = _path.replace('{' + 'scheduleGroupId' + '}', encodeURIComponent(String(scheduleGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1919,38 +1919,38 @@ export async function getArchitectSchedulegroups(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, name, scheduleIds, divisionId, signal } = options || {};
-  const path = '/api/v2/architect/schedulegroups';
+  const _path = '/api/v2/architect/schedulegroups';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (scheduleIds !== undefined && scheduleIds !== null) {
-    query.set('scheduleIds', String(scheduleIds));
+    _query.set('scheduleIds', String(scheduleIds));
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1989,40 +1989,40 @@ export async function getArchitectSchedulegroupsDivisionviews(client, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, id, name, divisionId, signal } = options || {};
-  const path = '/api/v2/architect/schedulegroups/divisionviews';
+  const _path = '/api/v2/architect/schedulegroups/divisionviews';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2061,35 +2061,35 @@ export async function getArchitectSchedules(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, name, divisionId, signal } = options || {};
-  const path = '/api/v2/architect/schedules';
+  const _path = '/api/v2/architect/schedules';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2128,40 +2128,40 @@ export async function getArchitectSchedulesDivisionviews(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, id, name, divisionId, signal } = options || {};
-  const path = '/api/v2/architect/schedules/divisionviews';
+  const _path = '/api/v2/architect/schedules/divisionviews';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2201,27 +2201,27 @@ export async function getArchitectSystemprompt(client, promptId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeMediaUris, includeResources, language, signal } = options || {};
-  let path = '/api/v2/architect/systemprompts/{promptId}';
-  path = path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
+  let _path = '/api/v2/architect/systemprompts/{promptId}';
+  _path = _path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeMediaUris !== undefined && includeMediaUris !== null) {
-    query.set('includeMediaUris', String(includeMediaUris));
+    _query.set('includeMediaUris', String(includeMediaUris));
   }
   if (includeResources !== undefined && includeResources !== null) {
-    query.set('includeResources', String(includeResources));
+    _query.set('includeResources', String(includeResources));
   }
   if (Array.isArray(language)) {
     for (const item of language) {
-      if (item !== undefined && item !== null) query.append('language', String(item));
+      if (item !== undefined && item !== null) _query.append('language', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2238,34 +2238,34 @@ export async function getArchitectSystempromptHistoryHistoryId(client, promptId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortOrder, sortBy, action, signal } = options || {};
-  let path = '/api/v2/architect/systemprompts/{promptId}/history/{historyId}';
-  path = path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
-  path = path.replace('{' + 'historyId' + '}', encodeURIComponent(String(historyId)));
+  let _path = '/api/v2/architect/systemprompts/{promptId}/history/{historyId}';
+  _path = _path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
+  _path = _path.replace('{' + 'historyId' + '}', encodeURIComponent(String(historyId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (Array.isArray(action)) {
     for (const item of action) {
-      if (item !== undefined && item !== null) query.append('action', String(item));
+      if (item !== undefined && item !== null) _query.append('action', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2308,17 +2308,17 @@ export async function getArchitectSystempromptResource(client, promptId, languag
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/systemprompts/{promptId}/resources/{languageCode}';
-  path = path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
-  path = path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
+  let _path = '/api/v2/architect/systemprompts/{promptId}/resources/{languageCode}';
+  _path = _path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
+  _path = _path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2334,28 +2334,28 @@ export async function getArchitectSystempromptResources(client, promptId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, signal } = options || {};
-  let path = '/api/v2/architect/systemprompts/{promptId}/resources';
-  path = path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
+  let _path = '/api/v2/architect/systemprompts/{promptId}/resources';
+  _path = _path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2395,47 +2395,47 @@ export async function getArchitectSystemprompts(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, name, description, nameOrDescription, includeMediaUris, includeResources, language, signal } = options || {};
-  const path = '/api/v2/architect/systemprompts';
+  const _path = '/api/v2/architect/systemprompts';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (description !== undefined && description !== null) {
-    query.set('description', String(description));
+    _query.set('description', String(description));
   }
   if (nameOrDescription !== undefined && nameOrDescription !== null) {
-    query.set('nameOrDescription', String(nameOrDescription));
+    _query.set('nameOrDescription', String(nameOrDescription));
   }
   if (includeMediaUris !== undefined && includeMediaUris !== null) {
-    query.set('includeMediaUris', String(includeMediaUris));
+    _query.set('includeMediaUris', String(includeMediaUris));
   }
   if (includeResources !== undefined && includeResources !== null) {
-    query.set('includeResources', String(includeResources));
+    _query.set('includeResources', String(includeResources));
   }
   if (Array.isArray(language)) {
     for (const item of language) {
-      if (item !== undefined && item !== null) query.append('language', String(item));
+      if (item !== undefined && item !== null) _query.append('language', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2475,19 +2475,19 @@ export async function getFlow(client, flowId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { deleted, signal } = options || {};
-  let path = '/api/v2/flows/{flowId}';
-  path = path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
+  let _path = '/api/v2/flows/{flowId}';
+  _path = _path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (deleted !== undefined && deleted !== null) {
-    query.set('deleted', String(deleted));
+    _query.set('deleted', String(deleted));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2504,34 +2504,34 @@ export async function getFlowHistoryHistoryId(client, flowId, historyId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortOrder, sortBy, action, signal } = options || {};
-  let path = '/api/v2/flows/{flowId}/history/{historyId}';
-  path = path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
-  path = path.replace('{' + 'historyId' + '}', encodeURIComponent(String(historyId)));
+  let _path = '/api/v2/flows/{flowId}/history/{historyId}';
+  _path = _path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
+  _path = _path.replace('{' + 'historyId' + '}', encodeURIComponent(String(historyId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (Array.isArray(action)) {
     for (const item of action) {
-      if (item !== undefined && item !== null) query.append('action', String(item));
+      if (item !== undefined && item !== null) _query.append('action', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2573,21 +2573,21 @@ export async function getFlowInstancesSettingsLoglevels(client, flowId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/flows/{flowId}/instances/settings/loglevels';
-  path = path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
+  let _path = '/api/v2/flows/{flowId}/instances/settings/loglevels';
+  _path = _path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2603,19 +2603,19 @@ export async function getFlowLatestconfiguration(client, flowId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { deleted, signal } = options || {};
-  let path = '/api/v2/flows/{flowId}/latestconfiguration';
-  path = path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
+  let _path = '/api/v2/flows/{flowId}/latestconfiguration';
+  _path = _path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (deleted !== undefined && deleted !== null) {
-    query.set('deleted', String(deleted));
+    _query.set('deleted', String(deleted));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2632,20 +2632,20 @@ export async function getFlowVersion(client, flowId, versionId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { deleted, signal } = options || {};
-  let path = '/api/v2/flows/{flowId}/versions/{versionId}';
-  path = path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  let _path = '/api/v2/flows/{flowId}/versions/{versionId}';
+  _path = _path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (deleted !== undefined && deleted !== null) {
-    query.set('deleted', String(deleted));
+    _query.set('deleted', String(deleted));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2662,20 +2662,20 @@ export async function getFlowVersionConfiguration(client, flowId, versionId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { deleted, signal } = options || {};
-  let path = '/api/v2/flows/{flowId}/versions/{versionId}/configuration';
-  path = path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  let _path = '/api/v2/flows/{flowId}/versions/{versionId}/configuration';
+  _path = _path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (deleted !== undefined && deleted !== null) {
-    query.set('deleted', String(deleted));
+    _query.set('deleted', String(deleted));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2692,20 +2692,20 @@ export async function getFlowVersionHealth(client, flowId, versionId, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { language, signal } = options || {};
-  let path = '/api/v2/flows/{flowId}/versions/{versionId}/health';
-  path = path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  let _path = '/api/v2/flows/{flowId}/versions/{versionId}/health';
+  _path = _path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (language !== undefined && language !== null) {
-    query.set('language', String(language));
+    _query.set('language', String(language));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2724,21 +2724,21 @@ export async function getFlowVersionIntentHealth(client, flowId, versionId, inte
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/{flowId}/versions/{versionId}/intents/{intentId}/health';
-  path = path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
-  path = path.replace('{' + 'intentId' + '}', encodeURIComponent(String(intentId)));
+  let _path = '/api/v2/flows/{flowId}/versions/{versionId}/intents/{intentId}/health';
+  _path = _path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  _path = _path.replace('{' + 'intentId' + '}', encodeURIComponent(String(intentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (language !== undefined && language !== null) {
-    query.set('language', String(language));
+    _query.set('language', String(language));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2758,22 +2758,22 @@ export async function getFlowVersionIntentUtteranceHealth(client, flowId, versio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/{flowId}/versions/{versionId}/intents/{intentId}/utterances/{utteranceId}/health';
-  path = path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
-  path = path.replace('{' + 'intentId' + '}', encodeURIComponent(String(intentId)));
-  path = path.replace('{' + 'utteranceId' + '}', encodeURIComponent(String(utteranceId)));
+  let _path = '/api/v2/flows/{flowId}/versions/{versionId}/intents/{intentId}/utterances/{utteranceId}/health';
+  _path = _path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  _path = _path.replace('{' + 'intentId' + '}', encodeURIComponent(String(intentId)));
+  _path = _path.replace('{' + 'utteranceId' + '}', encodeURIComponent(String(utteranceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (language !== undefined && language !== null) {
-    query.set('language', String(language));
+    _query.set('language', String(language));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2789,25 +2789,25 @@ export async function getFlowVersions(client, flowId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, deleted, signal } = options || {};
-  let path = '/api/v2/flows/{flowId}/versions';
-  path = path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
+  let _path = '/api/v2/flows/{flowId}/versions';
+  _path = _path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (deleted !== undefined && deleted !== null) {
-    query.set('deleted', String(deleted));
+    _query.set('deleted', String(deleted));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2849,81 +2849,81 @@ export async function getFlows(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { type, pageNumber, pageSize, sortBy, sortOrder, id, name, description, nameOrDescription, publishVersionId, editableBy, lockedBy, lockedByClientId, secure, deleted, includeSchemas, virtualAgentEnabled, publishedAfter, publishedBefore, divisionId, signal } = options || {};
-  const path = '/api/v2/flows';
+  const _path = '/api/v2/flows';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(type)) {
     for (const item of type) {
-      if (item !== undefined && item !== null) query.append('type', String(item));
+      if (item !== undefined && item !== null) _query.append('type', String(item));
     }
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (description !== undefined && description !== null) {
-    query.set('description', String(description));
+    _query.set('description', String(description));
   }
   if (nameOrDescription !== undefined && nameOrDescription !== null) {
-    query.set('nameOrDescription', String(nameOrDescription));
+    _query.set('nameOrDescription', String(nameOrDescription));
   }
   if (publishVersionId !== undefined && publishVersionId !== null) {
-    query.set('publishVersionId', String(publishVersionId));
+    _query.set('publishVersionId', String(publishVersionId));
   }
   if (editableBy !== undefined && editableBy !== null) {
-    query.set('editableBy', String(editableBy));
+    _query.set('editableBy', String(editableBy));
   }
   if (lockedBy !== undefined && lockedBy !== null) {
-    query.set('lockedBy', String(lockedBy));
+    _query.set('lockedBy', String(lockedBy));
   }
   if (lockedByClientId !== undefined && lockedByClientId !== null) {
-    query.set('lockedByClientId', String(lockedByClientId));
+    _query.set('lockedByClientId', String(lockedByClientId));
   }
   if (secure !== undefined && secure !== null) {
-    query.set('secure', String(secure));
+    _query.set('secure', String(secure));
   }
   if (deleted !== undefined && deleted !== null) {
-    query.set('deleted', String(deleted));
+    _query.set('deleted', String(deleted));
   }
   if (includeSchemas !== undefined && includeSchemas !== null) {
-    query.set('includeSchemas', String(includeSchemas));
+    _query.set('includeSchemas', String(includeSchemas));
   }
   if (virtualAgentEnabled !== undefined && virtualAgentEnabled !== null) {
-    query.set('virtualAgentEnabled', String(virtualAgentEnabled));
+    _query.set('virtualAgentEnabled', String(virtualAgentEnabled));
   }
   if (publishedAfter !== undefined && publishedAfter !== null) {
-    query.set('publishedAfter', String(publishedAfter));
+    _query.set('publishedAfter', String(publishedAfter));
   }
   if (publishedBefore !== undefined && publishedBefore !== null) {
-    query.set('publishedBefore', String(publishedBefore));
+    _query.set('publishedBefore', String(publishedBefore));
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2965,19 +2965,19 @@ export async function getFlowsDatatable(client, datatableId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/flows/datatables/{datatableId}';
-  path = path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
+  let _path = '/api/v2/flows/datatables/{datatableId}';
+  _path = _path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2994,17 +2994,17 @@ export async function getFlowsDatatableExportJob(client, datatableId, exportJobI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/datatables/{datatableId}/export/jobs/{exportJobId}';
-  path = path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
-  path = path.replace('{' + 'exportJobId' + '}', encodeURIComponent(String(exportJobId)));
+  let _path = '/api/v2/flows/datatables/{datatableId}/export/jobs/{exportJobId}';
+  _path = _path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
+  _path = _path.replace('{' + 'exportJobId' + '}', encodeURIComponent(String(exportJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3021,17 +3021,17 @@ export async function getFlowsDatatableImportJob(client, datatableId, importJobI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/datatables/{datatableId}/import/jobs/{importJobId}';
-  path = path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
-  path = path.replace('{' + 'importJobId' + '}', encodeURIComponent(String(importJobId)));
+  let _path = '/api/v2/flows/datatables/{datatableId}/import/jobs/{importJobId}';
+  _path = _path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
+  _path = _path.replace('{' + 'importJobId' + '}', encodeURIComponent(String(importJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3047,22 +3047,22 @@ export async function getFlowsDatatableImportJobs(client, datatableId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  let path = '/api/v2/flows/datatables/{datatableId}/import/jobs';
-  path = path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
+  let _path = '/api/v2/flows/datatables/{datatableId}/import/jobs';
+  _path = _path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3106,20 +3106,20 @@ export async function getFlowsDatatableRow(client, datatableId, rowId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { showbrief, signal } = options || {};
-  let path = '/api/v2/flows/datatables/{datatableId}/rows/{rowId}';
-  path = path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
-  path = path.replace('{' + 'rowId' + '}', encodeURIComponent(String(rowId)));
+  let _path = '/api/v2/flows/datatables/{datatableId}/rows/{rowId}';
+  _path = _path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
+  _path = _path.replace('{' + 'rowId' + '}', encodeURIComponent(String(rowId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (showbrief !== undefined && showbrief !== null) {
-    query.set('showbrief', String(showbrief));
+    _query.set('showbrief', String(showbrief));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3137,28 +3137,28 @@ export async function getFlowsDatatableRows(client, datatableId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, showbrief, sortOrder, signal } = options || {};
-  let path = '/api/v2/flows/datatables/{datatableId}/rows';
-  path = path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
+  let _path = '/api/v2/flows/datatables/{datatableId}/rows';
+  _path = _path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (showbrief !== undefined && showbrief !== null) {
-    query.set('showbrief', String(showbrief));
+    _query.set('showbrief', String(showbrief));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3200,38 +3200,38 @@ export async function getFlowsDatatables(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, pageNumber, pageSize, sortBy, sortOrder, divisionId, name, signal } = options || {};
-  const path = '/api/v2/flows/datatables';
+  const _path = '/api/v2/flows/datatables';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3273,19 +3273,19 @@ export async function getFlowsDatatablesDivisionview(client, datatableId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/flows/datatables/divisionviews/{datatableId}';
-  path = path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
+  let _path = '/api/v2/flows/datatables/divisionviews/{datatableId}';
+  _path = _path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3302,38 +3302,38 @@ export async function getFlowsDatatablesDivisionviews(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, pageNumber, pageSize, sortBy, sortOrder, divisionId, name, signal } = options || {};
-  const path = '/api/v2/flows/datatables/divisionviews';
+  const _path = '/api/v2/flows/datatables/divisionviews';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3374,57 +3374,57 @@ export async function getFlowsDivisionviews(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { type, pageNumber, pageSize, sortBy, sortOrder, id, name, publishVersionId, publishedAfter, publishedBefore, divisionId, includeSchemas, signal } = options || {};
-  const path = '/api/v2/flows/divisionviews';
+  const _path = '/api/v2/flows/divisionviews';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(type)) {
     for (const item of type) {
-      if (item !== undefined && item !== null) query.append('type', String(item));
+      if (item !== undefined && item !== null) _query.append('type', String(item));
     }
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (publishVersionId !== undefined && publishVersionId !== null) {
-    query.set('publishVersionId', String(publishVersionId));
+    _query.set('publishVersionId', String(publishVersionId));
   }
   if (publishedAfter !== undefined && publishedAfter !== null) {
-    query.set('publishedAfter', String(publishedAfter));
+    _query.set('publishedAfter', String(publishedAfter));
   }
   if (publishedBefore !== undefined && publishedBefore !== null) {
-    query.set('publishedBefore', String(publishedBefore));
+    _query.set('publishedBefore', String(publishedBefore));
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
   if (includeSchemas !== undefined && includeSchemas !== null) {
-    query.set('includeSchemas', String(includeSchemas));
+    _query.set('includeSchemas', String(includeSchemas));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3464,16 +3464,16 @@ export async function getFlowsExecution(client, flowExecutionId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/executions/{flowExecutionId}';
-  path = path.replace('{' + 'flowExecutionId' + '}', encodeURIComponent(String(flowExecutionId)));
+  let _path = '/api/v2/flows/executions/{flowExecutionId}';
+  _path = _path.replace('{' + 'flowExecutionId' + '}', encodeURIComponent(String(flowExecutionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3489,21 +3489,21 @@ export async function getFlowsExportJob(client, jobId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/flows/export/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/flows/export/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3521,19 +3521,19 @@ export async function getFlowsInstance(client, instanceId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/flows/instances/{instanceId}';
-  path = path.replace('{' + 'instanceId' + '}', encodeURIComponent(String(instanceId)));
+  let _path = '/api/v2/flows/instances/{instanceId}';
+  _path = _path.replace('{' + 'instanceId' + '}', encodeURIComponent(String(instanceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3549,16 +3549,16 @@ export async function getFlowsInstancesJob(client, jobId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/instances/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/flows/instances/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3575,18 +3575,18 @@ export async function getFlowsInstancesQuerycapabilities(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/flows/instances/querycapabilities';
+  const _path = '/api/v2/flows/instances/querycapabilities';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3601,15 +3601,15 @@ export async function getFlowsInstancesSettingsExecutiondata(client, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/flows/instances/settings/executiondata';
+  const _path = '/api/v2/flows/instances/settings/executiondata';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3626,26 +3626,26 @@ export async function getFlowsInstancesSettingsLoglevels(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, pageNumber, pageSize, signal } = options || {};
-  const path = '/api/v2/flows/instances/settings/loglevels';
+  const _path = '/api/v2/flows/instances/settings/loglevels';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3686,15 +3686,15 @@ export async function getFlowsInstancesSettingsLoglevelsCharacteristics(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/flows/instances/settings/loglevels/characteristics';
+  const _path = '/api/v2/flows/instances/settings/loglevels/characteristics';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3711,20 +3711,20 @@ export async function getFlowsInstancesSettingsLoglevelsDefault(client, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/flows/instances/settings/loglevels/default';
+  const _path = '/api/v2/flows/instances/settings/loglevels/default';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3740,21 +3740,21 @@ export async function getFlowsJob(client, jobId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/flows/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/flows/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3772,32 +3772,32 @@ export async function getFlowsLookup(client, id, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, signal } = options || {};
-  const path = '/api/v2/flows/lookup';
+  const _path = '/api/v2/flows/lookup';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3840,16 +3840,16 @@ export async function getFlowsMilestone(client, milestoneId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/milestones/{milestoneId}';
-  path = path.replace('{' + 'milestoneId' + '}', encodeURIComponent(String(milestoneId)));
+  let _path = '/api/v2/flows/milestones/{milestoneId}';
+  _path = _path.replace('{' + 'milestoneId' + '}', encodeURIComponent(String(milestoneId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3866,46 +3866,46 @@ export async function getFlowsMilestones(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, id, name, description, nameOrDescription, divisionId, signal } = options || {};
-  const path = '/api/v2/flows/milestones';
+  const _path = '/api/v2/flows/milestones';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (description !== undefined && description !== null) {
-    query.set('description', String(description));
+    _query.set('description', String(description));
   }
   if (nameOrDescription !== undefined && nameOrDescription !== null) {
-    query.set('nameOrDescription', String(nameOrDescription));
+    _query.set('nameOrDescription', String(nameOrDescription));
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3946,40 +3946,40 @@ export async function getFlowsMilestonesDivisionviews(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, id, name, divisionId, signal } = options || {};
-  const path = '/api/v2/flows/milestones/divisionviews';
+  const _path = '/api/v2/flows/milestones/divisionviews';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4021,16 +4021,16 @@ export async function getFlowsOutcome(client, flowOutcomeId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/outcomes/{flowOutcomeId}';
-  path = path.replace('{' + 'flowOutcomeId' + '}', encodeURIComponent(String(flowOutcomeId)));
+  let _path = '/api/v2/flows/outcomes/{flowOutcomeId}';
+  _path = _path.replace('{' + 'flowOutcomeId' + '}', encodeURIComponent(String(flowOutcomeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4047,46 +4047,46 @@ export async function getFlowsOutcomes(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, id, name, description, nameOrDescription, divisionId, signal } = options || {};
-  const path = '/api/v2/flows/outcomes';
+  const _path = '/api/v2/flows/outcomes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (description !== undefined && description !== null) {
-    query.set('description', String(description));
+    _query.set('description', String(description));
   }
   if (nameOrDescription !== undefined && nameOrDescription !== null) {
-    query.set('nameOrDescription', String(nameOrDescription));
+    _query.set('nameOrDescription', String(nameOrDescription));
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4127,40 +4127,40 @@ export async function getFlowsOutcomesDivisionviews(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, id, name, divisionId, signal } = options || {};
-  const path = '/api/v2/flows/outcomes/divisionviews';
+  const _path = '/api/v2/flows/outcomes/divisionviews';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4200,21 +4200,21 @@ export async function getFlowsValidateJob(client, jobId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/flows/validate/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/flows/validate/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4231,16 +4231,16 @@ export async function patchArchitectGrammar(client, grammarId, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/grammars/{grammarId}';
-  path = path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
+  let _path = '/api/v2/architect/grammars/{grammarId}';
+  _path = _path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4259,17 +4259,17 @@ export async function patchArchitectGrammarLanguage(client, grammarId, languageC
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/grammars/{grammarId}/languages/{languageCode}';
-  path = path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
-  path = path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
+  let _path = '/api/v2/architect/grammars/{grammarId}/languages/{languageCode}';
+  _path = _path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
+  _path = _path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4286,15 +4286,15 @@ export async function patchFlowsInstancesSettingsExecutiondata(client, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/flows/instances/settings/executiondata';
+  const _path = '/api/v2/flows/instances/settings/executiondata';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4312,15 +4312,15 @@ export async function postArchitectDependencytrackingBuild(client, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/architect/dependencytracking/build';
+  const _path = '/api/v2/architect/dependencytracking/build';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4336,15 +4336,15 @@ export async function postArchitectEmergencygroups(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/architect/emergencygroups';
+  const _path = '/api/v2/architect/emergencygroups';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4363,17 +4363,17 @@ export async function postArchitectGrammarLanguageFilesDtmf(client, grammarId, l
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/grammars/{grammarId}/languages/{languageCode}/files/dtmf';
-  path = path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
-  path = path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
+  let _path = '/api/v2/architect/grammars/{grammarId}/languages/{languageCode}/files/dtmf';
+  _path = _path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
+  _path = _path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4392,17 +4392,17 @@ export async function postArchitectGrammarLanguageFilesVoice(client, grammarId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/grammars/{grammarId}/languages/{languageCode}/files/voice';
-  path = path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
-  path = path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
+  let _path = '/api/v2/architect/grammars/{grammarId}/languages/{languageCode}/files/voice';
+  _path = _path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
+  _path = _path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4420,16 +4420,16 @@ export async function postArchitectGrammarLanguages(client, grammarId, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/grammars/{grammarId}/languages';
-  path = path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
+  let _path = '/api/v2/architect/grammars/{grammarId}/languages';
+  _path = _path.replace('{' + 'grammarId' + '}', encodeURIComponent(String(grammarId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4446,15 +4446,15 @@ export async function postArchitectGrammars(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/architect/grammars';
+  const _path = '/api/v2/architect/grammars';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4471,15 +4471,15 @@ export async function postArchitectIvrs(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/architect/ivrs';
+  const _path = '/api/v2/architect/ivrs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4498,16 +4498,16 @@ export async function postArchitectPromptHistory(client, promptId, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/prompts/{promptId}/history';
-  path = path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
+  let _path = '/api/v2/architect/prompts/{promptId}/history';
+  _path = _path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4524,16 +4524,16 @@ export async function postArchitectPromptResources(client, promptId, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/prompts/{promptId}/resources';
-  path = path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
+  let _path = '/api/v2/architect/prompts/{promptId}/resources';
+  _path = _path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4550,15 +4550,15 @@ export async function postArchitectPrompts(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/architect/prompts';
+  const _path = '/api/v2/architect/prompts';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4575,15 +4575,15 @@ export async function postArchitectSchedulegroups(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/architect/schedulegroups';
+  const _path = '/api/v2/architect/schedulegroups';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4600,15 +4600,15 @@ export async function postArchitectSchedules(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/architect/schedules';
+  const _path = '/api/v2/architect/schedules';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4627,16 +4627,16 @@ export async function postArchitectSystempromptHistory(client, promptId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/systemprompts/{promptId}/history';
-  path = path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
+  let _path = '/api/v2/architect/systemprompts/{promptId}/history';
+  _path = _path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4653,16 +4653,16 @@ export async function postArchitectSystempromptResources(client, promptId, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/systemprompts/{promptId}/resources';
-  path = path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
+  let _path = '/api/v2/architect/systemprompts/{promptId}/resources';
+  _path = _path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4681,16 +4681,16 @@ export async function postFlowHistory(client, flowId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/{flowId}/history';
-  path = path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
+  let _path = '/api/v2/flows/{flowId}/history';
+  _path = _path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4709,21 +4709,21 @@ export async function postFlowInstancesSettingsLoglevels(client, flowId, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/flows/{flowId}/instances/settings/loglevels';
-  path = path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
+  let _path = '/api/v2/flows/{flowId}/instances/settings/loglevels';
+  _path = _path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4741,16 +4741,16 @@ export async function postFlowVersions(client, flowId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/{flowId}/versions';
-  path = path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
+  let _path = '/api/v2/flows/{flowId}/versions';
+  _path = _path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4767,18 +4767,18 @@ export async function postFlows(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { language, signal } = options || {};
-  const path = '/api/v2/flows';
+  const _path = '/api/v2/flows';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (language !== undefined && language !== null) {
-    query.set('language', String(language));
+    _query.set('language', String(language));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4797,18 +4797,18 @@ export async function postFlowsActionsCheckin(client, flow, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/flows/actions/checkin';
+  const _path = '/api/v2/flows/actions/checkin';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (flow !== undefined && flow !== null) {
-    query.set('flow', String(flow));
+    _query.set('flow', String(flow));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4824,18 +4824,18 @@ export async function postFlowsActionsCheckout(client, flow, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/flows/actions/checkout';
+  const _path = '/api/v2/flows/actions/checkout';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (flow !== undefined && flow !== null) {
-    query.set('flow', String(flow));
+    _query.set('flow', String(flow));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4851,18 +4851,18 @@ export async function postFlowsActionsDeactivate(client, flow, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/flows/actions/deactivate';
+  const _path = '/api/v2/flows/actions/deactivate';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (flow !== undefined && flow !== null) {
-    query.set('flow', String(flow));
+    _query.set('flow', String(flow));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4880,21 +4880,21 @@ export async function postFlowsActionsPublish(client, flow, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { version, signal } = options || {};
-  const path = '/api/v2/flows/actions/publish';
+  const _path = '/api/v2/flows/actions/publish';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (flow !== undefined && flow !== null) {
-    query.set('flow', String(flow));
+    _query.set('flow', String(flow));
   }
   if (version !== undefined && version !== null) {
-    query.set('version', String(version));
+    _query.set('version', String(version));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4910,18 +4910,18 @@ export async function postFlowsActionsRevert(client, flow, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/flows/actions/revert';
+  const _path = '/api/v2/flows/actions/revert';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (flow !== undefined && flow !== null) {
-    query.set('flow', String(flow));
+    _query.set('flow', String(flow));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4939,18 +4939,18 @@ export async function postFlowsActionsUnlock(client, flow, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/flows/actions/unlock';
+  const _path = '/api/v2/flows/actions/unlock';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (flow !== undefined && flow !== null) {
-    query.set('flow', String(flow));
+    _query.set('flow', String(flow));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4968,16 +4968,16 @@ export async function postFlowsDatatableExportJobs(client, datatableId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/datatables/{datatableId}/export/jobs';
-  path = path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
+  let _path = '/api/v2/flows/datatables/{datatableId}/export/jobs';
+  _path = _path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4996,16 +4996,16 @@ export async function postFlowsDatatableImportCsvJobs(client, datatableId, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/datatables/{datatableId}/import/csv/jobs';
-  path = path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
+  let _path = '/api/v2/flows/datatables/{datatableId}/import/csv/jobs';
+  _path = _path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5026,16 +5026,16 @@ export async function postFlowsDatatableImportJobs(client, datatableId, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/datatables/{datatableId}/import/jobs';
-  path = path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
+  let _path = '/api/v2/flows/datatables/{datatableId}/import/jobs';
+  _path = _path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5060,16 +5060,16 @@ export async function postFlowsDatatableRows(client, datatableId, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/datatables/{datatableId}/rows';
-  path = path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
+  let _path = '/api/v2/flows/datatables/{datatableId}/rows';
+  _path = _path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5088,15 +5088,15 @@ export async function postFlowsDatatables(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/flows/datatables';
+  const _path = '/api/v2/flows/datatables';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5115,15 +5115,15 @@ export async function postFlowsExecutions(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/flows/executions';
+  const _path = '/api/v2/flows/executions';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5140,15 +5140,15 @@ export async function postFlowsExportJobs(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/flows/export/jobs';
+  const _path = '/api/v2/flows/export/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5167,18 +5167,18 @@ export async function postFlowsInstancesJobs(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/flows/instances/jobs';
+  const _path = '/api/v2/flows/instances/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5197,21 +5197,21 @@ export async function postFlowsInstancesQuery(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { indexOnly, pageSize, signal } = options || {};
-  const path = '/api/v2/flows/instances/query';
+  const _path = '/api/v2/flows/instances/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (indexOnly !== undefined && indexOnly !== null) {
-    query.set('indexOnly', String(indexOnly));
+    _query.set('indexOnly', String(indexOnly));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5228,15 +5228,15 @@ export async function postFlowsJobs(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/flows/jobs';
+  const _path = '/api/v2/flows/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5253,15 +5253,15 @@ export async function postFlowsMilestones(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/flows/milestones';
+  const _path = '/api/v2/flows/milestones';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5280,15 +5280,15 @@ export async function postFlowsOutcomes(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/flows/outcomes';
+  const _path = '/api/v2/flows/outcomes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5305,15 +5305,15 @@ export async function postFlowsValidateJobs(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/flows/validate/jobs';
+  const _path = '/api/v2/flows/validate/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5331,16 +5331,16 @@ export async function putArchitectEmergencygroup(client, emergencyGroupId, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/emergencygroups/{emergencyGroupId}';
-  path = path.replace('{' + 'emergencyGroupId' + '}', encodeURIComponent(String(emergencyGroupId)));
+  let _path = '/api/v2/architect/emergencygroups/{emergencyGroupId}';
+  _path = _path.replace('{' + 'emergencyGroupId' + '}', encodeURIComponent(String(emergencyGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5358,16 +5358,16 @@ export async function putArchitectIvr(client, ivrId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/ivrs/{ivrId}';
-  path = path.replace('{' + 'ivrId' + '}', encodeURIComponent(String(ivrId)));
+  let _path = '/api/v2/architect/ivrs/{ivrId}';
+  _path = _path.replace('{' + 'ivrId' + '}', encodeURIComponent(String(ivrId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5385,16 +5385,16 @@ export async function putArchitectIvrIdentityresolution(client, ivrId, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/ivrs/{ivrId}/identityresolution';
-  path = path.replace('{' + 'ivrId' + '}', encodeURIComponent(String(ivrId)));
+  let _path = '/api/v2/architect/ivrs/{ivrId}/identityresolution';
+  _path = _path.replace('{' + 'ivrId' + '}', encodeURIComponent(String(ivrId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5412,16 +5412,16 @@ export async function putArchitectPrompt(client, promptId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/prompts/{promptId}';
-  path = path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
+  let _path = '/api/v2/architect/prompts/{promptId}';
+  _path = _path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5440,17 +5440,17 @@ export async function putArchitectPromptResource(client, promptId, languageCode,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/prompts/{promptId}/resources/{languageCode}';
-  path = path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
-  path = path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
+  let _path = '/api/v2/architect/prompts/{promptId}/resources/{languageCode}';
+  _path = _path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
+  _path = _path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5468,16 +5468,16 @@ export async function putArchitectSchedule(client, scheduleId, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/schedules/{scheduleId}';
-  path = path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
+  let _path = '/api/v2/architect/schedules/{scheduleId}';
+  _path = _path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5495,16 +5495,16 @@ export async function putArchitectSchedulegroup(client, scheduleGroupId, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/schedulegroups/{scheduleGroupId}';
-  path = path.replace('{' + 'scheduleGroupId' + '}', encodeURIComponent(String(scheduleGroupId)));
+  let _path = '/api/v2/architect/schedulegroups/{scheduleGroupId}';
+  _path = _path.replace('{' + 'scheduleGroupId' + '}', encodeURIComponent(String(scheduleGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5523,17 +5523,17 @@ export async function putArchitectSystempromptResource(client, promptId, languag
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/architect/systemprompts/{promptId}/resources/{languageCode}';
-  path = path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
-  path = path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
+  let _path = '/api/v2/architect/systemprompts/{promptId}/resources/{languageCode}';
+  _path = _path.replace('{' + 'promptId' + '}', encodeURIComponent(String(promptId)));
+  _path = _path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5551,16 +5551,16 @@ export async function putFlow(client, flowId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/{flowId}';
-  path = path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
+  let _path = '/api/v2/flows/{flowId}';
+  _path = _path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5580,21 +5580,21 @@ export async function putFlowInstancesSettingsLoglevels(client, flowId, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/flows/{flowId}/instances/settings/loglevels';
-  path = path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
+  let _path = '/api/v2/flows/{flowId}/instances/settings/loglevels';
+  _path = _path.replace('{' + 'flowId' + '}', encodeURIComponent(String(flowId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5614,19 +5614,19 @@ export async function putFlowsDatatable(client, datatableId, body, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/flows/datatables/{datatableId}';
-  path = path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
+  let _path = '/api/v2/flows/datatables/{datatableId}';
+  _path = _path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5652,17 +5652,17 @@ export async function putFlowsDatatableRow(client, datatableId, rowId, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/datatables/{datatableId}/rows/{rowId}';
-  path = path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
-  path = path.replace('{' + 'rowId' + '}', encodeURIComponent(String(rowId)));
+  let _path = '/api/v2/flows/datatables/{datatableId}/rows/{rowId}';
+  _path = _path.replace('{' + 'datatableId' + '}', encodeURIComponent(String(datatableId)));
+  _path = _path.replace('{' + 'rowId' + '}', encodeURIComponent(String(rowId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5679,20 +5679,20 @@ export async function putFlowsInstancesSettingsLoglevelsDefault(client, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/flows/instances/settings/loglevels/default';
+  const _path = '/api/v2/flows/instances/settings/loglevels/default';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5710,16 +5710,16 @@ export async function putFlowsMilestone(client, milestoneId, body, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/milestones/{milestoneId}';
-  path = path.replace('{' + 'milestoneId' + '}', encodeURIComponent(String(milestoneId)));
+  let _path = '/api/v2/flows/milestones/{milestoneId}';
+  _path = _path.replace('{' + 'milestoneId' + '}', encodeURIComponent(String(milestoneId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5737,16 +5737,16 @@ export async function putFlowsOutcome(client, flowOutcomeId, body, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/flows/outcomes/{flowOutcomeId}';
-  path = path.replace('{' + 'flowOutcomeId' + '}', encodeURIComponent(String(flowOutcomeId)));
+  let _path = '/api/v2/flows/outcomes/{flowOutcomeId}';
+  _path = _path.replace('{' + 'flowOutcomeId' + '}', encodeURIComponent(String(flowOutcomeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

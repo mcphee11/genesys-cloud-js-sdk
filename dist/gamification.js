@@ -11,16 +11,16 @@ export async function deleteEmployeeperformanceExternalmetricsDefinition(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/employeeperformance/externalmetrics/definitions/{metricId}';
-  path = path.replace('{' + 'metricId' + '}', encodeURIComponent(String(metricId)));
+  let _path = '/api/v2/employeeperformance/externalmetrics/definitions/{metricId}';
+  _path = _path.replace('{' + 'metricId' + '}', encodeURIComponent(String(metricId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,16 +36,16 @@ export async function deleteGamificationContest(client, contestId, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/contests/{contestId}';
-  path = path.replace('{' + 'contestId' + '}', encodeURIComponent(String(contestId)));
+  let _path = '/api/v2/gamification/contests/{contestId}';
+  _path = _path.replace('{' + 'contestId' + '}', encodeURIComponent(String(contestId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -61,16 +61,16 @@ export async function getEmployeeperformanceExternalmetricsDefinition(client, me
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/employeeperformance/externalmetrics/definitions/{metricId}';
-  path = path.replace('{' + 'metricId' + '}', encodeURIComponent(String(metricId)));
+  let _path = '/api/v2/employeeperformance/externalmetrics/definitions/{metricId}';
+  _path = _path.replace('{' + 'metricId' + '}', encodeURIComponent(String(metricId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -85,21 +85,21 @@ export async function getEmployeeperformanceExternalmetricsDefinitions(client, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/employeeperformance/externalmetrics/definitions';
+  const _path = '/api/v2/employeeperformance/externalmetrics/definitions';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -139,16 +139,16 @@ export async function getGamificationContest(client, contestId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/contests/{contestId}';
-  path = path.replace('{' + 'contestId' + '}', encodeURIComponent(String(contestId)));
+  let _path = '/api/v2/gamification/contests/{contestId}';
+  _path = _path.replace('{' + 'contestId' + '}', encodeURIComponent(String(contestId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -164,28 +164,28 @@ export async function getGamificationContestAgentsScores(client, contestId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, workday, returnsView, signal } = options || {};
-  let path = '/api/v2/gamification/contests/{contestId}/agents/scores';
-  path = path.replace('{' + 'contestId' + '}', encodeURIComponent(String(contestId)));
+  let _path = '/api/v2/gamification/contests/{contestId}/agents/scores';
+  _path = _path.replace('{' + 'contestId' + '}', encodeURIComponent(String(contestId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (workday !== undefined && workday !== null) {
-    query.set('workday', String(workday));
+    _query.set('workday', String(workday));
   }
   if (returnsView !== undefined && returnsView !== null) {
-    query.set('returnsView', String(returnsView));
+    _query.set('returnsView', String(returnsView));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -226,28 +226,28 @@ export async function getGamificationContestAgentsScoresMe(client, contestId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, workday, returnsView, signal } = options || {};
-  let path = '/api/v2/gamification/contests/{contestId}/agents/scores/me';
-  path = path.replace('{' + 'contestId' + '}', encodeURIComponent(String(contestId)));
+  let _path = '/api/v2/gamification/contests/{contestId}/agents/scores/me';
+  _path = _path.replace('{' + 'contestId' + '}', encodeURIComponent(String(contestId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (workday !== undefined && workday !== null) {
-    query.set('workday', String(workday));
+    _query.set('workday', String(workday));
   }
   if (returnsView !== undefined && returnsView !== null) {
-    query.set('returnsView', String(returnsView));
+    _query.set('returnsView', String(returnsView));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -288,16 +288,16 @@ export async function getGamificationContestAgentsScoresTrends(client, contestId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/contests/{contestId}/agents/scores/trends';
-  path = path.replace('{' + 'contestId' + '}', encodeURIComponent(String(contestId)));
+  let _path = '/api/v2/gamification/contests/{contestId}/agents/scores/trends';
+  _path = _path.replace('{' + 'contestId' + '}', encodeURIComponent(String(contestId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -313,16 +313,16 @@ export async function getGamificationContestAgentsScoresTrendsMe(client, contest
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/contests/{contestId}/agents/scores/trends/me';
-  path = path.replace('{' + 'contestId' + '}', encodeURIComponent(String(contestId)));
+  let _path = '/api/v2/gamification/contests/{contestId}/agents/scores/trends/me';
+  _path = _path.replace('{' + 'contestId' + '}', encodeURIComponent(String(contestId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -339,17 +339,17 @@ export async function getGamificationContestPrizeimage(client, contestId, prizeI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/contests/{contestId}/prizeimages/{prizeImageId}';
-  path = path.replace('{' + 'contestId' + '}', encodeURIComponent(String(contestId)));
-  path = path.replace('{' + 'prizeImageId' + '}', encodeURIComponent(String(prizeImageId)));
+  let _path = '/api/v2/gamification/contests/{contestId}/prizeimages/{prizeImageId}';
+  _path = _path.replace('{' + 'contestId' + '}', encodeURIComponent(String(contestId)));
+  _path = _path.replace('{' + 'prizeImageId' + '}', encodeURIComponent(String(prizeImageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -364,38 +364,38 @@ export async function getGamificationContests(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, dateStart, dateEnd, status, sortBy, sortOrder, signal } = options || {};
-  const path = '/api/v2/gamification/contests';
+  const _path = '/api/v2/gamification/contests';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (dateStart !== undefined && dateStart !== null) {
-    query.set('dateStart', String(dateStart));
+    _query.set('dateStart', String(dateStart));
   }
   if (dateEnd !== undefined && dateEnd !== null) {
-    query.set('dateEnd', String(dateEnd));
+    _query.set('dateEnd', String(dateEnd));
   }
   if (Array.isArray(status)) {
     for (const item of status) {
-      if (item !== undefined && item !== null) query.append('status', String(item));
+      if (item !== undefined && item !== null) _query.append('status', String(item));
     }
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -434,41 +434,41 @@ export async function getGamificationContestsMe(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, dateStart, dateEnd, status, sortBy, sortOrder, view, signal } = options || {};
-  const path = '/api/v2/gamification/contests/me';
+  const _path = '/api/v2/gamification/contests/me';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (dateStart !== undefined && dateStart !== null) {
-    query.set('dateStart', String(dateStart));
+    _query.set('dateStart', String(dateStart));
   }
   if (dateEnd !== undefined && dateEnd !== null) {
-    query.set('dateEnd', String(dateEnd));
+    _query.set('dateEnd', String(dateEnd));
   }
   if (Array.isArray(status)) {
     for (const item of status) {
-      if (item !== undefined && item !== null) query.append('status', String(item));
+      if (item !== undefined && item !== null) _query.append('status', String(item));
     }
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (view !== undefined && view !== null) {
-    query.set('view', String(view));
+    _query.set('view', String(view));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -512,51 +512,51 @@ export async function getGamificationInsights(client, filterType, filterId, gran
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortKey, sortMetricId, sortOrder, userIds, reportsTo, signal } = options || {};
-  const path = '/api/v2/gamification/insights';
+  const _path = '/api/v2/gamification/insights';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (filterType !== undefined && filterType !== null) {
-    query.set('filterType', String(filterType));
+    _query.set('filterType', String(filterType));
   }
   if (filterId !== undefined && filterId !== null) {
-    query.set('filterId', String(filterId));
+    _query.set('filterId', String(filterId));
   }
   if (granularity !== undefined && granularity !== null) {
-    query.set('granularity', String(granularity));
+    _query.set('granularity', String(granularity));
   }
   if (comparativePeriodStartWorkday !== undefined && comparativePeriodStartWorkday !== null) {
-    query.set('comparativePeriodStartWorkday', String(comparativePeriodStartWorkday));
+    _query.set('comparativePeriodStartWorkday', String(comparativePeriodStartWorkday));
   }
   if (primaryPeriodStartWorkday !== undefined && primaryPeriodStartWorkday !== null) {
-    query.set('primaryPeriodStartWorkday', String(primaryPeriodStartWorkday));
+    _query.set('primaryPeriodStartWorkday', String(primaryPeriodStartWorkday));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortKey !== undefined && sortKey !== null) {
-    query.set('sortKey', String(sortKey));
+    _query.set('sortKey', String(sortKey));
   }
   if (sortMetricId !== undefined && sortMetricId !== null) {
-    query.set('sortMetricId', String(sortMetricId));
+    _query.set('sortMetricId', String(sortMetricId));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (userIds !== undefined && userIds !== null) {
-    query.set('userIds', String(userIds));
+    _query.set('userIds', String(userIds));
   }
   if (reportsTo !== undefined && reportsTo !== null) {
-    query.set('reportsTo', String(reportsTo));
+    _query.set('reportsTo', String(reportsTo));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -605,30 +605,30 @@ export async function getGamificationInsightsDetails(client, filterType, filterI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/gamification/insights/details';
+  const _path = '/api/v2/gamification/insights/details';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (filterType !== undefined && filterType !== null) {
-    query.set('filterType', String(filterType));
+    _query.set('filterType', String(filterType));
   }
   if (filterId !== undefined && filterId !== null) {
-    query.set('filterId', String(filterId));
+    _query.set('filterId', String(filterId));
   }
   if (granularity !== undefined && granularity !== null) {
-    query.set('granularity', String(granularity));
+    _query.set('granularity', String(granularity));
   }
   if (comparativePeriodStartWorkday !== undefined && comparativePeriodStartWorkday !== null) {
-    query.set('comparativePeriodStartWorkday', String(comparativePeriodStartWorkday));
+    _query.set('comparativePeriodStartWorkday', String(comparativePeriodStartWorkday));
   }
   if (primaryPeriodStartWorkday !== undefined && primaryPeriodStartWorkday !== null) {
-    query.set('primaryPeriodStartWorkday', String(primaryPeriodStartWorkday));
+    _query.set('primaryPeriodStartWorkday', String(primaryPeriodStartWorkday));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -650,36 +650,36 @@ export async function getGamificationInsightsGroupsTrends(client, filterType, fi
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/gamification/insights/groups/trends';
+  const _path = '/api/v2/gamification/insights/groups/trends';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (filterType !== undefined && filterType !== null) {
-    query.set('filterType', String(filterType));
+    _query.set('filterType', String(filterType));
   }
   if (filterId !== undefined && filterId !== null) {
-    query.set('filterId', String(filterId));
+    _query.set('filterId', String(filterId));
   }
   if (granularity !== undefined && granularity !== null) {
-    query.set('granularity', String(granularity));
+    _query.set('granularity', String(granularity));
   }
   if (comparativePeriodStartWorkday !== undefined && comparativePeriodStartWorkday !== null) {
-    query.set('comparativePeriodStartWorkday', String(comparativePeriodStartWorkday));
+    _query.set('comparativePeriodStartWorkday', String(comparativePeriodStartWorkday));
   }
   if (comparativePeriodEndWorkday !== undefined && comparativePeriodEndWorkday !== null) {
-    query.set('comparativePeriodEndWorkday', String(comparativePeriodEndWorkday));
+    _query.set('comparativePeriodEndWorkday', String(comparativePeriodEndWorkday));
   }
   if (primaryPeriodStartWorkday !== undefined && primaryPeriodStartWorkday !== null) {
-    query.set('primaryPeriodStartWorkday', String(primaryPeriodStartWorkday));
+    _query.set('primaryPeriodStartWorkday', String(primaryPeriodStartWorkday));
   }
   if (primaryPeriodEndWorkday !== undefined && primaryPeriodEndWorkday !== null) {
-    query.set('primaryPeriodEndWorkday', String(primaryPeriodEndWorkday));
+    _query.set('primaryPeriodEndWorkday', String(primaryPeriodEndWorkday));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -701,36 +701,36 @@ export async function getGamificationInsightsGroupsTrendsAll(client, filterType,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/gamification/insights/groups/trends/all';
+  const _path = '/api/v2/gamification/insights/groups/trends/all';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (filterType !== undefined && filterType !== null) {
-    query.set('filterType', String(filterType));
+    _query.set('filterType', String(filterType));
   }
   if (filterId !== undefined && filterId !== null) {
-    query.set('filterId', String(filterId));
+    _query.set('filterId', String(filterId));
   }
   if (granularity !== undefined && granularity !== null) {
-    query.set('granularity', String(granularity));
+    _query.set('granularity', String(granularity));
   }
   if (comparativePeriodStartWorkday !== undefined && comparativePeriodStartWorkday !== null) {
-    query.set('comparativePeriodStartWorkday', String(comparativePeriodStartWorkday));
+    _query.set('comparativePeriodStartWorkday', String(comparativePeriodStartWorkday));
   }
   if (comparativePeriodEndWorkday !== undefined && comparativePeriodEndWorkday !== null) {
-    query.set('comparativePeriodEndWorkday', String(comparativePeriodEndWorkday));
+    _query.set('comparativePeriodEndWorkday', String(comparativePeriodEndWorkday));
   }
   if (primaryPeriodStartWorkday !== undefined && primaryPeriodStartWorkday !== null) {
-    query.set('primaryPeriodStartWorkday', String(primaryPeriodStartWorkday));
+    _query.set('primaryPeriodStartWorkday', String(primaryPeriodStartWorkday));
   }
   if (primaryPeriodEndWorkday !== undefined && primaryPeriodEndWorkday !== null) {
-    query.set('primaryPeriodEndWorkday', String(primaryPeriodEndWorkday));
+    _query.set('primaryPeriodEndWorkday', String(primaryPeriodEndWorkday));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -749,33 +749,33 @@ export async function getGamificationInsightsManagers(client, filterType, filter
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/gamification/insights/managers';
+  const _path = '/api/v2/gamification/insights/managers';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (filterType !== undefined && filterType !== null) {
-    query.set('filterType', String(filterType));
+    _query.set('filterType', String(filterType));
   }
   if (filterId !== undefined && filterId !== null) {
-    query.set('filterId', String(filterId));
+    _query.set('filterId', String(filterId));
   }
   if (granularity !== undefined && granularity !== null) {
-    query.set('granularity', String(granularity));
+    _query.set('granularity', String(granularity));
   }
   if (startWorkday !== undefined && startWorkday !== null) {
-    query.set('startWorkday', String(startWorkday));
+    _query.set('startWorkday', String(startWorkday));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -794,30 +794,30 @@ export async function getGamificationInsightsMembers(client, filterType, filterI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { reportsTo, signal } = options || {};
-  const path = '/api/v2/gamification/insights/members';
+  const _path = '/api/v2/gamification/insights/members';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (filterType !== undefined && filterType !== null) {
-    query.set('filterType', String(filterType));
+    _query.set('filterType', String(filterType));
   }
   if (filterId !== undefined && filterId !== null) {
-    query.set('filterId', String(filterId));
+    _query.set('filterId', String(filterId));
   }
   if (granularity !== undefined && granularity !== null) {
-    query.set('granularity', String(granularity));
+    _query.set('granularity', String(granularity));
   }
   if (startWorkday !== undefined && startWorkday !== null) {
-    query.set('startWorkday', String(startWorkday));
+    _query.set('startWorkday', String(startWorkday));
   }
   if (reportsTo !== undefined && reportsTo !== null) {
-    query.set('reportsTo', String(reportsTo));
+    _query.set('reportsTo', String(reportsTo));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -838,45 +838,45 @@ export async function getGamificationInsightsRankings(client, filterType, filter
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { sortMetricId, sectionSize, userIds, reportsTo, signal } = options || {};
-  const path = '/api/v2/gamification/insights/rankings';
+  const _path = '/api/v2/gamification/insights/rankings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (filterType !== undefined && filterType !== null) {
-    query.set('filterType', String(filterType));
+    _query.set('filterType', String(filterType));
   }
   if (filterId !== undefined && filterId !== null) {
-    query.set('filterId', String(filterId));
+    _query.set('filterId', String(filterId));
   }
   if (granularity !== undefined && granularity !== null) {
-    query.set('granularity', String(granularity));
+    _query.set('granularity', String(granularity));
   }
   if (comparativePeriodStartWorkday !== undefined && comparativePeriodStartWorkday !== null) {
-    query.set('comparativePeriodStartWorkday', String(comparativePeriodStartWorkday));
+    _query.set('comparativePeriodStartWorkday', String(comparativePeriodStartWorkday));
   }
   if (primaryPeriodStartWorkday !== undefined && primaryPeriodStartWorkday !== null) {
-    query.set('primaryPeriodStartWorkday', String(primaryPeriodStartWorkday));
+    _query.set('primaryPeriodStartWorkday', String(primaryPeriodStartWorkday));
   }
   if (sortKey !== undefined && sortKey !== null) {
-    query.set('sortKey', String(sortKey));
+    _query.set('sortKey', String(sortKey));
   }
   if (sortMetricId !== undefined && sortMetricId !== null) {
-    query.set('sortMetricId', String(sortMetricId));
+    _query.set('sortMetricId', String(sortMetricId));
   }
   if (sectionSize !== undefined && sectionSize !== null) {
-    query.set('sectionSize', String(sectionSize));
+    _query.set('sectionSize', String(sectionSize));
   }
   if (userIds !== undefined && userIds !== null) {
-    query.set('userIds', String(userIds));
+    _query.set('userIds', String(userIds));
   }
   if (reportsTo !== undefined && reportsTo !== null) {
-    query.set('reportsTo', String(reportsTo));
+    _query.set('reportsTo', String(reportsTo));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -898,36 +898,36 @@ export async function getGamificationInsightsTrends(client, filterType, filterId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/gamification/insights/trends';
+  const _path = '/api/v2/gamification/insights/trends';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (filterType !== undefined && filterType !== null) {
-    query.set('filterType', String(filterType));
+    _query.set('filterType', String(filterType));
   }
   if (filterId !== undefined && filterId !== null) {
-    query.set('filterId', String(filterId));
+    _query.set('filterId', String(filterId));
   }
   if (granularity !== undefined && granularity !== null) {
-    query.set('granularity', String(granularity));
+    _query.set('granularity', String(granularity));
   }
   if (comparativePeriodStartWorkday !== undefined && comparativePeriodStartWorkday !== null) {
-    query.set('comparativePeriodStartWorkday', String(comparativePeriodStartWorkday));
+    _query.set('comparativePeriodStartWorkday', String(comparativePeriodStartWorkday));
   }
   if (comparativePeriodEndWorkday !== undefined && comparativePeriodEndWorkday !== null) {
-    query.set('comparativePeriodEndWorkday', String(comparativePeriodEndWorkday));
+    _query.set('comparativePeriodEndWorkday', String(comparativePeriodEndWorkday));
   }
   if (primaryPeriodStartWorkday !== undefined && primaryPeriodStartWorkday !== null) {
-    query.set('primaryPeriodStartWorkday', String(primaryPeriodStartWorkday));
+    _query.set('primaryPeriodStartWorkday', String(primaryPeriodStartWorkday));
   }
   if (primaryPeriodEndWorkday !== undefined && primaryPeriodEndWorkday !== null) {
-    query.set('primaryPeriodEndWorkday', String(primaryPeriodEndWorkday));
+    _query.set('primaryPeriodEndWorkday', String(primaryPeriodEndWorkday));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -948,31 +948,31 @@ export async function getGamificationInsightsUserDetails(client, userId, filterT
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/insights/users/{userId}/details';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/gamification/insights/users/{userId}/details';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (filterType !== undefined && filterType !== null) {
-    query.set('filterType', String(filterType));
+    _query.set('filterType', String(filterType));
   }
   if (filterId !== undefined && filterId !== null) {
-    query.set('filterId', String(filterId));
+    _query.set('filterId', String(filterId));
   }
   if (granularity !== undefined && granularity !== null) {
-    query.set('granularity', String(granularity));
+    _query.set('granularity', String(granularity));
   }
   if (comparativePeriodStartWorkday !== undefined && comparativePeriodStartWorkday !== null) {
-    query.set('comparativePeriodStartWorkday', String(comparativePeriodStartWorkday));
+    _query.set('comparativePeriodStartWorkday', String(comparativePeriodStartWorkday));
   }
   if (primaryPeriodStartWorkday !== undefined && primaryPeriodStartWorkday !== null) {
-    query.set('primaryPeriodStartWorkday', String(primaryPeriodStartWorkday));
+    _query.set('primaryPeriodStartWorkday', String(primaryPeriodStartWorkday));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -995,37 +995,37 @@ export async function getGamificationInsightsUserTrends(client, userId, filterTy
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/insights/users/{userId}/trends';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/gamification/insights/users/{userId}/trends';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (filterType !== undefined && filterType !== null) {
-    query.set('filterType', String(filterType));
+    _query.set('filterType', String(filterType));
   }
   if (filterId !== undefined && filterId !== null) {
-    query.set('filterId', String(filterId));
+    _query.set('filterId', String(filterId));
   }
   if (granularity !== undefined && granularity !== null) {
-    query.set('granularity', String(granularity));
+    _query.set('granularity', String(granularity));
   }
   if (comparativePeriodStartWorkday !== undefined && comparativePeriodStartWorkday !== null) {
-    query.set('comparativePeriodStartWorkday', String(comparativePeriodStartWorkday));
+    _query.set('comparativePeriodStartWorkday', String(comparativePeriodStartWorkday));
   }
   if (comparativePeriodEndWorkday !== undefined && comparativePeriodEndWorkday !== null) {
-    query.set('comparativePeriodEndWorkday', String(comparativePeriodEndWorkday));
+    _query.set('comparativePeriodEndWorkday', String(comparativePeriodEndWorkday));
   }
   if (primaryPeriodStartWorkday !== undefined && primaryPeriodStartWorkday !== null) {
-    query.set('primaryPeriodStartWorkday', String(primaryPeriodStartWorkday));
+    _query.set('primaryPeriodStartWorkday', String(primaryPeriodStartWorkday));
   }
   if (primaryPeriodEndWorkday !== undefined && primaryPeriodEndWorkday !== null) {
-    query.set('primaryPeriodEndWorkday', String(primaryPeriodEndWorkday));
+    _query.set('primaryPeriodEndWorkday', String(primaryPeriodEndWorkday));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1042,24 +1042,24 @@ export async function getGamificationLeaderboard(client, startWorkday, endWorkda
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { metricId, signal } = options || {};
-  const path = '/api/v2/gamification/leaderboard';
+  const _path = '/api/v2/gamification/leaderboard';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (startWorkday !== undefined && startWorkday !== null) {
-    query.set('startWorkday', String(startWorkday));
+    _query.set('startWorkday', String(startWorkday));
   }
   if (endWorkday !== undefined && endWorkday !== null) {
-    query.set('endWorkday', String(endWorkday));
+    _query.set('endWorkday', String(endWorkday));
   }
   if (metricId !== undefined && metricId !== null) {
-    query.set('metricId', String(metricId));
+    _query.set('metricId', String(metricId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1078,30 +1078,30 @@ export async function getGamificationLeaderboardAll(client, filterType, filterId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { metricId, signal } = options || {};
-  const path = '/api/v2/gamification/leaderboard/all';
+  const _path = '/api/v2/gamification/leaderboard/all';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (filterType !== undefined && filterType !== null) {
-    query.set('filterType', String(filterType));
+    _query.set('filterType', String(filterType));
   }
   if (filterId !== undefined && filterId !== null) {
-    query.set('filterId', String(filterId));
+    _query.set('filterId', String(filterId));
   }
   if (startWorkday !== undefined && startWorkday !== null) {
-    query.set('startWorkday', String(startWorkday));
+    _query.set('startWorkday', String(startWorkday));
   }
   if (endWorkday !== undefined && endWorkday !== null) {
-    query.set('endWorkday', String(endWorkday));
+    _query.set('endWorkday', String(endWorkday));
   }
   if (metricId !== undefined && metricId !== null) {
-    query.set('metricId', String(metricId));
+    _query.set('metricId', String(metricId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1118,21 +1118,21 @@ export async function getGamificationLeaderboardAllBestpoints(client, filterType
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/gamification/leaderboard/all/bestpoints';
+  const _path = '/api/v2/gamification/leaderboard/all/bestpoints';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (filterType !== undefined && filterType !== null) {
-    query.set('filterType', String(filterType));
+    _query.set('filterType', String(filterType));
   }
   if (filterId !== undefined && filterId !== null) {
-    query.set('filterId', String(filterId));
+    _query.set('filterId', String(filterId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1147,15 +1147,15 @@ export async function getGamificationLeaderboardBestpoints(client, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/gamification/leaderboard/bestpoints';
+  const _path = '/api/v2/gamification/leaderboard/bestpoints';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1171,16 +1171,16 @@ export async function getGamificationMetricdefinition(client, metricDefinitionId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/metricdefinitions/{metricDefinitionId}';
-  path = path.replace('{' + 'metricDefinitionId' + '}', encodeURIComponent(String(metricDefinitionId)));
+  let _path = '/api/v2/gamification/metricdefinitions/{metricDefinitionId}';
+  _path = _path.replace('{' + 'metricDefinitionId' + '}', encodeURIComponent(String(metricDefinitionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1197,15 +1197,15 @@ export async function getGamificationMetricdefinitions(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/gamification/metricdefinitions';
+  const _path = '/api/v2/gamification/metricdefinitions';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1221,16 +1221,16 @@ export async function getGamificationProfile(client, profileId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/profiles/{profileId}';
-  path = path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
+  let _path = '/api/v2/gamification/profiles/{profileId}';
+  _path = _path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1246,16 +1246,16 @@ export async function getGamificationProfileMembers(client, profileId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/profiles/{profileId}/members';
-  path = path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
+  let _path = '/api/v2/gamification/profiles/{profileId}/members';
+  _path = _path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1272,20 +1272,20 @@ export async function getGamificationProfileMetric(client, profileId, metricId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { workday, signal } = options || {};
-  let path = '/api/v2/gamification/profiles/{profileId}/metrics/{metricId}';
-  path = path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
-  path = path.replace('{' + 'metricId' + '}', encodeURIComponent(String(metricId)));
+  let _path = '/api/v2/gamification/profiles/{profileId}/metrics/{metricId}';
+  _path = _path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
+  _path = _path.replace('{' + 'metricId' + '}', encodeURIComponent(String(metricId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (workday !== undefined && workday !== null) {
-    query.set('workday', String(workday));
+    _query.set('workday', String(workday));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1301,27 +1301,27 @@ export async function getGamificationProfileMetrics(client, profileId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, workday, metricIds, signal } = options || {};
-  let path = '/api/v2/gamification/profiles/{profileId}/metrics';
-  path = path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
+  let _path = '/api/v2/gamification/profiles/{profileId}/metrics';
+  _path = _path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (workday !== undefined && workday !== null) {
-    query.set('workday', String(workday));
+    _query.set('workday', String(workday));
   }
   if (metricIds !== undefined && metricIds !== null) {
-    query.set('metricIds', String(metricIds));
+    _query.set('metricIds', String(metricIds));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1337,19 +1337,19 @@ export async function getGamificationProfileMetricsObjectivedetails(client, prof
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { workday, signal } = options || {};
-  let path = '/api/v2/gamification/profiles/{profileId}/metrics/objectivedetails';
-  path = path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
+  let _path = '/api/v2/gamification/profiles/{profileId}/metrics/objectivedetails';
+  _path = _path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (workday !== undefined && workday !== null) {
-    query.set('workday', String(workday));
+    _query.set('workday', String(workday));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1364,15 +1364,15 @@ export async function getGamificationProfiles(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/gamification/profiles';
+  const _path = '/api/v2/gamification/profiles';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1388,19 +1388,19 @@ export async function getGamificationProfilesUser(client, userId, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { workday, signal } = options || {};
-  let path = '/api/v2/gamification/profiles/users/{userId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/gamification/profiles/users/{userId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (workday !== undefined && workday !== null) {
-    query.set('workday', String(workday));
+    _query.set('workday', String(workday));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1415,18 +1415,18 @@ export async function getGamificationProfilesUsersMe(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { workday, signal } = options || {};
-  const path = '/api/v2/gamification/profiles/users/me';
+  const _path = '/api/v2/gamification/profiles/users/me';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (workday !== undefined && workday !== null) {
-    query.set('workday', String(workday));
+    _query.set('workday', String(workday));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1442,23 +1442,23 @@ export async function getGamificationScorecards(client, workday, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/gamification/scorecards';
+  const _path = '/api/v2/gamification/scorecards';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (workday !== undefined && workday !== null) {
-    query.set('workday', String(workday));
+    _query.set('workday', String(workday));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1475,21 +1475,21 @@ export async function getGamificationScorecardsAttendance(client, startWorkday, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/gamification/scorecards/attendance';
+  const _path = '/api/v2/gamification/scorecards/attendance';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (startWorkday !== undefined && startWorkday !== null) {
-    query.set('startWorkday', String(startWorkday));
+    _query.set('startWorkday', String(startWorkday));
   }
   if (endWorkday !== undefined && endWorkday !== null) {
-    query.set('endWorkday', String(endWorkday));
+    _query.set('endWorkday', String(endWorkday));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1504,15 +1504,15 @@ export async function getGamificationScorecardsBestpoints(client, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/gamification/scorecards/bestpoints';
+  const _path = '/api/v2/gamification/scorecards/bestpoints';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1528,18 +1528,18 @@ export async function getGamificationScorecardsPointsAlltime(client, endWorkday,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/gamification/scorecards/points/alltime';
+  const _path = '/api/v2/gamification/scorecards/points/alltime';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (endWorkday !== undefined && endWorkday !== null) {
-    query.set('endWorkday', String(endWorkday));
+    _query.set('endWorkday', String(endWorkday));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1555,18 +1555,18 @@ export async function getGamificationScorecardsPointsAverage(client, workday, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/gamification/scorecards/points/average';
+  const _path = '/api/v2/gamification/scorecards/points/average';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (workday !== undefined && workday !== null) {
-    query.set('workday', String(workday));
+    _query.set('workday', String(workday));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1583,24 +1583,24 @@ export async function getGamificationScorecardsPointsTrends(client, startWorkday
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { dayOfWeek, signal } = options || {};
-  const path = '/api/v2/gamification/scorecards/points/trends';
+  const _path = '/api/v2/gamification/scorecards/points/trends';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (startWorkday !== undefined && startWorkday !== null) {
-    query.set('startWorkday', String(startWorkday));
+    _query.set('startWorkday', String(startWorkday));
   }
   if (endWorkday !== undefined && endWorkday !== null) {
-    query.set('endWorkday', String(endWorkday));
+    _query.set('endWorkday', String(endWorkday));
   }
   if (dayOfWeek !== undefined && dayOfWeek !== null) {
-    query.set('dayOfWeek', String(dayOfWeek));
+    _query.set('dayOfWeek', String(dayOfWeek));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1620,30 +1620,30 @@ export async function getGamificationScorecardsProfileMetricUserValuesTrends(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { referenceWorkday, timeZone, signal } = options || {};
-  let path = '/api/v2/gamification/scorecards/profiles/{profileId}/metrics/{metricId}/users/{userId}/values/trends';
-  path = path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
-  path = path.replace('{' + 'metricId' + '}', encodeURIComponent(String(metricId)));
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/gamification/scorecards/profiles/{profileId}/metrics/{metricId}/users/{userId}/values/trends';
+  _path = _path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
+  _path = _path.replace('{' + 'metricId' + '}', encodeURIComponent(String(metricId)));
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (startWorkday !== undefined && startWorkday !== null) {
-    query.set('startWorkday', String(startWorkday));
+    _query.set('startWorkday', String(startWorkday));
   }
   if (endWorkday !== undefined && endWorkday !== null) {
-    query.set('endWorkday', String(endWorkday));
+    _query.set('endWorkday', String(endWorkday));
   }
   if (referenceWorkday !== undefined && referenceWorkday !== null) {
-    query.set('referenceWorkday', String(referenceWorkday));
+    _query.set('referenceWorkday', String(referenceWorkday));
   }
   if (timeZone !== undefined && timeZone !== null) {
-    query.set('timeZone', String(timeZone));
+    _query.set('timeZone', String(timeZone));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1663,35 +1663,35 @@ export async function getGamificationScorecardsProfileMetricUsersValuesTrends(cl
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { filterId, referenceWorkday, timeZone, signal } = options || {};
-  let path = '/api/v2/gamification/scorecards/profiles/{profileId}/metrics/{metricId}/users/values/trends';
-  path = path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
-  path = path.replace('{' + 'metricId' + '}', encodeURIComponent(String(metricId)));
+  let _path = '/api/v2/gamification/scorecards/profiles/{profileId}/metrics/{metricId}/users/values/trends';
+  _path = _path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
+  _path = _path.replace('{' + 'metricId' + '}', encodeURIComponent(String(metricId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (filterType !== undefined && filterType !== null) {
-    query.set('filterType', String(filterType));
+    _query.set('filterType', String(filterType));
   }
   if (startWorkday !== undefined && startWorkday !== null) {
-    query.set('startWorkday', String(startWorkday));
+    _query.set('startWorkday', String(startWorkday));
   }
   if (endWorkday !== undefined && endWorkday !== null) {
-    query.set('endWorkday', String(endWorkday));
+    _query.set('endWorkday', String(endWorkday));
   }
   if (filterId !== undefined && filterId !== null) {
-    query.set('filterId', String(filterId));
+    _query.set('filterId', String(filterId));
   }
   if (referenceWorkday !== undefined && referenceWorkday !== null) {
-    query.set('referenceWorkday', String(referenceWorkday));
+    _query.set('referenceWorkday', String(referenceWorkday));
   }
   if (timeZone !== undefined && timeZone !== null) {
-    query.set('timeZone', String(timeZone));
+    _query.set('timeZone', String(timeZone));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1710,32 +1710,32 @@ export async function getGamificationScorecardsProfileMetricValuesTrends(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { filterType, referenceWorkday, timeZone, signal } = options || {};
-  let path = '/api/v2/gamification/scorecards/profiles/{profileId}/metrics/{metricId}/values/trends';
-  path = path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
-  path = path.replace('{' + 'metricId' + '}', encodeURIComponent(String(metricId)));
+  let _path = '/api/v2/gamification/scorecards/profiles/{profileId}/metrics/{metricId}/values/trends';
+  _path = _path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
+  _path = _path.replace('{' + 'metricId' + '}', encodeURIComponent(String(metricId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (startWorkday !== undefined && startWorkday !== null) {
-    query.set('startWorkday', String(startWorkday));
+    _query.set('startWorkday', String(startWorkday));
   }
   if (endWorkday !== undefined && endWorkday !== null) {
-    query.set('endWorkday', String(endWorkday));
+    _query.set('endWorkday', String(endWorkday));
   }
   if (filterType !== undefined && filterType !== null) {
-    query.set('filterType', String(filterType));
+    _query.set('filterType', String(filterType));
   }
   if (referenceWorkday !== undefined && referenceWorkday !== null) {
-    query.set('referenceWorkday', String(referenceWorkday));
+    _query.set('referenceWorkday', String(referenceWorkday));
   }
   if (timeZone !== undefined && timeZone !== null) {
-    query.set('timeZone', String(timeZone));
+    _query.set('timeZone', String(timeZone));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1752,24 +1752,24 @@ export async function getGamificationScorecardsUser(client, userId, workday, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/gamification/scorecards/users/{userId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/gamification/scorecards/users/{userId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (workday !== undefined && workday !== null) {
-    query.set('workday', String(workday));
+    _query.set('workday', String(workday));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1787,22 +1787,22 @@ export async function getGamificationScorecardsUserAttendance(client, userId, st
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/scorecards/users/{userId}/attendance';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/gamification/scorecards/users/{userId}/attendance';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (startWorkday !== undefined && startWorkday !== null) {
-    query.set('startWorkday', String(startWorkday));
+    _query.set('startWorkday', String(startWorkday));
   }
   if (endWorkday !== undefined && endWorkday !== null) {
-    query.set('endWorkday', String(endWorkday));
+    _query.set('endWorkday', String(endWorkday));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1818,16 +1818,16 @@ export async function getGamificationScorecardsUserBestpoints(client, userId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/scorecards/users/{userId}/bestpoints';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/gamification/scorecards/users/{userId}/bestpoints';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1844,19 +1844,19 @@ export async function getGamificationScorecardsUserPointsAlltime(client, userId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/scorecards/users/{userId}/points/alltime';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/gamification/scorecards/users/{userId}/points/alltime';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (endWorkday !== undefined && endWorkday !== null) {
-    query.set('endWorkday', String(endWorkday));
+    _query.set('endWorkday', String(endWorkday));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1874,25 +1874,25 @@ export async function getGamificationScorecardsUserPointsTrends(client, userId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { dayOfWeek, signal } = options || {};
-  let path = '/api/v2/gamification/scorecards/users/{userId}/points/trends';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/gamification/scorecards/users/{userId}/points/trends';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (startWorkday !== undefined && startWorkday !== null) {
-    query.set('startWorkday', String(startWorkday));
+    _query.set('startWorkday', String(startWorkday));
   }
   if (endWorkday !== undefined && endWorkday !== null) {
-    query.set('endWorkday', String(endWorkday));
+    _query.set('endWorkday', String(endWorkday));
   }
   if (dayOfWeek !== undefined && dayOfWeek !== null) {
-    query.set('dayOfWeek', String(dayOfWeek));
+    _query.set('dayOfWeek', String(dayOfWeek));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1910,25 +1910,25 @@ export async function getGamificationScorecardsUserValuesTrends(client, userId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { timeZone, signal } = options || {};
-  let path = '/api/v2/gamification/scorecards/users/{userId}/values/trends';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/gamification/scorecards/users/{userId}/values/trends';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (startWorkday !== undefined && startWorkday !== null) {
-    query.set('startWorkday', String(startWorkday));
+    _query.set('startWorkday', String(startWorkday));
   }
   if (endWorkday !== undefined && endWorkday !== null) {
-    query.set('endWorkday', String(endWorkday));
+    _query.set('endWorkday', String(endWorkday));
   }
   if (timeZone !== undefined && timeZone !== null) {
-    query.set('timeZone', String(timeZone));
+    _query.set('timeZone', String(timeZone));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1946,24 +1946,24 @@ export async function getGamificationScorecardsUsersPointsAverage(client, filter
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/gamification/scorecards/users/points/average';
+  const _path = '/api/v2/gamification/scorecards/users/points/average';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (filterType !== undefined && filterType !== null) {
-    query.set('filterType', String(filterType));
+    _query.set('filterType', String(filterType));
   }
   if (filterId !== undefined && filterId !== null) {
-    query.set('filterId', String(filterId));
+    _query.set('filterId', String(filterId));
   }
   if (workday !== undefined && workday !== null) {
-    query.set('workday', String(workday));
+    _query.set('workday', String(workday));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1981,27 +1981,27 @@ export async function getGamificationScorecardsUsersValuesAverage(client, filter
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { timeZone, signal } = options || {};
-  const path = '/api/v2/gamification/scorecards/users/values/average';
+  const _path = '/api/v2/gamification/scorecards/users/values/average';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (filterType !== undefined && filterType !== null) {
-    query.set('filterType', String(filterType));
+    _query.set('filterType', String(filterType));
   }
   if (filterId !== undefined && filterId !== null) {
-    query.set('filterId', String(filterId));
+    _query.set('filterId', String(filterId));
   }
   if (workday !== undefined && workday !== null) {
-    query.set('workday', String(workday));
+    _query.set('workday', String(workday));
   }
   if (timeZone !== undefined && timeZone !== null) {
-    query.set('timeZone', String(timeZone));
+    _query.set('timeZone', String(timeZone));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2020,30 +2020,30 @@ export async function getGamificationScorecardsUsersValuesTrends(client, filterT
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { timeZone, signal } = options || {};
-  const path = '/api/v2/gamification/scorecards/users/values/trends';
+  const _path = '/api/v2/gamification/scorecards/users/values/trends';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (filterType !== undefined && filterType !== null) {
-    query.set('filterType', String(filterType));
+    _query.set('filterType', String(filterType));
   }
   if (filterId !== undefined && filterId !== null) {
-    query.set('filterId', String(filterId));
+    _query.set('filterId', String(filterId));
   }
   if (startWorkday !== undefined && startWorkday !== null) {
-    query.set('startWorkday', String(startWorkday));
+    _query.set('startWorkday', String(startWorkday));
   }
   if (endWorkday !== undefined && endWorkday !== null) {
-    query.set('endWorkday', String(endWorkday));
+    _query.set('endWorkday', String(endWorkday));
   }
   if (timeZone !== undefined && timeZone !== null) {
-    query.set('timeZone', String(timeZone));
+    _query.set('timeZone', String(timeZone));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2059,21 +2059,21 @@ export async function getGamificationScorecardsValuesAverage(client, workday, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { timeZone, signal } = options || {};
-  const path = '/api/v2/gamification/scorecards/values/average';
+  const _path = '/api/v2/gamification/scorecards/values/average';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (workday !== undefined && workday !== null) {
-    query.set('workday', String(workday));
+    _query.set('workday', String(workday));
   }
   if (timeZone !== undefined && timeZone !== null) {
-    query.set('timeZone', String(timeZone));
+    _query.set('timeZone', String(timeZone));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2090,30 +2090,30 @@ export async function getGamificationScorecardsValuesTrends(client, startWorkday
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { filterType, referenceWorkday, timeZone, signal } = options || {};
-  const path = '/api/v2/gamification/scorecards/values/trends';
+  const _path = '/api/v2/gamification/scorecards/values/trends';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (startWorkday !== undefined && startWorkday !== null) {
-    query.set('startWorkday', String(startWorkday));
+    _query.set('startWorkday', String(startWorkday));
   }
   if (endWorkday !== undefined && endWorkday !== null) {
-    query.set('endWorkday', String(endWorkday));
+    _query.set('endWorkday', String(endWorkday));
   }
   if (filterType !== undefined && filterType !== null) {
-    query.set('filterType', String(filterType));
+    _query.set('filterType', String(filterType));
   }
   if (referenceWorkday !== undefined && referenceWorkday !== null) {
-    query.set('referenceWorkday', String(referenceWorkday));
+    _query.set('referenceWorkday', String(referenceWorkday));
   }
   if (timeZone !== undefined && timeZone !== null) {
-    query.set('timeZone', String(timeZone));
+    _query.set('timeZone', String(timeZone));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2128,15 +2128,15 @@ export async function getGamificationStatus(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/gamification/status';
+  const _path = '/api/v2/gamification/status';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2152,16 +2152,16 @@ export async function getGamificationTemplate(client, templateId, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/templates/{templateId}';
-  path = path.replace('{' + 'templateId' + '}', encodeURIComponent(String(templateId)));
+  let _path = '/api/v2/gamification/templates/{templateId}';
+  _path = _path.replace('{' + 'templateId' + '}', encodeURIComponent(String(templateId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2176,15 +2176,15 @@ export async function getGamificationTemplates(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/gamification/templates';
+  const _path = '/api/v2/gamification/templates';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2201,16 +2201,16 @@ export async function patchEmployeeperformanceExternalmetricsDefinition(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/employeeperformance/externalmetrics/definitions/{metricId}';
-  path = path.replace('{' + 'metricId' + '}', encodeURIComponent(String(metricId)));
+  let _path = '/api/v2/employeeperformance/externalmetrics/definitions/{metricId}';
+  _path = _path.replace('{' + 'metricId' + '}', encodeURIComponent(String(metricId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2228,16 +2228,16 @@ export async function patchGamificationContest(client, contestId, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/contests/{contestId}';
-  path = path.replace('{' + 'contestId' + '}', encodeURIComponent(String(contestId)));
+  let _path = '/api/v2/gamification/contests/{contestId}';
+  _path = _path.replace('{' + 'contestId' + '}', encodeURIComponent(String(contestId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2254,15 +2254,15 @@ export async function postEmployeeperformanceExternalmetricsData(client, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/employeeperformance/externalmetrics/data';
+  const _path = '/api/v2/employeeperformance/externalmetrics/data';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2279,15 +2279,15 @@ export async function postEmployeeperformanceExternalmetricsDefinitions(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/employeeperformance/externalmetrics/definitions';
+  const _path = '/api/v2/employeeperformance/externalmetrics/definitions';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2304,15 +2304,15 @@ export async function postGamificationContests(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/gamification/contests';
+  const _path = '/api/v2/gamification/contests';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2329,15 +2329,15 @@ export async function postGamificationContestsUploadsPrizeimages(client, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/gamification/contests/uploads/prizeimages';
+  const _path = '/api/v2/gamification/contests/uploads/prizeimages';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2354,16 +2354,16 @@ export async function postGamificationProfileActivate(client, profileId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/profiles/{profileId}/activate';
-  path = path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
+  let _path = '/api/v2/gamification/profiles/{profileId}/activate';
+  _path = _path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2379,16 +2379,16 @@ export async function postGamificationProfileDeactivate(client, profileId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/profiles/{profileId}/deactivate';
-  path = path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
+  let _path = '/api/v2/gamification/profiles/{profileId}/deactivate';
+  _path = _path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2405,16 +2405,16 @@ export async function postGamificationProfileMembers(client, profileId, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/profiles/{profileId}/members';
-  path = path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
+  let _path = '/api/v2/gamification/profiles/{profileId}/members';
+  _path = _path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2432,16 +2432,16 @@ export async function postGamificationProfileMembersValidate(client, profileId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/profiles/{profileId}/members/validate';
-  path = path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
+  let _path = '/api/v2/gamification/profiles/{profileId}/members/validate';
+  _path = _path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2460,17 +2460,17 @@ export async function postGamificationProfileMetricLink(client, sourceProfileId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/profiles/{sourceProfileId}/metrics/{sourceMetricId}/link';
-  path = path.replace('{' + 'sourceProfileId' + '}', encodeURIComponent(String(sourceProfileId)));
-  path = path.replace('{' + 'sourceMetricId' + '}', encodeURIComponent(String(sourceMetricId)));
+  let _path = '/api/v2/gamification/profiles/{sourceProfileId}/metrics/{sourceMetricId}/link';
+  _path = _path.replace('{' + 'sourceProfileId' + '}', encodeURIComponent(String(sourceProfileId)));
+  _path = _path.replace('{' + 'sourceMetricId' + '}', encodeURIComponent(String(sourceMetricId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2488,16 +2488,16 @@ export async function postGamificationProfileMetrics(client, profileId, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/profiles/{profileId}/metrics';
-  path = path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
+  let _path = '/api/v2/gamification/profiles/{profileId}/metrics';
+  _path = _path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2514,18 +2514,18 @@ export async function postGamificationProfiles(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { copyMetrics, signal } = options || {};
-  const path = '/api/v2/gamification/profiles';
+  const _path = '/api/v2/gamification/profiles';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (copyMetrics !== undefined && copyMetrics !== null) {
-    query.set('copyMetrics', String(copyMetrics));
+    _query.set('copyMetrics', String(copyMetrics));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2543,16 +2543,16 @@ export async function postGamificationProfilesUserQuery(client, userId, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/profiles/users/{userId}/query';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/gamification/profiles/users/{userId}/query';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2569,15 +2569,15 @@ export async function postGamificationProfilesUsersMeQuery(client, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/gamification/profiles/users/me/query';
+  const _path = '/api/v2/gamification/profiles/users/me/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2595,16 +2595,16 @@ export async function putGamificationContest(client, contestId, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/contests/{contestId}';
-  path = path.replace('{' + 'contestId' + '}', encodeURIComponent(String(contestId)));
+  let _path = '/api/v2/gamification/contests/{contestId}';
+  _path = _path.replace('{' + 'contestId' + '}', encodeURIComponent(String(contestId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2622,16 +2622,16 @@ export async function putGamificationProfile(client, profileId, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/profiles/{profileId}';
-  path = path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
+  let _path = '/api/v2/gamification/profiles/{profileId}';
+  _path = _path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2650,17 +2650,17 @@ export async function putGamificationProfileMetric(client, profileId, metricId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gamification/profiles/{profileId}/metrics/{metricId}';
-  path = path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
-  path = path.replace('{' + 'metricId' + '}', encodeURIComponent(String(metricId)));
+  let _path = '/api/v2/gamification/profiles/{profileId}/metrics/{metricId}';
+  _path = _path.replace('{' + 'profileId' + '}', encodeURIComponent(String(profileId)));
+  _path = _path.replace('{' + 'metricId' + '}', encodeURIComponent(String(metricId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2677,15 +2677,15 @@ export async function putGamificationStatus(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/gamification/status';
+  const _path = '/api/v2/gamification/status';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

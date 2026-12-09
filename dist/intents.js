@@ -11,16 +11,16 @@ export async function deleteIntentsCategory(client, categoryId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/intents/categories/{categoryId}';
-  path = path.replace('{' + 'categoryId' + '}', encodeURIComponent(String(categoryId)));
+  let _path = '/api/v2/intents/categories/{categoryId}';
+  _path = _path.replace('{' + 'categoryId' + '}', encodeURIComponent(String(categoryId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,16 +36,16 @@ export async function deleteIntentsCustomerintent(client, customerIntentId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/intents/customerintents/{customerIntentId}';
-  path = path.replace('{' + 'customerIntentId' + '}', encodeURIComponent(String(customerIntentId)));
+  let _path = '/api/v2/intents/customerintents/{customerIntentId}';
+  _path = _path.replace('{' + 'customerIntentId' + '}', encodeURIComponent(String(customerIntentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -61,22 +61,22 @@ export async function getIntentsAssignmentsExternalcontact(client, externalConta
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  let path = '/api/v2/intents/assignments/externalcontacts/{externalContactId}';
-  path = path.replace('{' + 'externalContactId' + '}', encodeURIComponent(String(externalContactId)));
+  let _path = '/api/v2/intents/assignments/externalcontacts/{externalContactId}';
+  _path = _path.replace('{' + 'externalContactId' + '}', encodeURIComponent(String(externalContactId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -116,24 +116,24 @@ export async function getIntentsCategories(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, queryValue, signal } = options || {};
-  const path = '/api/v2/intents/categories';
+  const _path = '/api/v2/intents/categories';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (queryValue !== undefined && queryValue !== null) {
-    query.set('queryValue', String(queryValue));
+    _query.set('queryValue', String(queryValue));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -173,19 +173,19 @@ export async function getIntentsCategory(client, categoryId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeUsage, signal } = options || {};
-  let path = '/api/v2/intents/categories/{categoryId}';
-  path = path.replace('{' + 'categoryId' + '}', encodeURIComponent(String(categoryId)));
+  let _path = '/api/v2/intents/categories/{categoryId}';
+  _path = _path.replace('{' + 'categoryId' + '}', encodeURIComponent(String(categoryId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeUsage !== undefined && includeUsage !== null) {
-    query.set('includeUsage', String(includeUsage));
+    _query.set('includeUsage', String(includeUsage));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -201,19 +201,19 @@ export async function getIntentsCustomerintent(client, customerIntentId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeUsage, signal } = options || {};
-  let path = '/api/v2/intents/customerintents/{customerIntentId}';
-  path = path.replace('{' + 'customerIntentId' + '}', encodeURIComponent(String(customerIntentId)));
+  let _path = '/api/v2/intents/customerintents/{customerIntentId}';
+  _path = _path.replace('{' + 'customerIntentId' + '}', encodeURIComponent(String(customerIntentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeUsage !== undefined && includeUsage !== null) {
-    query.set('includeUsage', String(includeUsage));
+    _query.set('includeUsage', String(includeUsage));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -229,25 +229,25 @@ export async function getIntentsCustomerintentSourceintents(client, customerInte
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, queryValue, signal } = options || {};
-  let path = '/api/v2/intents/customerintents/{customerIntentId}/sourceintents';
-  path = path.replace('{' + 'customerIntentId' + '}', encodeURIComponent(String(customerIntentId)));
+  let _path = '/api/v2/intents/customerintents/{customerIntentId}/sourceintents';
+  _path = _path.replace('{' + 'customerIntentId' + '}', encodeURIComponent(String(customerIntentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (queryValue !== undefined && queryValue !== null) {
-    query.set('queryValue', String(queryValue));
+    _query.set('queryValue', String(queryValue));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -287,27 +287,27 @@ export async function getIntentsCustomerintents(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, queryValue, categoryId, signal } = options || {};
-  const path = '/api/v2/intents/customerintents';
+  const _path = '/api/v2/intents/customerintents';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (queryValue !== undefined && queryValue !== null) {
-    query.set('queryValue', String(queryValue));
+    _query.set('queryValue', String(queryValue));
   }
   if (categoryId !== undefined && categoryId !== null) {
-    query.set('categoryId', String(categoryId));
+    _query.set('categoryId', String(categoryId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -346,27 +346,27 @@ export async function getIntentsSourceintents(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, type, sourceId, signal } = options || {};
-  const path = '/api/v2/intents/sourceintents';
+  const _path = '/api/v2/intents/sourceintents';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (type !== undefined && type !== null) {
-    query.set('type', String(type));
+    _query.set('type', String(type));
   }
   if (sourceId !== undefined && sourceId !== null) {
-    query.set('sourceId', String(sourceId));
+    _query.set('sourceId', String(sourceId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -407,16 +407,16 @@ export async function patchIntentsCategory(client, categoryId, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/intents/categories/{categoryId}';
-  path = path.replace('{' + 'categoryId' + '}', encodeURIComponent(String(categoryId)));
+  let _path = '/api/v2/intents/categories/{categoryId}';
+  _path = _path.replace('{' + 'categoryId' + '}', encodeURIComponent(String(categoryId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -434,16 +434,16 @@ export async function patchIntentsCustomerintent(client, customerIntentId, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/intents/customerintents/{customerIntentId}';
-  path = path.replace('{' + 'customerIntentId' + '}', encodeURIComponent(String(customerIntentId)));
+  let _path = '/api/v2/intents/customerintents/{customerIntentId}';
+  _path = _path.replace('{' + 'customerIntentId' + '}', encodeURIComponent(String(customerIntentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -462,17 +462,17 @@ export async function postIntentsAssignmentsExternalcontactCustomerintentAssignm
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/intents/assignments/externalcontacts/{externalContactId}/customerintents/{customerIntentId}/assignment';
-  path = path.replace('{' + 'externalContactId' + '}', encodeURIComponent(String(externalContactId)));
-  path = path.replace('{' + 'customerIntentId' + '}', encodeURIComponent(String(customerIntentId)));
+  let _path = '/api/v2/intents/assignments/externalcontacts/{externalContactId}/customerintents/{customerIntentId}/assignment';
+  _path = _path.replace('{' + 'externalContactId' + '}', encodeURIComponent(String(externalContactId)));
+  _path = _path.replace('{' + 'customerIntentId' + '}', encodeURIComponent(String(customerIntentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -489,15 +489,15 @@ export async function postIntentsCategories(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/intents/categories';
+  const _path = '/api/v2/intents/categories';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -515,16 +515,16 @@ export async function postIntentsCustomerintentSourceintentsBulkAdd(client, cust
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/intents/customerintents/{customerIntentId}/sourceintents/bulk/add';
-  path = path.replace('{' + 'customerIntentId' + '}', encodeURIComponent(String(customerIntentId)));
+  let _path = '/api/v2/intents/customerintents/{customerIntentId}/sourceintents/bulk/add';
+  _path = _path.replace('{' + 'customerIntentId' + '}', encodeURIComponent(String(customerIntentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -542,16 +542,16 @@ export async function postIntentsCustomerintentSourceintentsBulkRemove(client, c
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/intents/customerintents/{customerIntentId}/sourceintents/bulk/remove';
-  path = path.replace('{' + 'customerIntentId' + '}', encodeURIComponent(String(customerIntentId)));
+  let _path = '/api/v2/intents/customerintents/{customerIntentId}/sourceintents/bulk/remove';
+  _path = _path.replace('{' + 'customerIntentId' + '}', encodeURIComponent(String(customerIntentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -568,15 +568,15 @@ export async function postIntentsCustomerintents(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/intents/customerintents';
+  const _path = '/api/v2/intents/customerintents';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -593,15 +593,15 @@ export async function postIntentsCustomerintentsBulkRetrieve(client, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/intents/customerintents/bulk/retrieve';
+  const _path = '/api/v2/intents/customerintents/bulk/retrieve';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

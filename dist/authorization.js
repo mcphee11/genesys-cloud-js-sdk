@@ -11,16 +11,16 @@ export async function deleteAuthorizationCustomattributesItemtype(client, itemTy
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/customattributes/itemtypes/{itemType}';
-  path = path.replace('{' + 'itemType' + '}', encodeURIComponent(String(itemType)));
+  let _path = '/api/v2/authorization/customattributes/itemtypes/{itemType}';
+  _path = _path.replace('{' + 'itemType' + '}', encodeURIComponent(String(itemType)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,19 +36,19 @@ export async function deleteAuthorizationDivision(client, divisionId, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { force, signal } = options || {};
-  let path = '/api/v2/authorization/divisions/{divisionId}';
-  path = path.replace('{' + 'divisionId' + '}', encodeURIComponent(String(divisionId)));
+  let _path = '/api/v2/authorization/divisions/{divisionId}';
+  _path = _path.replace('{' + 'divisionId' + '}', encodeURIComponent(String(divisionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (force !== undefined && force !== null) {
-    query.set('force', String(force));
+    _query.set('force', String(force));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -65,17 +65,17 @@ export async function deleteAuthorizationPoliciesTargetSubjectSubjectId(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/policies/targets/{targetName}/subject/{subjectId}';
-  path = path.replace('{' + 'targetName' + '}', encodeURIComponent(String(targetName)));
-  path = path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
+  let _path = '/api/v2/authorization/policies/targets/{targetName}/subject/{subjectId}';
+  _path = _path.replace('{' + 'targetName' + '}', encodeURIComponent(String(targetName)));
+  _path = _path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -91,16 +91,16 @@ export async function deleteAuthorizationRole(client, roleId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/roles/{roleId}';
-  path = path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
+  let _path = '/api/v2/authorization/roles/{roleId}';
+  _path = _path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -118,18 +118,18 @@ export async function deleteAuthorizationSubjectDivisionRole(client, subjectId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/subjects/{subjectId}/divisions/{divisionId}/roles/{roleId}';
-  path = path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
-  path = path.replace('{' + 'divisionId' + '}', encodeURIComponent(String(divisionId)));
-  path = path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
+  let _path = '/api/v2/authorization/subjects/{subjectId}/divisions/{divisionId}/roles/{roleId}';
+  _path = _path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
+  _path = _path.replace('{' + 'divisionId' + '}', encodeURIComponent(String(divisionId)));
+  _path = _path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -145,16 +145,16 @@ export async function getAuthorizationCustomattributesItemtype(client, itemType,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/customattributes/itemtypes/{itemType}';
-  path = path.replace('{' + 'itemType' + '}', encodeURIComponent(String(itemType)));
+  let _path = '/api/v2/authorization/customattributes/itemtypes/{itemType}';
+  _path = _path.replace('{' + 'itemType' + '}', encodeURIComponent(String(itemType)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -170,19 +170,19 @@ export async function getAuthorizationDivision(client, divisionId, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { objectCount, signal } = options || {};
-  let path = '/api/v2/authorization/divisions/{divisionId}';
-  path = path.replace('{' + 'divisionId' + '}', encodeURIComponent(String(divisionId)));
+  let _path = '/api/v2/authorization/divisions/{divisionId}';
+  _path = _path.replace('{' + 'divisionId' + '}', encodeURIComponent(String(divisionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (objectCount !== undefined && objectCount !== null) {
-    query.set('objectCount', String(objectCount));
+    _query.set('objectCount', String(objectCount));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -200,22 +200,22 @@ export async function getAuthorizationDivisionGrants(client, divisionId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  let path = '/api/v2/authorization/divisions/{divisionId}/grants';
-  path = path.replace('{' + 'divisionId' + '}', encodeURIComponent(String(divisionId)));
+  let _path = '/api/v2/authorization/divisions/{divisionId}/grants';
+  _path = _path.replace('{' + 'divisionId' + '}', encodeURIComponent(String(divisionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -258,46 +258,46 @@ export async function getAuthorizationDivisions(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, expand, nextPage, previousPage, objectCount, id, name, signal } = options || {};
-  const path = '/api/v2/authorization/divisions';
+  const _path = '/api/v2/authorization/divisions';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (previousPage !== undefined && previousPage !== null) {
-    query.set('previousPage', String(previousPage));
+    _query.set('previousPage', String(previousPage));
   }
   if (objectCount !== undefined && objectCount !== null) {
-    query.set('objectCount', String(objectCount));
+    _query.set('objectCount', String(objectCount));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -336,21 +336,21 @@ export async function getAuthorizationDivisionsDeleted(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  const path = '/api/v2/authorization/divisions/deleted';
+  const _path = '/api/v2/authorization/divisions/deleted';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -391,15 +391,15 @@ export async function getAuthorizationDivisionsHome(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/authorization/divisions/home';
+  const _path = '/api/v2/authorization/divisions/home';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -414,15 +414,15 @@ export async function getAuthorizationDivisionsLimit(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/authorization/divisions/limit';
+  const _path = '/api/v2/authorization/divisions/limit';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -439,32 +439,32 @@ export async function getAuthorizationDivisionsQuery(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, id, name, signal } = options || {};
-  const path = '/api/v2/authorization/divisions/query';
+  const _path = '/api/v2/authorization/divisions/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -483,21 +483,21 @@ export async function getAuthorizationDivisionspermittedMe(client, permission, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { name, signal } = options || {};
-  const path = '/api/v2/authorization/divisionspermitted/me';
+  const _path = '/api/v2/authorization/divisionspermitted/me';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (permission !== undefined && permission !== null) {
-    query.set('permission', String(permission));
+    _query.set('permission', String(permission));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -513,24 +513,24 @@ export async function getAuthorizationDivisionspermittedPagedMe(client, permissi
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  const path = '/api/v2/authorization/divisionspermitted/paged/me';
+  const _path = '/api/v2/authorization/divisionspermitted/paged/me';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (permission !== undefined && permission !== null) {
-    query.set('permission', String(permission));
+    _query.set('permission', String(permission));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -575,25 +575,25 @@ export async function getAuthorizationDivisionspermittedPagedSubjectId(client, s
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  let path = '/api/v2/authorization/divisionspermitted/paged/{subjectId}';
-  path = path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
+  let _path = '/api/v2/authorization/divisionspermitted/paged/{subjectId}';
+  _path = _path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (permission !== undefined && permission !== null) {
-    query.set('permission', String(permission));
+    _query.set('permission', String(permission));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -636,27 +636,27 @@ export async function getAuthorizationPermissions(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, queryType, query, signal } = options || {};
-  const path = '/api/v2/authorization/permissions';
+  const _path = '/api/v2/authorization/permissions';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (queryType !== undefined && queryType !== null) {
-    query.set('queryType', String(queryType));
+    _query.set('queryType', String(queryType));
   }
   if (query !== undefined && query !== null) {
-    query.set('query', String(query));
+    _query.set('query', String(query));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -695,21 +695,21 @@ export async function getAuthorizationPolicies(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, signal } = options || {};
-  const path = '/api/v2/authorization/policies';
+  const _path = '/api/v2/authorization/policies';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -725,22 +725,22 @@ export async function getAuthorizationPoliciesSubjectSubjectId(client, subjectId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, signal } = options || {};
-  let path = '/api/v2/authorization/policies/subject/{subjectId}';
-  path = path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
+  let _path = '/api/v2/authorization/policies/subject/{subjectId}';
+  _path = _path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -756,22 +756,22 @@ export async function getAuthorizationPoliciesTarget(client, targetName, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, signal } = options || {};
-  let path = '/api/v2/authorization/policies/targets/{targetName}';
-  path = path.replace('{' + 'targetName' + '}', encodeURIComponent(String(targetName)));
+  let _path = '/api/v2/authorization/policies/targets/{targetName}';
+  _path = _path.replace('{' + 'targetName' + '}', encodeURIComponent(String(targetName)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -788,17 +788,17 @@ export async function getAuthorizationPoliciesTargetSubjectSubjectId(client, tar
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/policies/targets/{targetName}/subject/{subjectId}';
-  path = path.replace('{' + 'targetName' + '}', encodeURIComponent(String(targetName)));
-  path = path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
+  let _path = '/api/v2/authorization/policies/targets/{targetName}/subject/{subjectId}';
+  _path = _path.replace('{' + 'targetName' + '}', encodeURIComponent(String(targetName)));
+  _path = _path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -813,15 +813,15 @@ export async function getAuthorizationPoliciesTargets(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/authorization/policies/targets';
+  const _path = '/api/v2/authorization/policies/targets';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -837,16 +837,16 @@ export async function getAuthorizationPolicy(client, policyId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/policies/{policyId}';
-  path = path.replace('{' + 'policyId' + '}', encodeURIComponent(String(policyId)));
+  let _path = '/api/v2/authorization/policies/{policyId}';
+  _path = _path.replace('{' + 'policyId' + '}', encodeURIComponent(String(policyId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -862,16 +862,16 @@ export async function getAuthorizationPolicyAttributes(client, policyId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/policies/{policyId}/attributes';
-  path = path.replace('{' + 'policyId' + '}', encodeURIComponent(String(policyId)));
+  let _path = '/api/v2/authorization/policies/{policyId}/attributes';
+  _path = _path.replace('{' + 'policyId' + '}', encodeURIComponent(String(policyId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -888,15 +888,15 @@ export async function getAuthorizationProducts(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/authorization/products';
+  const _path = '/api/v2/authorization/products';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -914,24 +914,24 @@ export async function getAuthorizationRole(client, roleId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { userCount, expand, signal } = options || {};
-  let path = '/api/v2/authorization/roles/{roleId}';
-  path = path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
+  let _path = '/api/v2/authorization/roles/{roleId}';
+  _path = _path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (userCount !== undefined && userCount !== null) {
-    query.set('userCount', String(userCount));
+    _query.set('userCount', String(userCount));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -950,17 +950,17 @@ export async function getAuthorizationRoleComparedefaultRightRoleId(client, left
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/roles/{leftRoleId}/comparedefault/{rightRoleId}';
-  path = path.replace('{' + 'leftRoleId' + '}', encodeURIComponent(String(leftRoleId)));
-  path = path.replace('{' + 'rightRoleId' + '}', encodeURIComponent(String(rightRoleId)));
+  let _path = '/api/v2/authorization/roles/{leftRoleId}/comparedefault/{rightRoleId}';
+  _path = _path.replace('{' + 'leftRoleId' + '}', encodeURIComponent(String(leftRoleId)));
+  _path = _path.replace('{' + 'rightRoleId' + '}', encodeURIComponent(String(rightRoleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -978,36 +978,36 @@ export async function getAuthorizationRoleSubjectgrants(client, roleId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, expand, nextPage, previousPage, signal } = options || {};
-  let path = '/api/v2/authorization/roles/{roleId}/subjectgrants';
-  path = path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
+  let _path = '/api/v2/authorization/roles/{roleId}/subjectgrants';
+  _path = _path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (previousPage !== undefined && previousPage !== null) {
-    query.set('previousPage', String(previousPage));
+    _query.set('previousPage', String(previousPage));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1050,22 +1050,22 @@ export async function getAuthorizationRoleUsers(client, roleId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  let path = '/api/v2/authorization/roles/{roleId}/users';
-  path = path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
+  let _path = '/api/v2/authorization/roles/{roleId}/users';
+  _path = _path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1105,56 +1105,56 @@ export async function getAuthorizationRoles(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, expand, nextPage, previousPage, name, permission, defaultRoleId, userCount, id, signal } = options || {};
-  const path = '/api/v2/authorization/roles';
+  const _path = '/api/v2/authorization/roles';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (previousPage !== undefined && previousPage !== null) {
-    query.set('previousPage', String(previousPage));
+    _query.set('previousPage', String(previousPage));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(permission)) {
     for (const item of permission) {
-      if (item !== undefined && item !== null) query.append('permission', String(item));
+      if (item !== undefined && item !== null) _query.append('permission', String(item));
     }
   }
   if (Array.isArray(defaultRoleId)) {
     for (const item of defaultRoleId) {
-      if (item !== undefined && item !== null) query.append('defaultRoleId', String(item));
+      if (item !== undefined && item !== null) _query.append('defaultRoleId', String(item));
     }
   }
   if (userCount !== undefined && userCount !== null) {
-    query.set('userCount', String(userCount));
+    _query.set('userCount', String(userCount));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1193,15 +1193,15 @@ export async function getAuthorizationRolesSettings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/authorization/roles/settings';
+  const _path = '/api/v2/authorization/roles/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1216,15 +1216,15 @@ export async function getAuthorizationSettings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/authorization/settings';
+  const _path = '/api/v2/authorization/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1240,22 +1240,22 @@ export async function getAuthorizationSubject(client, subjectId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeDuplicates, includeFullRoles, signal } = options || {};
-  let path = '/api/v2/authorization/subjects/{subjectId}';
-  path = path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
+  let _path = '/api/v2/authorization/subjects/{subjectId}';
+  _path = _path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeDuplicates !== undefined && includeDuplicates !== null) {
-    query.set('includeDuplicates', String(includeDuplicates));
+    _query.set('includeDuplicates', String(includeDuplicates));
   }
   if (includeFullRoles !== undefined && includeFullRoles !== null) {
-    query.set('includeFullRoles', String(includeFullRoles));
+    _query.set('includeFullRoles', String(includeFullRoles));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1270,21 +1270,21 @@ export async function getAuthorizationSubjectsMe(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeDuplicates, includeFullRoles, signal } = options || {};
-  const path = '/api/v2/authorization/subjects/me';
+  const _path = '/api/v2/authorization/subjects/me';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeDuplicates !== undefined && includeDuplicates !== null) {
-    query.set('includeDuplicates', String(includeDuplicates));
+    _query.set('includeDuplicates', String(includeDuplicates));
   }
   if (includeFullRoles !== undefined && includeFullRoles !== null) {
-    query.set('includeFullRoles', String(includeFullRoles));
+    _query.set('includeFullRoles', String(includeFullRoles));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1299,20 +1299,20 @@ export async function getAuthorizationSubjectsRolecounts(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { id, signal } = options || {};
-  const path = '/api/v2/authorization/subjects/rolecounts';
+  const _path = '/api/v2/authorization/subjects/rolecounts';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1328,16 +1328,16 @@ export async function getUserRoles(client, subjectId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/users/{subjectId}/roles';
-  path = path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
+  let _path = '/api/v2/users/{subjectId}/roles';
+  _path = _path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1354,16 +1354,16 @@ export async function patchAuthorizationRole(client, roleId, body, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/roles/{roleId}';
-  path = path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
+  let _path = '/api/v2/authorization/roles/{roleId}';
+  _path = _path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1380,15 +1380,15 @@ export async function patchAuthorizationSettings(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/authorization/settings';
+  const _path = '/api/v2/authorization/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1406,16 +1406,16 @@ export async function postAuthorizationCustomattributesItemtype(client, itemType
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/customattributes/itemtypes/{itemType}';
-  path = path.replace('{' + 'itemType' + '}', encodeURIComponent(String(itemType)));
+  let _path = '/api/v2/authorization/customattributes/itemtypes/{itemType}';
+  _path = _path.replace('{' + 'itemType' + '}', encodeURIComponent(String(itemType)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1439,17 +1439,17 @@ export async function postAuthorizationDivisionObject(client, divisionId, object
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/divisions/{divisionId}/objects/{objectType}';
-  path = path.replace('{' + 'divisionId' + '}', encodeURIComponent(String(divisionId)));
-  path = path.replace('{' + 'objectType' + '}', encodeURIComponent(String(objectType)));
+  let _path = '/api/v2/authorization/divisions/{divisionId}/objects/{objectType}';
+  _path = _path.replace('{' + 'divisionId' + '}', encodeURIComponent(String(divisionId)));
+  _path = _path.replace('{' + 'objectType' + '}', encodeURIComponent(String(objectType)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1467,16 +1467,16 @@ export async function postAuthorizationDivisionRestore(client, divisionId, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/divisions/{divisionId}/restore';
-  path = path.replace('{' + 'divisionId' + '}', encodeURIComponent(String(divisionId)));
+  let _path = '/api/v2/authorization/divisions/{divisionId}/restore';
+  _path = _path.replace('{' + 'divisionId' + '}', encodeURIComponent(String(divisionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1493,15 +1493,15 @@ export async function postAuthorizationDivisions(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/authorization/divisions';
+  const _path = '/api/v2/authorization/divisions';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1519,19 +1519,19 @@ export async function postAuthorizationPoliciesTarget(client, targetName, body, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { skipLockoutCheck, signal } = options || {};
-  let path = '/api/v2/authorization/policies/targets/{targetName}';
-  path = path.replace('{' + 'targetName' + '}', encodeURIComponent(String(targetName)));
+  let _path = '/api/v2/authorization/policies/targets/{targetName}';
+  _path = _path.replace('{' + 'targetName' + '}', encodeURIComponent(String(targetName)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (skipLockoutCheck !== undefined && skipLockoutCheck !== null) {
-    query.set('skipLockoutCheck', String(skipLockoutCheck));
+    _query.set('skipLockoutCheck', String(skipLockoutCheck));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1549,16 +1549,16 @@ export async function postAuthorizationPoliciesTargetValidate(client, targetName
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/policies/targets/{targetName}/validate';
-  path = path.replace('{' + 'targetName' + '}', encodeURIComponent(String(targetName)));
+  let _path = '/api/v2/authorization/policies/targets/{targetName}/validate';
+  _path = _path.replace('{' + 'targetName' + '}', encodeURIComponent(String(targetName)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1576,16 +1576,16 @@ export async function postAuthorizationPolicySimulate(client, policyId, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/policies/{policyId}/simulate';
-  path = path.replace('{' + 'policyId' + '}', encodeURIComponent(String(policyId)));
+  let _path = '/api/v2/authorization/policies/{policyId}/simulate';
+  _path = _path.replace('{' + 'policyId' + '}', encodeURIComponent(String(policyId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1603,19 +1603,19 @@ export async function postAuthorizationRole(client, roleId, body, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { subjectType, signal } = options || {};
-  let path = '/api/v2/authorization/roles/{roleId}';
-  path = path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
+  let _path = '/api/v2/authorization/roles/{roleId}';
+  _path = _path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (subjectType !== undefined && subjectType !== null) {
-    query.set('subjectType', String(subjectType));
+    _query.set('subjectType', String(subjectType));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1636,17 +1636,17 @@ export async function postAuthorizationRoleComparedefaultRightRoleId(client, lef
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/roles/{leftRoleId}/comparedefault/{rightRoleId}';
-  path = path.replace('{' + 'leftRoleId' + '}', encodeURIComponent(String(leftRoleId)));
-  path = path.replace('{' + 'rightRoleId' + '}', encodeURIComponent(String(rightRoleId)));
+  let _path = '/api/v2/authorization/roles/{leftRoleId}/comparedefault/{rightRoleId}';
+  _path = _path.replace('{' + 'leftRoleId' + '}', encodeURIComponent(String(leftRoleId)));
+  _path = _path.replace('{' + 'rightRoleId' + '}', encodeURIComponent(String(rightRoleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1663,15 +1663,15 @@ export async function postAuthorizationRoles(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/authorization/roles';
+  const _path = '/api/v2/authorization/roles';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1689,18 +1689,18 @@ export async function postAuthorizationRolesDefault(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { force, signal } = options || {};
-  const path = '/api/v2/authorization/roles/default';
+  const _path = '/api/v2/authorization/roles/default';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (force !== undefined && force !== null) {
-    query.set('force', String(force));
+    _query.set('force', String(force));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1717,19 +1717,19 @@ export async function postAuthorizationSubjectBulkadd(client, subjectId, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { subjectType, signal } = options || {};
-  let path = '/api/v2/authorization/subjects/{subjectId}/bulkadd';
-  path = path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
+  let _path = '/api/v2/authorization/subjects/{subjectId}/bulkadd';
+  _path = _path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (subjectType !== undefined && subjectType !== null) {
-    query.set('subjectType', String(subjectType));
+    _query.set('subjectType', String(subjectType));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1747,16 +1747,16 @@ export async function postAuthorizationSubjectBulkremove(client, subjectId, body
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/subjects/{subjectId}/bulkremove';
-  path = path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
+  let _path = '/api/v2/authorization/subjects/{subjectId}/bulkremove';
+  _path = _path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1776,19 +1776,19 @@ export async function postAuthorizationSubjectBulkreplace(client, subjectId, bod
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { subjectType, signal } = options || {};
-  let path = '/api/v2/authorization/subjects/{subjectId}/bulkreplace';
-  path = path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
+  let _path = '/api/v2/authorization/subjects/{subjectId}/bulkreplace';
+  _path = _path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (subjectType !== undefined && subjectType !== null) {
-    query.set('subjectType', String(subjectType));
+    _query.set('subjectType', String(subjectType));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1807,21 +1807,21 @@ export async function postAuthorizationSubjectDivisionRole(client, subjectId, di
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { subjectType, signal } = options || {};
-  let path = '/api/v2/authorization/subjects/{subjectId}/divisions/{divisionId}/roles/{roleId}';
-  path = path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
-  path = path.replace('{' + 'divisionId' + '}', encodeURIComponent(String(divisionId)));
-  path = path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
+  let _path = '/api/v2/authorization/subjects/{subjectId}/divisions/{divisionId}/roles/{roleId}';
+  _path = _path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
+  _path = _path.replace('{' + 'divisionId' + '}', encodeURIComponent(String(divisionId)));
+  _path = _path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (subjectType !== undefined && subjectType !== null) {
-    query.set('subjectType', String(subjectType));
+    _query.set('subjectType', String(subjectType));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1838,16 +1838,16 @@ export async function postAuthorizationSubjectDivisionsQuery(client, subjectId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/subjects/{subjectId}/divisions/query';
-  path = path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
+  let _path = '/api/v2/authorization/subjects/{subjectId}/divisions/query';
+  _path = _path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1865,16 +1865,16 @@ export async function putAuthorizationDivision(client, divisionId, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/divisions/{divisionId}';
-  path = path.replace('{' + 'divisionId' + '}', encodeURIComponent(String(divisionId)));
+  let _path = '/api/v2/authorization/divisions/{divisionId}';
+  _path = _path.replace('{' + 'divisionId' + '}', encodeURIComponent(String(divisionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1892,19 +1892,19 @@ export async function putAuthorizationPoliciesTarget(client, targetName, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { skipLockoutCheck, signal } = options || {};
-  let path = '/api/v2/authorization/policies/targets/{targetName}';
-  path = path.replace('{' + 'targetName' + '}', encodeURIComponent(String(targetName)));
+  let _path = '/api/v2/authorization/policies/targets/{targetName}';
+  _path = _path.replace('{' + 'targetName' + '}', encodeURIComponent(String(targetName)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (skipLockoutCheck !== undefined && skipLockoutCheck !== null) {
-    query.set('skipLockoutCheck', String(skipLockoutCheck));
+    _query.set('skipLockoutCheck', String(skipLockoutCheck));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1922,19 +1922,19 @@ export async function putAuthorizationPolicy(client, policyId, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { skipLockoutCheck, signal } = options || {};
-  let path = '/api/v2/authorization/policies/{policyId}';
-  path = path.replace('{' + 'policyId' + '}', encodeURIComponent(String(policyId)));
+  let _path = '/api/v2/authorization/policies/{policyId}';
+  _path = _path.replace('{' + 'policyId' + '}', encodeURIComponent(String(policyId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (skipLockoutCheck !== undefined && skipLockoutCheck !== null) {
-    query.set('skipLockoutCheck', String(skipLockoutCheck));
+    _query.set('skipLockoutCheck', String(skipLockoutCheck));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1954,16 +1954,16 @@ export async function putAuthorizationRole(client, roleId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/roles/{roleId}';
-  path = path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
+  let _path = '/api/v2/authorization/roles/{roleId}';
+  _path = _path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1981,16 +1981,16 @@ export async function putAuthorizationRoleUsersAdd(client, roleId, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/roles/{roleId}/users/add';
-  path = path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
+  let _path = '/api/v2/authorization/roles/{roleId}/users/add';
+  _path = _path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2008,16 +2008,16 @@ export async function putAuthorizationRoleUsersRemove(client, roleId, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/authorization/roles/{roleId}/users/remove';
-  path = path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
+  let _path = '/api/v2/authorization/roles/{roleId}/users/remove';
+  _path = _path.replace('{' + 'roleId' + '}', encodeURIComponent(String(roleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2034,15 +2034,15 @@ export async function putAuthorizationRolesDefault(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/authorization/roles/default';
+  const _path = '/api/v2/authorization/roles/default';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2061,15 +2061,15 @@ export async function putAuthorizationRolesSettings(client, body, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/authorization/roles/settings';
+  const _path = '/api/v2/authorization/roles/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2087,16 +2087,16 @@ export async function putUserRoles(client, subjectId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/users/{subjectId}/roles';
-  path = path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
+  let _path = '/api/v2/users/{subjectId}/roles';
+  _path = _path.replace('{' + 'subjectId' + '}', encodeURIComponent(String(subjectId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

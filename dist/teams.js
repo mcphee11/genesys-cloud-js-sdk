@@ -11,16 +11,16 @@ export async function deleteTeam(client, teamId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/teams/{teamId}';
-  path = path.replace('{' + 'teamId' + '}', encodeURIComponent(String(teamId)));
+  let _path = '/api/v2/teams/{teamId}';
+  _path = _path.replace('{' + 'teamId' + '}', encodeURIComponent(String(teamId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -37,19 +37,19 @@ export async function deleteTeamMembers(client, teamId, id, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/teams/{teamId}/members';
-  path = path.replace('{' + 'teamId' + '}', encodeURIComponent(String(teamId)));
+  let _path = '/api/v2/teams/{teamId}/members';
+  _path = _path.replace('{' + 'teamId' + '}', encodeURIComponent(String(teamId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (id !== undefined && id !== null) {
-    query.set('id', String(id));
+    _query.set('id', String(id));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -65,19 +65,19 @@ export async function getTeam(client, teamId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/teams/{teamId}';
-  path = path.replace('{' + 'teamId' + '}', encodeURIComponent(String(teamId)));
+  let _path = '/api/v2/teams/{teamId}';
+  _path = _path.replace('{' + 'teamId' + '}', encodeURIComponent(String(teamId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -93,28 +93,28 @@ export async function getTeamMembers(client, teamId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, before, after, expand, signal } = options || {};
-  let path = '/api/v2/teams/{teamId}/members';
-  path = path.replace('{' + 'teamId' + '}', encodeURIComponent(String(teamId)));
+  let _path = '/api/v2/teams/{teamId}/members';
+  _path = _path.replace('{' + 'teamId' + '}', encodeURIComponent(String(teamId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -129,30 +129,30 @@ export async function getTeams(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, name, after, before, expand, signal } = options || {};
-  const path = '/api/v2/teams';
+  const _path = '/api/v2/teams';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -169,16 +169,16 @@ export async function patchTeam(client, teamId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/teams/{teamId}';
-  path = path.replace('{' + 'teamId' + '}', encodeURIComponent(String(teamId)));
+  let _path = '/api/v2/teams/{teamId}';
+  _path = _path.replace('{' + 'teamId' + '}', encodeURIComponent(String(teamId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -196,16 +196,16 @@ export async function postTeamMembers(client, teamId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/teams/{teamId}/members';
-  path = path.replace('{' + 'teamId' + '}', encodeURIComponent(String(teamId)));
+  let _path = '/api/v2/teams/{teamId}/members';
+  _path = _path.replace('{' + 'teamId' + '}', encodeURIComponent(String(teamId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -222,15 +222,15 @@ export async function postTeams(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/teams';
+  const _path = '/api/v2/teams';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -247,15 +247,15 @@ export async function postTeamsSearch(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/teams/search';
+  const _path = '/api/v2/teams/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

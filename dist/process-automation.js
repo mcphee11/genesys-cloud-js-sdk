@@ -11,16 +11,16 @@ export async function deleteProcessautomationScheduledtrigger(client, scheduledT
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/processautomation/scheduledtriggers/{scheduledTriggerId}';
-  path = path.replace('{' + 'scheduledTriggerId' + '}', encodeURIComponent(String(scheduledTriggerId)));
+  let _path = '/api/v2/processautomation/scheduledtriggers/{scheduledTriggerId}';
+  _path = _path.replace('{' + 'scheduledTriggerId' + '}', encodeURIComponent(String(scheduledTriggerId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,16 +36,16 @@ export async function deleteProcessautomationTrigger(client, triggerId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/processautomation/triggers/{triggerId}';
-  path = path.replace('{' + 'triggerId' + '}', encodeURIComponent(String(triggerId)));
+  let _path = '/api/v2/processautomation/triggers/{triggerId}';
+  _path = _path.replace('{' + 'triggerId' + '}', encodeURIComponent(String(triggerId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -61,16 +61,16 @@ export async function getProcessautomationScheduledtrigger(client, scheduledTrig
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/processautomation/scheduledtriggers/{scheduledTriggerId}';
-  path = path.replace('{' + 'scheduledTriggerId' + '}', encodeURIComponent(String(scheduledTriggerId)));
+  let _path = '/api/v2/processautomation/scheduledtriggers/{scheduledTriggerId}';
+  _path = _path.replace('{' + 'scheduledTriggerId' + '}', encodeURIComponent(String(scheduledTriggerId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -85,27 +85,27 @@ export async function getProcessautomationScheduledtriggers(client, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, enabled, signal } = options || {};
-  const path = '/api/v2/processautomation/scheduledtriggers';
+  const _path = '/api/v2/processautomation/scheduledtriggers';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (enabled !== undefined && enabled !== null) {
-    query.set('enabled', String(enabled));
+    _query.set('enabled', String(enabled));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -121,16 +121,16 @@ export async function getProcessautomationTrigger(client, triggerId, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/processautomation/triggers/{triggerId}';
-  path = path.replace('{' + 'triggerId' + '}', encodeURIComponent(String(triggerId)));
+  let _path = '/api/v2/processautomation/triggers/{triggerId}';
+  _path = _path.replace('{' + 'triggerId' + '}', encodeURIComponent(String(triggerId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -145,33 +145,33 @@ export async function getProcessautomationTriggers(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, topicName, enabled, hasDelayBy, signal } = options || {};
-  const path = '/api/v2/processautomation/triggers';
+  const _path = '/api/v2/processautomation/triggers';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (topicName !== undefined && topicName !== null) {
-    query.set('topicName', String(topicName));
+    _query.set('topicName', String(topicName));
   }
   if (enabled !== undefined && enabled !== null) {
-    query.set('enabled', String(enabled));
+    _query.set('enabled', String(enabled));
   }
   if (hasDelayBy !== undefined && hasDelayBy !== null) {
-    query.set('hasDelayBy', String(hasDelayBy));
+    _query.set('hasDelayBy', String(hasDelayBy));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -186,24 +186,24 @@ export async function getProcessautomationTriggersTopics(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, signal } = options || {};
-  const path = '/api/v2/processautomation/triggers/topics';
+  const _path = '/api/v2/processautomation/triggers/topics';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -219,15 +219,15 @@ export async function postProcessautomationScheduledtriggers(client, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/processautomation/scheduledtriggers';
+  const _path = '/api/v2/processautomation/scheduledtriggers';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -245,16 +245,16 @@ export async function postProcessautomationTriggerTest(client, triggerId, body, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/processautomation/triggers/{triggerId}/test';
-  path = path.replace('{' + 'triggerId' + '}', encodeURIComponent(String(triggerId)));
+  let _path = '/api/v2/processautomation/triggers/{triggerId}/test';
+  _path = _path.replace('{' + 'triggerId' + '}', encodeURIComponent(String(triggerId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -271,15 +271,15 @@ export async function postProcessautomationTriggers(client, body, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/processautomation/triggers';
+  const _path = '/api/v2/processautomation/triggers';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -297,16 +297,16 @@ export async function postProcessautomationTriggersTopicTest(client, topicName, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/processautomation/triggers/topics/{topicName}/test';
-  path = path.replace('{' + 'topicName' + '}', encodeURIComponent(String(topicName)));
+  let _path = '/api/v2/processautomation/triggers/topics/{topicName}/test';
+  _path = _path.replace('{' + 'topicName' + '}', encodeURIComponent(String(topicName)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -324,16 +324,16 @@ export async function putProcessautomationScheduledtrigger(client, scheduledTrig
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/processautomation/scheduledtriggers/{scheduledTriggerId}';
-  path = path.replace('{' + 'scheduledTriggerId' + '}', encodeURIComponent(String(scheduledTriggerId)));
+  let _path = '/api/v2/processautomation/scheduledtriggers/{scheduledTriggerId}';
+  _path = _path.replace('{' + 'scheduledTriggerId' + '}', encodeURIComponent(String(scheduledTriggerId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -351,16 +351,16 @@ export async function putProcessautomationTrigger(client, triggerId, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/processautomation/triggers/{triggerId}';
-  path = path.replace('{' + 'triggerId' + '}', encodeURIComponent(String(triggerId)));
+  let _path = '/api/v2/processautomation/triggers/{triggerId}';
+  _path = _path.replace('{' + 'triggerId' + '}', encodeURIComponent(String(triggerId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

@@ -11,16 +11,16 @@ export async function getGdprRequest(client, requestId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/gdpr/requests/{requestId}';
-  path = path.replace('{' + 'requestId' + '}', encodeURIComponent(String(requestId)));
+  let _path = '/api/v2/gdpr/requests/{requestId}';
+  _path = _path.replace('{' + 'requestId' + '}', encodeURIComponent(String(requestId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -35,21 +35,21 @@ export async function getGdprRequests(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/gdpr/requests';
+  const _path = '/api/v2/gdpr/requests';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -90,21 +90,21 @@ export async function getGdprSubjects(client, searchType, searchValue, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/gdpr/subjects';
+  const _path = '/api/v2/gdpr/subjects';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (searchType !== undefined && searchType !== null) {
-    query.set('searchType', String(searchType));
+    _query.set('searchType', String(searchType));
   }
   if (searchValue !== undefined && searchValue !== null) {
-    query.set('searchValue', String(searchValue));
+    _query.set('searchValue', String(searchValue));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -120,18 +120,18 @@ export async function postGdprRequests(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { deleteConfirmed, signal } = options || {};
-  const path = '/api/v2/gdpr/requests';
+  const _path = '/api/v2/gdpr/requests';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (deleteConfirmed !== undefined && deleteConfirmed !== null) {
-    query.set('deleteConfirmed', String(deleteConfirmed));
+    _query.set('deleteConfirmed', String(deleteConfirmed));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

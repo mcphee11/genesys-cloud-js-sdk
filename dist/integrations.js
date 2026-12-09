@@ -11,16 +11,16 @@ export async function deleteIntegration(client, integrationId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/{integrationId}';
-  path = path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
+  let _path = '/api/v2/integrations/{integrationId}';
+  _path = _path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,16 +36,16 @@ export async function deleteIntegrationsAction(client, actionId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/actions/{actionId}';
-  path = path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
+  let _path = '/api/v2/integrations/actions/{actionId}';
+  _path = _path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -61,16 +61,16 @@ export async function deleteIntegrationsActionDraft(client, actionId, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/actions/{actionId}/draft';
-  path = path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
+  let _path = '/api/v2/integrations/actions/{actionId}/draft';
+  _path = _path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -86,16 +86,16 @@ export async function deleteIntegrationsCredential(client, credentialId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/credentials/{credentialId}';
-  path = path.replace('{' + 'credentialId' + '}', encodeURIComponent(String(credentialId)));
+  let _path = '/api/v2/integrations/credentials/{credentialId}';
+  _path = _path.replace('{' + 'credentialId' + '}', encodeURIComponent(String(credentialId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -111,36 +111,36 @@ export async function getIntegration(client, integrationId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, expand, nextPage, previousPage, signal } = options || {};
-  let path = '/api/v2/integrations/{integrationId}';
-  path = path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
+  let _path = '/api/v2/integrations/{integrationId}';
+  _path = _path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (previousPage !== undefined && previousPage !== null) {
-    query.set('previousPage', String(previousPage));
+    _query.set('previousPage', String(previousPage));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -156,16 +156,16 @@ export async function getIntegrationConfigCurrent(client, integrationId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/{integrationId}/config/current';
-  path = path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
+  let _path = '/api/v2/integrations/{integrationId}/config/current';
+  _path = _path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -180,49 +180,49 @@ export async function getIntegrations(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, expand, nextPage, previousPage, ids, integrationType, reportedState, credentialId, signal } = options || {};
-  const path = '/api/v2/integrations';
+  const _path = '/api/v2/integrations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (previousPage !== undefined && previousPage !== null) {
-    query.set('previousPage', String(previousPage));
+    _query.set('previousPage', String(previousPage));
   }
   if (Array.isArray(ids)) {
     for (const item of ids) {
-      if (item !== undefined && item !== null) query.append('ids', String(item));
+      if (item !== undefined && item !== null) _query.append('ids', String(item));
     }
   }
   if (integrationType !== undefined && integrationType !== null) {
-    query.set('integrationType', String(integrationType));
+    _query.set('integrationType', String(integrationType));
   }
   if (reportedState !== undefined && reportedState !== null) {
-    query.set('reportedState', String(reportedState));
+    _query.set('reportedState', String(reportedState));
   }
   if (credentialId !== undefined && credentialId !== null) {
-    query.set('credentialId', String(credentialId));
+    _query.set('credentialId', String(credentialId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -262,25 +262,25 @@ export async function getIntegrationsAction(client, actionId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, flatten, includeConfig, signal } = options || {};
-  let path = '/api/v2/integrations/actions/{actionId}';
-  path = path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
+  let _path = '/api/v2/integrations/actions/{actionId}';
+  _path = _path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
   if (flatten !== undefined && flatten !== null) {
-    query.set('flatten', String(flatten));
+    _query.set('flatten', String(flatten));
   }
   if (includeConfig !== undefined && includeConfig !== null) {
-    query.set('includeConfig', String(includeConfig));
+    _query.set('includeConfig', String(includeConfig));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -296,25 +296,25 @@ export async function getIntegrationsActionDraft(client, actionId, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, flatten, includeConfig, signal } = options || {};
-  let path = '/api/v2/integrations/actions/{actionId}/draft';
-  path = path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
+  let _path = '/api/v2/integrations/actions/{actionId}/draft';
+  _path = _path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
   if (flatten !== undefined && flatten !== null) {
-    query.set('flatten', String(flatten));
+    _query.set('flatten', String(flatten));
   }
   if (includeConfig !== undefined && includeConfig !== null) {
-    query.set('includeConfig', String(includeConfig));
+    _query.set('includeConfig', String(includeConfig));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -330,16 +330,16 @@ export async function getIntegrationsActionDraftFunction(client, actionId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/actions/{actionId}/draft/function';
-  path = path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
+  let _path = '/api/v2/integrations/actions/{actionId}/draft/function';
+  _path = _path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -356,20 +356,20 @@ export async function getIntegrationsActionDraftSchema(client, actionId, fileNam
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { flatten, signal } = options || {};
-  let path = '/api/v2/integrations/actions/{actionId}/draft/schemas/{fileName}';
-  path = path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
-  path = path.replace('{' + 'fileName' + '}', encodeURIComponent(String(fileName)));
+  let _path = '/api/v2/integrations/actions/{actionId}/draft/schemas/{fileName}';
+  _path = _path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
+  _path = _path.replace('{' + 'fileName' + '}', encodeURIComponent(String(fileName)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (flatten !== undefined && flatten !== null) {
-    query.set('flatten', String(flatten));
+    _query.set('flatten', String(flatten));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -386,17 +386,17 @@ export async function getIntegrationsActionDraftTemplate(client, actionId, fileN
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/actions/{actionId}/draft/templates/{fileName}';
-  path = path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
-  path = path.replace('{' + 'fileName' + '}', encodeURIComponent(String(fileName)));
+  let _path = '/api/v2/integrations/actions/{actionId}/draft/templates/{fileName}';
+  _path = _path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
+  _path = _path.replace('{' + 'fileName' + '}', encodeURIComponent(String(fileName)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -412,16 +412,16 @@ export async function getIntegrationsActionDraftValidation(client, actionId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/actions/{actionId}/draft/validation';
-  path = path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
+  let _path = '/api/v2/integrations/actions/{actionId}/draft/validation';
+  _path = _path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -437,16 +437,16 @@ export async function getIntegrationsActionFunction(client, actionId, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/actions/{actionId}/function';
-  path = path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
+  let _path = '/api/v2/integrations/actions/{actionId}/function';
+  _path = _path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -463,20 +463,20 @@ export async function getIntegrationsActionSchema(client, actionId, fileName, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { flatten, signal } = options || {};
-  let path = '/api/v2/integrations/actions/{actionId}/schemas/{fileName}';
-  path = path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
-  path = path.replace('{' + 'fileName' + '}', encodeURIComponent(String(fileName)));
+  let _path = '/api/v2/integrations/actions/{actionId}/schemas/{fileName}';
+  _path = _path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
+  _path = _path.replace('{' + 'fileName' + '}', encodeURIComponent(String(fileName)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (flatten !== undefined && flatten !== null) {
-    query.set('flatten', String(flatten));
+    _query.set('flatten', String(flatten));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -493,17 +493,17 @@ export async function getIntegrationsActionTemplate(client, actionId, fileName, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/actions/{actionId}/templates/{fileName}';
-  path = path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
-  path = path.replace('{' + 'fileName' + '}', encodeURIComponent(String(fileName)));
+  let _path = '/api/v2/integrations/actions/{actionId}/templates/{fileName}';
+  _path = _path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
+  _path = _path.replace('{' + 'fileName' + '}', encodeURIComponent(String(fileName)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -518,51 +518,51 @@ export async function getIntegrationsActions(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, nextPage, previousPage, sortBy, sortOrder, category, name, ids, secure, includeAuthActions, includeConfig, signal } = options || {};
-  const path = '/api/v2/integrations/actions';
+  const _path = '/api/v2/integrations/actions';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (previousPage !== undefined && previousPage !== null) {
-    query.set('previousPage', String(previousPage));
+    _query.set('previousPage', String(previousPage));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (category !== undefined && category !== null) {
-    query.set('category', String(category));
+    _query.set('category', String(category));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (ids !== undefined && ids !== null) {
-    query.set('ids', String(ids));
+    _query.set('ids', String(ids));
   }
   if (secure !== undefined && secure !== null) {
-    query.set('secure', String(secure));
+    _query.set('secure', String(secure));
   }
   if (includeAuthActions !== undefined && includeAuthActions !== null) {
-    query.set('includeAuthActions', String(includeAuthActions));
+    _query.set('includeAuthActions', String(includeAuthActions));
   }
   if (includeConfig !== undefined && includeConfig !== null) {
-    query.set('includeConfig', String(includeConfig));
+    _query.set('includeConfig', String(includeConfig));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -601,36 +601,36 @@ export async function getIntegrationsActionsCategories(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, nextPage, previousPage, sortBy, sortOrder, secure, signal } = options || {};
-  const path = '/api/v2/integrations/actions/categories';
+  const _path = '/api/v2/integrations/actions/categories';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (previousPage !== undefined && previousPage !== null) {
-    query.set('previousPage', String(previousPage));
+    _query.set('previousPage', String(previousPage));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (secure !== undefined && secure !== null) {
-    query.set('secure', String(secure));
+    _query.set('secure', String(secure));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -669,21 +669,21 @@ export async function getIntegrationsActionsCertificates(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { status, type, signal } = options || {};
-  const path = '/api/v2/integrations/actions/certificates';
+  const _path = '/api/v2/integrations/actions/certificates';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (status !== undefined && status !== null) {
-    query.set('status', String(status));
+    _query.set('status', String(status));
   }
   if (type !== undefined && type !== null) {
-    query.set('type', String(type));
+    _query.set('type', String(type));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -698,15 +698,15 @@ export async function getIntegrationsActionsCertificatesTruststore(client, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/integrations/actions/certificates/truststore';
+  const _path = '/api/v2/integrations/actions/certificates/truststore';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -721,51 +721,51 @@ export async function getIntegrationsActionsDrafts(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, nextPage, previousPage, sortBy, sortOrder, category, name, ids, secure, includeAuthActions, includeConfig, signal } = options || {};
-  const path = '/api/v2/integrations/actions/drafts';
+  const _path = '/api/v2/integrations/actions/drafts';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (previousPage !== undefined && previousPage !== null) {
-    query.set('previousPage', String(previousPage));
+    _query.set('previousPage', String(previousPage));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (category !== undefined && category !== null) {
-    query.set('category', String(category));
+    _query.set('category', String(category));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (ids !== undefined && ids !== null) {
-    query.set('ids', String(ids));
+    _query.set('ids', String(ids));
   }
   if (secure !== undefined && secure !== null) {
-    query.set('secure', String(secure));
+    _query.set('secure', String(secure));
   }
   if (includeAuthActions !== undefined && includeAuthActions !== null) {
-    query.set('includeAuthActions', String(includeAuthActions));
+    _query.set('includeAuthActions', String(includeAuthActions));
   }
   if (includeConfig !== undefined && includeConfig !== null) {
-    query.set('includeConfig', String(includeConfig));
+    _query.set('includeConfig', String(includeConfig));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -804,15 +804,15 @@ export async function getIntegrationsActionsFunctionsRuntimes(client, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/integrations/actions/functions/runtimes';
+  const _path = '/api/v2/integrations/actions/functions/runtimes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -829,20 +829,20 @@ export async function getIntegrationsBotconnectorIntegrationIdBot(client, integr
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { version, signal } = options || {};
-  let path = '/api/v2/integrations/botconnector/{integrationId}/bots/{botId}';
-  path = path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
-  path = path.replace('{' + 'botId' + '}', encodeURIComponent(String(botId)));
+  let _path = '/api/v2/integrations/botconnector/{integrationId}/bots/{botId}';
+  _path = _path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
+  _path = _path.replace('{' + 'botId' + '}', encodeURIComponent(String(botId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (version !== undefined && version !== null) {
-    query.set('version', String(version));
+    _query.set('version', String(version));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -859,23 +859,23 @@ export async function getIntegrationsBotconnectorIntegrationIdBotVersions(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  let path = '/api/v2/integrations/botconnector/{integrationId}/bots/{botId}/versions';
-  path = path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
-  path = path.replace('{' + 'botId' + '}', encodeURIComponent(String(botId)));
+  let _path = '/api/v2/integrations/botconnector/{integrationId}/bots/{botId}/versions';
+  _path = _path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
+  _path = _path.replace('{' + 'botId' + '}', encodeURIComponent(String(botId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -917,16 +917,16 @@ export async function getIntegrationsBotconnectorIntegrationIdBots(client, integ
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/botconnector/{integrationId}/bots';
-  path = path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
+  let _path = '/api/v2/integrations/botconnector/{integrationId}/bots';
+  _path = _path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -942,22 +942,22 @@ export async function getIntegrationsBotconnectorIntegrationIdBotsSummaries(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  let path = '/api/v2/integrations/botconnector/{integrationId}/bots/summaries';
-  path = path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
+  let _path = '/api/v2/integrations/botconnector/{integrationId}/bots/summaries';
+  _path = _path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -997,35 +997,35 @@ export async function getIntegrationsClientapps(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, expand, nextPage, previousPage, signal } = options || {};
-  const path = '/api/v2/integrations/clientapps';
+  const _path = '/api/v2/integrations/clientapps';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (previousPage !== undefined && previousPage !== null) {
-    query.set('previousPage', String(previousPage));
+    _query.set('previousPage', String(previousPage));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1065,16 +1065,16 @@ export async function getIntegrationsCredential(client, credentialId, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/credentials/{credentialId}';
-  path = path.replace('{' + 'credentialId' + '}', encodeURIComponent(String(credentialId)));
+  let _path = '/api/v2/integrations/credentials/{credentialId}';
+  _path = _path.replace('{' + 'credentialId' + '}', encodeURIComponent(String(credentialId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1092,21 +1092,21 @@ export async function getIntegrationsCredentials(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  const path = '/api/v2/integrations/credentials';
+  const _path = '/api/v2/integrations/credentials';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1145,24 +1145,24 @@ export async function getIntegrationsCredentialsListing(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, signal } = options || {};
-  const path = '/api/v2/integrations/credentials/listing';
+  const _path = '/api/v2/integrations/credentials/listing';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1177,15 +1177,15 @@ export async function getIntegrationsCredentialsTypes(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/integrations/credentials/types';
+  const _path = '/api/v2/integrations/credentials/types';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1200,21 +1200,21 @@ export async function getIntegrationsSpeechAudioconnector(client, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  const path = '/api/v2/integrations/speech/audioconnector';
+  const _path = '/api/v2/integrations/speech/audioconnector';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1254,16 +1254,16 @@ export async function getIntegrationsSpeechAudioconnectorIntegrationId(client, i
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/speech/audioconnector/{integrationId}';
-  path = path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
+  let _path = '/api/v2/integrations/speech/audioconnector/{integrationId}';
+  _path = _path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1279,16 +1279,16 @@ export async function getIntegrationsSpeechDialogflowAgent(client, agentId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/speech/dialogflow/agents/{agentId}';
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  let _path = '/api/v2/integrations/speech/dialogflow/agents/{agentId}';
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1303,24 +1303,24 @@ export async function getIntegrationsSpeechDialogflowAgents(client, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, name, signal } = options || {};
-  const path = '/api/v2/integrations/speech/dialogflow/agents';
+  const _path = '/api/v2/integrations/speech/dialogflow/agents';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1360,16 +1360,16 @@ export async function getIntegrationsSpeechDialogflowcxAgent(client, agentId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/speech/dialogflowcx/agents/{agentId}';
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  let _path = '/api/v2/integrations/speech/dialogflowcx/agents/{agentId}';
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1384,24 +1384,24 @@ export async function getIntegrationsSpeechDialogflowcxAgents(client, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, name, signal } = options || {};
-  const path = '/api/v2/integrations/speech/dialogflowcx/agents';
+  const _path = '/api/v2/integrations/speech/dialogflowcx/agents';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1441,16 +1441,16 @@ export async function getIntegrationsSpeechLexBotAlias(client, aliasId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/speech/lex/bot/alias/{aliasId}';
-  path = path.replace('{' + 'aliasId' + '}', encodeURIComponent(String(aliasId)));
+  let _path = '/api/v2/integrations/speech/lex/bot/alias/{aliasId}';
+  _path = _path.replace('{' + 'aliasId' + '}', encodeURIComponent(String(aliasId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1466,28 +1466,28 @@ export async function getIntegrationsSpeechLexBotBotIdAliases(client, botId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, status, name, signal } = options || {};
-  let path = '/api/v2/integrations/speech/lex/bot/{botId}/aliases';
-  path = path.replace('{' + 'botId' + '}', encodeURIComponent(String(botId)));
+  let _path = '/api/v2/integrations/speech/lex/bot/{botId}/aliases';
+  _path = _path.replace('{' + 'botId' + '}', encodeURIComponent(String(botId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (status !== undefined && status !== null) {
-    query.set('status', String(status));
+    _query.set('status', String(status));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1527,24 +1527,24 @@ export async function getIntegrationsSpeechLexBots(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, name, signal } = options || {};
-  const path = '/api/v2/integrations/speech/lex/bots';
+  const _path = '/api/v2/integrations/speech/lex/bots';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1584,16 +1584,16 @@ export async function getIntegrationsSpeechLexv2BotAlias(client, aliasId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/speech/lexv2/bot/alias/{aliasId}';
-  path = path.replace('{' + 'aliasId' + '}', encodeURIComponent(String(aliasId)));
+  let _path = '/api/v2/integrations/speech/lexv2/bot/alias/{aliasId}';
+  _path = _path.replace('{' + 'aliasId' + '}', encodeURIComponent(String(aliasId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1609,28 +1609,28 @@ export async function getIntegrationsSpeechLexv2BotBotIdAliases(client, botId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, status, name, signal } = options || {};
-  let path = '/api/v2/integrations/speech/lexv2/bot/{botId}/aliases';
-  path = path.replace('{' + 'botId' + '}', encodeURIComponent(String(botId)));
+  let _path = '/api/v2/integrations/speech/lexv2/bot/{botId}/aliases';
+  _path = _path.replace('{' + 'botId' + '}', encodeURIComponent(String(botId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (status !== undefined && status !== null) {
-    query.set('status', String(status));
+    _query.set('status', String(status));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1670,24 +1670,24 @@ export async function getIntegrationsSpeechLexv2Bots(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, name, signal } = options || {};
-  const path = '/api/v2/integrations/speech/lexv2/bots';
+  const _path = '/api/v2/integrations/speech/lexv2/bots';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1728,25 +1728,25 @@ export async function getIntegrationsSpeechNuanceNuanceIntegrationIdBot(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, targetChannel, signal } = options || {};
-  let path = '/api/v2/integrations/speech/nuance/{nuanceIntegrationId}/bots/{botId}';
-  path = path.replace('{' + 'nuanceIntegrationId' + '}', encodeURIComponent(String(nuanceIntegrationId)));
-  path = path.replace('{' + 'botId' + '}', encodeURIComponent(String(botId)));
+  let _path = '/api/v2/integrations/speech/nuance/{nuanceIntegrationId}/bots/{botId}';
+  _path = _path.replace('{' + 'nuanceIntegrationId' + '}', encodeURIComponent(String(nuanceIntegrationId)));
+  _path = _path.replace('{' + 'botId' + '}', encodeURIComponent(String(botId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (targetChannel !== undefined && targetChannel !== null) {
-    query.set('targetChannel', String(targetChannel));
+    _query.set('targetChannel', String(targetChannel));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1764,18 +1764,18 @@ export async function getIntegrationsSpeechNuanceNuanceIntegrationIdBotJob(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/speech/nuance/{nuanceIntegrationId}/bots/{botId}/jobs/{jobId}';
-  path = path.replace('{' + 'nuanceIntegrationId' + '}', encodeURIComponent(String(nuanceIntegrationId)));
-  path = path.replace('{' + 'botId' + '}', encodeURIComponent(String(botId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/integrations/speech/nuance/{nuanceIntegrationId}/bots/{botId}/jobs/{jobId}';
+  _path = _path.replace('{' + 'nuanceIntegrationId' + '}', encodeURIComponent(String(nuanceIntegrationId)));
+  _path = _path.replace('{' + 'botId' + '}', encodeURIComponent(String(botId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1793,18 +1793,18 @@ export async function getIntegrationsSpeechNuanceNuanceIntegrationIdBotJobResult
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/speech/nuance/{nuanceIntegrationId}/bots/{botId}/jobs/{jobId}/results';
-  path = path.replace('{' + 'nuanceIntegrationId' + '}', encodeURIComponent(String(nuanceIntegrationId)));
-  path = path.replace('{' + 'botId' + '}', encodeURIComponent(String(botId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/integrations/speech/nuance/{nuanceIntegrationId}/bots/{botId}/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'nuanceIntegrationId' + '}', encodeURIComponent(String(nuanceIntegrationId)));
+  _path = _path.replace('{' + 'botId' + '}', encodeURIComponent(String(botId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1822,25 +1822,25 @@ export async function getIntegrationsSpeechNuanceNuanceIntegrationIdBots(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, onlyRegisteredBots, signal } = options || {};
-  let path = '/api/v2/integrations/speech/nuance/{nuanceIntegrationId}/bots';
-  path = path.replace('{' + 'nuanceIntegrationId' + '}', encodeURIComponent(String(nuanceIntegrationId)));
+  let _path = '/api/v2/integrations/speech/nuance/{nuanceIntegrationId}/bots';
+  _path = _path.replace('{' + 'nuanceIntegrationId' + '}', encodeURIComponent(String(nuanceIntegrationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (onlyRegisteredBots !== undefined && onlyRegisteredBots !== null) {
-    query.set('onlyRegisteredBots', String(onlyRegisteredBots));
+    _query.set('onlyRegisteredBots', String(onlyRegisteredBots));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1882,17 +1882,17 @@ export async function getIntegrationsSpeechNuanceNuanceIntegrationIdBotsJob(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/speech/nuance/{nuanceIntegrationId}/bots/jobs/{jobId}';
-  path = path.replace('{' + 'nuanceIntegrationId' + '}', encodeURIComponent(String(nuanceIntegrationId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/integrations/speech/nuance/{nuanceIntegrationId}/bots/jobs/{jobId}';
+  _path = _path.replace('{' + 'nuanceIntegrationId' + '}', encodeURIComponent(String(nuanceIntegrationId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1909,17 +1909,17 @@ export async function getIntegrationsSpeechNuanceNuanceIntegrationIdBotsJobResul
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/speech/nuance/{nuanceIntegrationId}/bots/jobs/{jobId}/results';
-  path = path.replace('{' + 'nuanceIntegrationId' + '}', encodeURIComponent(String(nuanceIntegrationId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/integrations/speech/nuance/{nuanceIntegrationId}/bots/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'nuanceIntegrationId' + '}', encodeURIComponent(String(nuanceIntegrationId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1935,16 +1935,16 @@ export async function getIntegrationsSpeechSttEngine(client, engineId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/speech/stt/engines/{engineId}';
-  path = path.replace('{' + 'engineId' + '}', encodeURIComponent(String(engineId)));
+  let _path = '/api/v2/integrations/speech/stt/engines/{engineId}';
+  _path = _path.replace('{' + 'engineId' + '}', encodeURIComponent(String(engineId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1959,24 +1959,24 @@ export async function getIntegrationsSpeechSttEngines(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, name, signal } = options || {};
-  const path = '/api/v2/integrations/speech/stt/engines';
+  const _path = '/api/v2/integrations/speech/stt/engines';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2016,19 +2016,19 @@ export async function getIntegrationsSpeechTtsEngine(client, engineId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeVoices, signal } = options || {};
-  let path = '/api/v2/integrations/speech/tts/engines/{engineId}';
-  path = path.replace('{' + 'engineId' + '}', encodeURIComponent(String(engineId)));
+  let _path = '/api/v2/integrations/speech/tts/engines/{engineId}';
+  _path = _path.replace('{' + 'engineId' + '}', encodeURIComponent(String(engineId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeVoices !== undefined && includeVoices !== null) {
-    query.set('includeVoices', String(includeVoices));
+    _query.set('includeVoices', String(includeVoices));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2045,17 +2045,17 @@ export async function getIntegrationsSpeechTtsEngineVoice(client, engineId, voic
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/speech/tts/engines/{engineId}/voices/{voiceId}';
-  path = path.replace('{' + 'engineId' + '}', encodeURIComponent(String(engineId)));
-  path = path.replace('{' + 'voiceId' + '}', encodeURIComponent(String(voiceId)));
+  let _path = '/api/v2/integrations/speech/tts/engines/{engineId}/voices/{voiceId}';
+  _path = _path.replace('{' + 'engineId' + '}', encodeURIComponent(String(engineId)));
+  _path = _path.replace('{' + 'voiceId' + '}', encodeURIComponent(String(voiceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2071,22 +2071,22 @@ export async function getIntegrationsSpeechTtsEngineVoices(client, engineId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  let path = '/api/v2/integrations/speech/tts/engines/{engineId}/voices';
-  path = path.replace('{' + 'engineId' + '}', encodeURIComponent(String(engineId)));
+  let _path = '/api/v2/integrations/speech/tts/engines/{engineId}/voices';
+  _path = _path.replace('{' + 'engineId' + '}', encodeURIComponent(String(engineId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2126,30 +2126,30 @@ export async function getIntegrationsSpeechTtsEngines(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, includeVoices, name, language, signal } = options || {};
-  const path = '/api/v2/integrations/speech/tts/engines';
+  const _path = '/api/v2/integrations/speech/tts/engines';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (includeVoices !== undefined && includeVoices !== null) {
-    query.set('includeVoices', String(includeVoices));
+    _query.set('includeVoices', String(includeVoices));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (language !== undefined && language !== null) {
-    query.set('language', String(language));
+    _query.set('language', String(language));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2188,15 +2188,15 @@ export async function getIntegrationsSpeechTtsSettings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/integrations/speech/tts/settings';
+  const _path = '/api/v2/integrations/speech/tts/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2212,16 +2212,16 @@ export async function getIntegrationsType(client, typeId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/types/{typeId}';
-  path = path.replace('{' + 'typeId' + '}', encodeURIComponent(String(typeId)));
+  let _path = '/api/v2/integrations/types/{typeId}';
+  _path = _path.replace('{' + 'typeId' + '}', encodeURIComponent(String(typeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2238,17 +2238,17 @@ export async function getIntegrationsTypeConfigschema(client, typeId, configType
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/types/{typeId}/configschemas/{configType}';
-  path = path.replace('{' + 'typeId' + '}', encodeURIComponent(String(typeId)));
-  path = path.replace('{' + 'configType' + '}', encodeURIComponent(String(configType)));
+  let _path = '/api/v2/integrations/types/{typeId}/configschemas/{configType}';
+  _path = _path.replace('{' + 'typeId' + '}', encodeURIComponent(String(typeId)));
+  _path = _path.replace('{' + 'configType' + '}', encodeURIComponent(String(configType)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2263,35 +2263,35 @@ export async function getIntegrationsTypes(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, expand, nextPage, previousPage, signal } = options || {};
-  const path = '/api/v2/integrations/types';
+  const _path = '/api/v2/integrations/types';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (previousPage !== undefined && previousPage !== null) {
-    query.set('previousPage', String(previousPage));
+    _query.set('previousPage', String(previousPage));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2333,16 +2333,16 @@ export async function getIntegrationsUnifiedcommunicationsClientapp(client, ucIn
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/unifiedcommunications/clientapps/{ucIntegrationId}';
-  path = path.replace('{' + 'ucIntegrationId' + '}', encodeURIComponent(String(ucIntegrationId)));
+  let _path = '/api/v2/integrations/unifiedcommunications/clientapps/{ucIntegrationId}';
+  _path = _path.replace('{' + 'ucIntegrationId' + '}', encodeURIComponent(String(ucIntegrationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2359,35 +2359,35 @@ export async function getIntegrationsUnifiedcommunicationsClientapps(client, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, expand, nextPage, previousPage, signal } = options || {};
-  const path = '/api/v2/integrations/unifiedcommunications/clientapps';
+  const _path = '/api/v2/integrations/unifiedcommunications/clientapps';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (previousPage !== undefined && previousPage !== null) {
-    query.set('previousPage', String(previousPage));
+    _query.set('previousPage', String(previousPage));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2426,38 +2426,38 @@ export async function getIntegrationsUserapps(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, expand, nextPage, previousPage, appHost, signal } = options || {};
-  const path = '/api/v2/integrations/userapps';
+  const _path = '/api/v2/integrations/userapps';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (previousPage !== undefined && previousPage !== null) {
-    query.set('previousPage', String(previousPage));
+    _query.set('previousPage', String(previousPage));
   }
   if (appHost !== undefined && appHost !== null) {
-    query.set('appHost', String(appHost));
+    _query.set('appHost', String(appHost));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2498,36 +2498,36 @@ export async function patchIntegration(client, integrationId, body, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, expand, nextPage, previousPage, signal } = options || {};
-  let path = '/api/v2/integrations/{integrationId}';
-  path = path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
+  let _path = '/api/v2/integrations/{integrationId}';
+  _path = _path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (previousPage !== undefined && previousPage !== null) {
-    query.set('previousPage', String(previousPage));
+    _query.set('previousPage', String(previousPage));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2545,16 +2545,16 @@ export async function patchIntegrationsAction(client, actionId, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/actions/{actionId}';
-  path = path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
+  let _path = '/api/v2/integrations/actions/{actionId}';
+  _path = _path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2572,16 +2572,16 @@ export async function patchIntegrationsActionDraft(client, actionId, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/actions/{actionId}/draft';
-  path = path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
+  let _path = '/api/v2/integrations/actions/{actionId}/draft';
+  _path = _path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2598,15 +2598,15 @@ export async function postIntegrations(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/integrations';
+  const _path = '/api/v2/integrations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2623,16 +2623,16 @@ export async function postIntegrationsActionDraft(client, actionId, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/actions/{actionId}/draft';
-  path = path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
+  let _path = '/api/v2/integrations/actions/{actionId}/draft';
+  _path = _path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2649,16 +2649,16 @@ export async function postIntegrationsActionDraftPublish(client, actionId, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/actions/{actionId}/draft/publish';
-  path = path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
+  let _path = '/api/v2/integrations/actions/{actionId}/draft/publish';
+  _path = _path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2676,19 +2676,19 @@ export async function postIntegrationsActionDraftTest(client, actionId, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { flatten, signal } = options || {};
-  let path = '/api/v2/integrations/actions/{actionId}/draft/test';
-  path = path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
+  let _path = '/api/v2/integrations/actions/{actionId}/draft/test';
+  _path = _path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (flatten !== undefined && flatten !== null) {
-    query.set('flatten', String(flatten));
+    _query.set('flatten', String(flatten));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2706,19 +2706,19 @@ export async function postIntegrationsActionExecute(client, actionId, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { flatten, signal } = options || {};
-  let path = '/api/v2/integrations/actions/{actionId}/execute';
-  path = path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
+  let _path = '/api/v2/integrations/actions/{actionId}/execute';
+  _path = _path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (flatten !== undefined && flatten !== null) {
-    query.set('flatten', String(flatten));
+    _query.set('flatten', String(flatten));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2736,19 +2736,19 @@ export async function postIntegrationsActionTest(client, actionId, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { flatten, signal } = options || {};
-  let path = '/api/v2/integrations/actions/{actionId}/test';
-  path = path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
+  let _path = '/api/v2/integrations/actions/{actionId}/test';
+  _path = _path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (flatten !== undefined && flatten !== null) {
-    query.set('flatten', String(flatten));
+    _query.set('flatten', String(flatten));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2765,15 +2765,15 @@ export async function postIntegrationsActions(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/integrations/actions';
+  const _path = '/api/v2/integrations/actions';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2790,15 +2790,15 @@ export async function postIntegrationsActionsDrafts(client, body, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/integrations/actions/drafts';
+  const _path = '/api/v2/integrations/actions/drafts';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2815,15 +2815,15 @@ export async function postIntegrationsCredentials(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/integrations/credentials';
+  const _path = '/api/v2/integrations/credentials';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2842,22 +2842,22 @@ export async function postIntegrationsSpeechNuanceNuanceIntegrationIdBotJobs(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/integrations/speech/nuance/{nuanceIntegrationId}/bots/{botId}/jobs';
-  path = path.replace('{' + 'nuanceIntegrationId' + '}', encodeURIComponent(String(nuanceIntegrationId)));
-  path = path.replace('{' + 'botId' + '}', encodeURIComponent(String(botId)));
+  let _path = '/api/v2/integrations/speech/nuance/{nuanceIntegrationId}/bots/{botId}/jobs';
+  _path = _path.replace('{' + 'nuanceIntegrationId' + '}', encodeURIComponent(String(nuanceIntegrationId)));
+  _path = _path.replace('{' + 'botId' + '}', encodeURIComponent(String(botId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2874,25 +2874,25 @@ export async function postIntegrationsSpeechNuanceNuanceIntegrationIdBotsJobs(cl
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, onlyRegisteredBots, signal } = options || {};
-  let path = '/api/v2/integrations/speech/nuance/{nuanceIntegrationId}/bots/jobs';
-  path = path.replace('{' + 'nuanceIntegrationId' + '}', encodeURIComponent(String(nuanceIntegrationId)));
+  let _path = '/api/v2/integrations/speech/nuance/{nuanceIntegrationId}/bots/jobs';
+  _path = _path.replace('{' + 'nuanceIntegrationId' + '}', encodeURIComponent(String(nuanceIntegrationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (onlyRegisteredBots !== undefined && onlyRegisteredBots !== null) {
-    query.set('onlyRegisteredBots', String(onlyRegisteredBots));
+    _query.set('onlyRegisteredBots', String(onlyRegisteredBots));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2909,16 +2909,16 @@ export async function postIntegrationsSpeechNuanceNuanceIntegrationIdBotsLaunchV
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/speech/nuance/{nuanceIntegrationId}/bots/launch/validate';
-  path = path.replace('{' + 'nuanceIntegrationId' + '}', encodeURIComponent(String(nuanceIntegrationId)));
+  let _path = '/api/v2/integrations/speech/nuance/{nuanceIntegrationId}/bots/launch/validate';
+  _path = _path.replace('{' + 'nuanceIntegrationId' + '}', encodeURIComponent(String(nuanceIntegrationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2936,16 +2936,16 @@ export async function postIntegrationsWebhookEvents(client, tokenId, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/webhooks/{tokenId}/events';
-  path = path.replace('{' + 'tokenId' + '}', encodeURIComponent(String(tokenId)));
+  let _path = '/api/v2/integrations/webhooks/{tokenId}/events';
+  _path = _path.replace('{' + 'tokenId' + '}', encodeURIComponent(String(tokenId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2963,16 +2963,16 @@ export async function putIntegrationConfigCurrent(client, integrationId, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/{integrationId}/config/current';
-  path = path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
+  let _path = '/api/v2/integrations/{integrationId}/config/current';
+  _path = _path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2990,16 +2990,16 @@ export async function putIntegrationsActionDraftFunction(client, actionId, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/actions/{actionId}/draft/function';
-  path = path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
+  let _path = '/api/v2/integrations/actions/{actionId}/draft/function';
+  _path = _path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3017,16 +3017,16 @@ export async function putIntegrationsBotconnectorIntegrationIdBots(client, integ
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/botconnector/{integrationId}/bots';
-  path = path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
+  let _path = '/api/v2/integrations/botconnector/{integrationId}/bots';
+  _path = _path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3044,16 +3044,16 @@ export async function putIntegrationsCredential(client, credentialId, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/credentials/{credentialId}';
-  path = path.replace('{' + 'credentialId' + '}', encodeURIComponent(String(credentialId)));
+  let _path = '/api/v2/integrations/credentials/{credentialId}';
+  _path = _path.replace('{' + 'credentialId' + '}', encodeURIComponent(String(credentialId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3071,16 +3071,16 @@ export async function putIntegrationsSpeechNuanceNuanceIntegrationIdBotsLaunchSe
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/speech/nuance/{nuanceIntegrationId}/bots/launch/settings';
-  path = path.replace('{' + 'nuanceIntegrationId' + '}', encodeURIComponent(String(nuanceIntegrationId)));
+  let _path = '/api/v2/integrations/speech/nuance/{nuanceIntegrationId}/bots/launch/settings';
+  _path = _path.replace('{' + 'nuanceIntegrationId' + '}', encodeURIComponent(String(nuanceIntegrationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3097,15 +3097,15 @@ export async function putIntegrationsSpeechTtsSettings(client, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/integrations/speech/tts/settings';
+  const _path = '/api/v2/integrations/speech/tts/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3125,16 +3125,16 @@ export async function putIntegrationsUnifiedcommunicationThirdpartypresences(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/unifiedcommunications/{ucIntegrationId}/thirdpartypresences';
-  path = path.replace('{' + 'ucIntegrationId' + '}', encodeURIComponent(String(ucIntegrationId)));
+  let _path = '/api/v2/integrations/unifiedcommunications/{ucIntegrationId}/thirdpartypresences';
+  _path = _path.replace('{' + 'ucIntegrationId' + '}', encodeURIComponent(String(ucIntegrationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

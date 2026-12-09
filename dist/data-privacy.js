@@ -11,16 +11,16 @@ export async function deleteDataprivacyMaskingrule(client, ruleId, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/dataprivacy/maskingrules/{ruleId}';
-  path = path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
+  let _path = '/api/v2/dataprivacy/maskingrules/{ruleId}';
+  _path = _path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,16 +36,16 @@ export async function getDataprivacyMaskingrule(client, ruleId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/dataprivacy/maskingrules/{ruleId}';
-  path = path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
+  let _path = '/api/v2/dataprivacy/maskingrules/{ruleId}';
+  _path = _path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -60,15 +60,15 @@ export async function getDataprivacyMaskingrules(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/dataprivacy/maskingrules';
+  const _path = '/api/v2/dataprivacy/maskingrules';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -85,16 +85,16 @@ export async function patchDataprivacyMaskingrule(client, ruleId, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/dataprivacy/maskingrules/{ruleId}';
-  path = path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
+  let _path = '/api/v2/dataprivacy/maskingrules/{ruleId}';
+  _path = _path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -111,15 +111,15 @@ export async function postDataprivacyMaskingrules(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/dataprivacy/maskingrules';
+  const _path = '/api/v2/dataprivacy/maskingrules';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -136,15 +136,15 @@ export async function postDataprivacyMaskingrulesValidate(client, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/dataprivacy/maskingrules/validate';
+  const _path = '/api/v2/dataprivacy/maskingrules/validate';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

@@ -14,16 +14,16 @@ export async function deleteLanguage(client, languageId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languages/{languageId}';
-  path = path.replace('{' + 'languageId' + '}', encodeURIComponent(String(languageId)));
+  let _path = '/api/v2/languages/{languageId}';
+  _path = _path.replace('{' + 'languageId' + '}', encodeURIComponent(String(languageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -42,16 +42,16 @@ export async function getLanguage(client, languageId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languages/{languageId}';
-  path = path.replace('{' + 'languageId' + '}', encodeURIComponent(String(languageId)));
+  let _path = '/api/v2/languages/{languageId}';
+  _path = _path.replace('{' + 'languageId' + '}', encodeURIComponent(String(languageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -69,27 +69,27 @@ export async function getLanguages(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortOrder, name, signal } = options || {};
-  const path = '/api/v2/languages';
+  const _path = '/api/v2/languages';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -128,15 +128,15 @@ export async function getLanguagesTranslations(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/languages/translations';
+  const _path = '/api/v2/languages/translations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -152,18 +152,18 @@ export async function getLanguagesTranslationsBuiltin(client, language, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/languages/translations/builtin';
+  const _path = '/api/v2/languages/translations/builtin';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (language !== undefined && language !== null) {
-    query.set('language', String(language));
+    _query.set('language', String(language));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -179,18 +179,18 @@ export async function getLanguagesTranslationsOrganization(client, language, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/languages/translations/organization';
+  const _path = '/api/v2/languages/translations/organization';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (language !== undefined && language !== null) {
-    query.set('language', String(language));
+    _query.set('language', String(language));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -206,16 +206,16 @@ export async function getLanguagesTranslationsUser(client, userId, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languages/translations/users/{userId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/languages/translations/users/{userId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -234,15 +234,15 @@ export async function postLanguages(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/languages';
+  const _path = '/api/v2/languages';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

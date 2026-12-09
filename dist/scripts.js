@@ -11,16 +11,16 @@ export async function getScript(client, scriptId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/scripts/{scriptId}';
-  path = path.replace('{' + 'scriptId' + '}', encodeURIComponent(String(scriptId)));
+  let _path = '/api/v2/scripts/{scriptId}';
+  _path = _path.replace('{' + 'scriptId' + '}', encodeURIComponent(String(scriptId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -37,20 +37,20 @@ export async function getScriptPage(client, scriptId, pageId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { scriptDataVersion, signal } = options || {};
-  let path = '/api/v2/scripts/{scriptId}/pages/{pageId}';
-  path = path.replace('{' + 'scriptId' + '}', encodeURIComponent(String(scriptId)));
-  path = path.replace('{' + 'pageId' + '}', encodeURIComponent(String(pageId)));
+  let _path = '/api/v2/scripts/{scriptId}/pages/{pageId}';
+  _path = _path.replace('{' + 'scriptId' + '}', encodeURIComponent(String(scriptId)));
+  _path = _path.replace('{' + 'pageId' + '}', encodeURIComponent(String(pageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (scriptDataVersion !== undefined && scriptDataVersion !== null) {
-    query.set('scriptDataVersion', String(scriptDataVersion));
+    _query.set('scriptDataVersion', String(scriptDataVersion));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -66,19 +66,19 @@ export async function getScriptPages(client, scriptId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { scriptDataVersion, signal } = options || {};
-  let path = '/api/v2/scripts/{scriptId}/pages';
-  path = path.replace('{' + 'scriptId' + '}', encodeURIComponent(String(scriptId)));
+  let _path = '/api/v2/scripts/{scriptId}/pages';
+  _path = _path.replace('{' + 'scriptId' + '}', encodeURIComponent(String(scriptId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (scriptDataVersion !== undefined && scriptDataVersion !== null) {
-    query.set('scriptDataVersion', String(scriptDataVersion));
+    _query.set('scriptDataVersion', String(scriptDataVersion));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -93,45 +93,45 @@ export async function getScripts(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, expand, name, feature, flowId, sortBy, sortOrder, scriptDataVersion, divisionIds, signal } = options || {};
-  const path = '/api/v2/scripts';
+  const _path = '/api/v2/scripts';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (feature !== undefined && feature !== null) {
-    query.set('feature', String(feature));
+    _query.set('feature', String(feature));
   }
   if (flowId !== undefined && flowId !== null) {
-    query.set('flowId', String(flowId));
+    _query.set('flowId', String(flowId));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (scriptDataVersion !== undefined && scriptDataVersion !== null) {
-    query.set('scriptDataVersion', String(scriptDataVersion));
+    _query.set('scriptDataVersion', String(scriptDataVersion));
   }
   if (divisionIds !== undefined && divisionIds !== null) {
-    query.set('divisionIds', String(divisionIds));
+    _query.set('divisionIds', String(divisionIds));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -170,45 +170,45 @@ export async function getScriptsDivisionviews(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, expand, name, feature, flowId, sortBy, sortOrder, scriptDataVersion, divisionIds, signal } = options || {};
-  const path = '/api/v2/scripts/divisionviews';
+  const _path = '/api/v2/scripts/divisionviews';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (feature !== undefined && feature !== null) {
-    query.set('feature', String(feature));
+    _query.set('feature', String(feature));
   }
   if (flowId !== undefined && flowId !== null) {
-    query.set('flowId', String(flowId));
+    _query.set('flowId', String(flowId));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (scriptDataVersion !== undefined && scriptDataVersion !== null) {
-    query.set('scriptDataVersion', String(scriptDataVersion));
+    _query.set('scriptDataVersion', String(scriptDataVersion));
   }
   if (divisionIds !== undefined && divisionIds !== null) {
-    query.set('divisionIds', String(divisionIds));
+    _query.set('divisionIds', String(divisionIds));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -247,39 +247,39 @@ export async function getScriptsPublished(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, expand, name, feature, flowId, scriptDataVersion, divisionIds, signal } = options || {};
-  const path = '/api/v2/scripts/published';
+  const _path = '/api/v2/scripts/published';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (feature !== undefined && feature !== null) {
-    query.set('feature', String(feature));
+    _query.set('feature', String(feature));
   }
   if (flowId !== undefined && flowId !== null) {
-    query.set('flowId', String(flowId));
+    _query.set('flowId', String(flowId));
   }
   if (scriptDataVersion !== undefined && scriptDataVersion !== null) {
-    query.set('scriptDataVersion', String(scriptDataVersion));
+    _query.set('scriptDataVersion', String(scriptDataVersion));
   }
   if (divisionIds !== undefined && divisionIds !== null) {
-    query.set('divisionIds', String(divisionIds));
+    _query.set('divisionIds', String(divisionIds));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -319,28 +319,28 @@ export async function getScriptsPublishedDivisionviewVariables(client, scriptId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { input, output, type, scriptDataVersion, signal } = options || {};
-  let path = '/api/v2/scripts/published/divisionviews/{scriptId}/variables';
-  path = path.replace('{' + 'scriptId' + '}', encodeURIComponent(String(scriptId)));
+  let _path = '/api/v2/scripts/published/divisionviews/{scriptId}/variables';
+  _path = _path.replace('{' + 'scriptId' + '}', encodeURIComponent(String(scriptId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (input !== undefined && input !== null) {
-    query.set('input', String(input));
+    _query.set('input', String(input));
   }
   if (output !== undefined && output !== null) {
-    query.set('output', String(output));
+    _query.set('output', String(output));
   }
   if (type !== undefined && type !== null) {
-    query.set('type', String(type));
+    _query.set('type', String(type));
   }
   if (scriptDataVersion !== undefined && scriptDataVersion !== null) {
-    query.set('scriptDataVersion', String(scriptDataVersion));
+    _query.set('scriptDataVersion', String(scriptDataVersion));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -355,39 +355,39 @@ export async function getScriptsPublishedDivisionviews(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, expand, name, feature, flowId, scriptDataVersion, divisionIds, signal } = options || {};
-  const path = '/api/v2/scripts/published/divisionviews';
+  const _path = '/api/v2/scripts/published/divisionviews';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (feature !== undefined && feature !== null) {
-    query.set('feature', String(feature));
+    _query.set('feature', String(feature));
   }
   if (flowId !== undefined && flowId !== null) {
-    query.set('flowId', String(flowId));
+    _query.set('flowId', String(flowId));
   }
   if (scriptDataVersion !== undefined && scriptDataVersion !== null) {
-    query.set('scriptDataVersion', String(scriptDataVersion));
+    _query.set('scriptDataVersion', String(scriptDataVersion));
   }
   if (divisionIds !== undefined && divisionIds !== null) {
-    query.set('divisionIds', String(divisionIds));
+    _query.set('divisionIds', String(divisionIds));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -427,19 +427,19 @@ export async function getScriptsPublishedScriptId(client, scriptId, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { scriptDataVersion, signal } = options || {};
-  let path = '/api/v2/scripts/published/{scriptId}';
-  path = path.replace('{' + 'scriptId' + '}', encodeURIComponent(String(scriptId)));
+  let _path = '/api/v2/scripts/published/{scriptId}';
+  _path = _path.replace('{' + 'scriptId' + '}', encodeURIComponent(String(scriptId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (scriptDataVersion !== undefined && scriptDataVersion !== null) {
-    query.set('scriptDataVersion', String(scriptDataVersion));
+    _query.set('scriptDataVersion', String(scriptDataVersion));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -456,20 +456,20 @@ export async function getScriptsPublishedScriptIdPage(client, scriptId, pageId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { scriptDataVersion, signal } = options || {};
-  let path = '/api/v2/scripts/published/{scriptId}/pages/{pageId}';
-  path = path.replace('{' + 'scriptId' + '}', encodeURIComponent(String(scriptId)));
-  path = path.replace('{' + 'pageId' + '}', encodeURIComponent(String(pageId)));
+  let _path = '/api/v2/scripts/published/{scriptId}/pages/{pageId}';
+  _path = _path.replace('{' + 'scriptId' + '}', encodeURIComponent(String(scriptId)));
+  _path = _path.replace('{' + 'pageId' + '}', encodeURIComponent(String(pageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (scriptDataVersion !== undefined && scriptDataVersion !== null) {
-    query.set('scriptDataVersion', String(scriptDataVersion));
+    _query.set('scriptDataVersion', String(scriptDataVersion));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -485,19 +485,19 @@ export async function getScriptsPublishedScriptIdPages(client, scriptId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { scriptDataVersion, signal } = options || {};
-  let path = '/api/v2/scripts/published/{scriptId}/pages';
-  path = path.replace('{' + 'scriptId' + '}', encodeURIComponent(String(scriptId)));
+  let _path = '/api/v2/scripts/published/{scriptId}/pages';
+  _path = _path.replace('{' + 'scriptId' + '}', encodeURIComponent(String(scriptId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (scriptDataVersion !== undefined && scriptDataVersion !== null) {
-    query.set('scriptDataVersion', String(scriptDataVersion));
+    _query.set('scriptDataVersion', String(scriptDataVersion));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -513,28 +513,28 @@ export async function getScriptsPublishedScriptIdVariables(client, scriptId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { input, output, type, scriptDataVersion, signal } = options || {};
-  let path = '/api/v2/scripts/published/{scriptId}/variables';
-  path = path.replace('{' + 'scriptId' + '}', encodeURIComponent(String(scriptId)));
+  let _path = '/api/v2/scripts/published/{scriptId}/variables';
+  _path = _path.replace('{' + 'scriptId' + '}', encodeURIComponent(String(scriptId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (input !== undefined && input !== null) {
-    query.set('input', String(input));
+    _query.set('input', String(input));
   }
   if (output !== undefined && output !== null) {
-    query.set('output', String(output));
+    _query.set('output', String(output));
   }
   if (type !== undefined && type !== null) {
-    query.set('type', String(type));
+    _query.set('type', String(type));
   }
   if (scriptDataVersion !== undefined && scriptDataVersion !== null) {
-    query.set('scriptDataVersion', String(scriptDataVersion));
+    _query.set('scriptDataVersion', String(scriptDataVersion));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -550,19 +550,19 @@ export async function getScriptsUploadStatus(client, uploadId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { longPoll, signal } = options || {};
-  let path = '/api/v2/scripts/uploads/{uploadId}/status';
-  path = path.replace('{' + 'uploadId' + '}', encodeURIComponent(String(uploadId)));
+  let _path = '/api/v2/scripts/uploads/{uploadId}/status';
+  _path = _path.replace('{' + 'uploadId' + '}', encodeURIComponent(String(uploadId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (longPoll !== undefined && longPoll !== null) {
-    query.set('longPoll', String(longPoll));
+    _query.set('longPoll', String(longPoll));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -579,16 +579,16 @@ export async function postScriptExport(client, scriptId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/scripts/{scriptId}/export';
-  path = path.replace('{' + 'scriptId' + '}', encodeURIComponent(String(scriptId)));
+  let _path = '/api/v2/scripts/{scriptId}/export';
+  _path = _path.replace('{' + 'scriptId' + '}', encodeURIComponent(String(scriptId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -605,18 +605,18 @@ export async function postScriptsPublished(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { scriptDataVersion, signal } = options || {};
-  const path = '/api/v2/scripts/published';
+  const _path = '/api/v2/scripts/published';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (scriptDataVersion !== undefined && scriptDataVersion !== null) {
-    query.set('scriptDataVersion', String(scriptDataVersion));
+    _query.set('scriptDataVersion', String(scriptDataVersion));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

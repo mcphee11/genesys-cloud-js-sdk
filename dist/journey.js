@@ -11,16 +11,16 @@ export async function deleteJourneyActionmap(client, actionMapId, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/actionmaps/{actionMapId}';
-  path = path.replace('{' + 'actionMapId' + '}', encodeURIComponent(String(actionMapId)));
+  let _path = '/api/v2/journey/actionmaps/{actionMapId}';
+  _path = _path.replace('{' + 'actionMapId' + '}', encodeURIComponent(String(actionMapId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,19 +36,19 @@ export async function deleteJourneyActiontemplate(client, actionTemplateId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { hardDelete, signal } = options || {};
-  let path = '/api/v2/journey/actiontemplates/{actionTemplateId}';
-  path = path.replace('{' + 'actionTemplateId' + '}', encodeURIComponent(String(actionTemplateId)));
+  let _path = '/api/v2/journey/actiontemplates/{actionTemplateId}';
+  _path = _path.replace('{' + 'actionTemplateId' + '}', encodeURIComponent(String(actionTemplateId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (hardDelete !== undefined && hardDelete !== null) {
-    query.set('hardDelete', String(hardDelete));
+    _query.set('hardDelete', String(hardDelete));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -64,16 +64,16 @@ export async function deleteJourneyExternaleventsConfiguration(client, configId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/externalevents/configurations/{configId}';
-  path = path.replace('{' + 'configId' + '}', encodeURIComponent(String(configId)));
+  let _path = '/api/v2/journey/externalevents/configurations/{configId}';
+  _path = _path.replace('{' + 'configId' + '}', encodeURIComponent(String(configId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -89,16 +89,16 @@ export async function deleteJourneyExternaleventsSchema(client, schemaId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/externalevents/schemas/{schemaId}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/journey/externalevents/schemas/{schemaId}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -117,16 +117,16 @@ export async function deleteJourneyOutcomesPredictor(client, predictorId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/outcomes/predictors/{predictorId}';
-  path = path.replace('{' + 'predictorId' + '}', encodeURIComponent(String(predictorId)));
+  let _path = '/api/v2/journey/outcomes/predictors/{predictorId}';
+  _path = _path.replace('{' + 'predictorId' + '}', encodeURIComponent(String(predictorId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -142,16 +142,16 @@ export async function deleteJourneySegment(client, segmentId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/segments/{segmentId}';
-  path = path.replace('{' + 'segmentId' + '}', encodeURIComponent(String(segmentId)));
+  let _path = '/api/v2/journey/segments/{segmentId}';
+  _path = _path.replace('{' + 'segmentId' + '}', encodeURIComponent(String(segmentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -169,16 +169,16 @@ export async function deleteJourneyView(client, viewId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/views/{viewId}';
-  path = path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
+  let _path = '/api/v2/journey/views/{viewId}';
+  _path = _path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -194,16 +194,16 @@ export async function deleteJourneyViewSchedules(client, viewId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/views/{viewId}/schedules';
-  path = path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
+  let _path = '/api/v2/journey/views/{viewId}/schedules';
+  _path = _path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -219,16 +219,16 @@ export async function getJourneyActionmap(client, actionMapId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/actionmaps/{actionMapId}';
-  path = path.replace('{' + 'actionMapId' + '}', encodeURIComponent(String(actionMapId)));
+  let _path = '/api/v2/journey/actionmaps/{actionMapId}';
+  _path = _path.replace('{' + 'actionMapId' + '}', encodeURIComponent(String(actionMapId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -243,43 +243,43 @@ export async function getJourneyActionmaps(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, filterField, filterValue, actionMapIds, queryFields, queryValue, signal } = options || {};
-  const path = '/api/v2/journey/actionmaps';
+  const _path = '/api/v2/journey/actionmaps';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (filterField !== undefined && filterField !== null) {
-    query.set('filterField', String(filterField));
+    _query.set('filterField', String(filterField));
   }
   if (filterValue !== undefined && filterValue !== null) {
-    query.set('filterValue', String(filterValue));
+    _query.set('filterValue', String(filterValue));
   }
   if (Array.isArray(actionMapIds)) {
     for (const item of actionMapIds) {
-      if (item !== undefined && item !== null) query.append('actionMapIds', String(item));
+      if (item !== undefined && item !== null) _query.append('actionMapIds', String(item));
     }
   }
   if (Array.isArray(queryFields)) {
     for (const item of queryFields) {
-      if (item !== undefined && item !== null) query.append('queryFields', String(item));
+      if (item !== undefined && item !== null) _query.append('queryFields', String(item));
     }
   }
   if (queryValue !== undefined && queryValue !== null) {
-    query.set('queryValue', String(queryValue));
+    _query.set('queryValue', String(queryValue));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -322,16 +322,16 @@ export async function getJourneyActionmapsEstimatesJob(client, jobId, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/actionmaps/estimates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/journey/actionmaps/estimates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -350,16 +350,16 @@ export async function getJourneyActionmapsEstimatesJobResults(client, jobId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/actionmaps/estimates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/journey/actionmaps/estimates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -378,16 +378,16 @@ export async function getJourneyActiontarget(client, actionTargetId, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/actiontargets/{actionTargetId}';
-  path = path.replace('{' + 'actionTargetId' + '}', encodeURIComponent(String(actionTargetId)));
+  let _path = '/api/v2/journey/actiontargets/{actionTargetId}';
+  _path = _path.replace('{' + 'actionTargetId' + '}', encodeURIComponent(String(actionTargetId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -405,21 +405,21 @@ export async function getJourneyActiontargets(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  const path = '/api/v2/journey/actiontargets';
+  const _path = '/api/v2/journey/actiontargets';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -459,16 +459,16 @@ export async function getJourneyActiontemplate(client, actionTemplateId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/actiontemplates/{actionTemplateId}';
-  path = path.replace('{' + 'actionTemplateId' + '}', encodeURIComponent(String(actionTemplateId)));
+  let _path = '/api/v2/journey/actiontemplates/{actionTemplateId}';
+  _path = _path.replace('{' + 'actionTemplateId' + '}', encodeURIComponent(String(actionTemplateId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -483,38 +483,38 @@ export async function getJourneyActiontemplates(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, mediaType, state, queryFields, queryValue, signal } = options || {};
-  const path = '/api/v2/journey/actiontemplates';
+  const _path = '/api/v2/journey/actiontemplates';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (mediaType !== undefined && mediaType !== null) {
-    query.set('mediaType', String(mediaType));
+    _query.set('mediaType', String(mediaType));
   }
   if (state !== undefined && state !== null) {
-    query.set('state', String(state));
+    _query.set('state', String(state));
   }
   if (Array.isArray(queryFields)) {
     for (const item of queryFields) {
-      if (item !== undefined && item !== null) query.append('queryFields', String(item));
+      if (item !== undefined && item !== null) _query.append('queryFields', String(item));
     }
   }
   if (queryValue !== undefined && queryValue !== null) {
-    query.set('queryValue', String(queryValue));
+    _query.set('queryValue', String(queryValue));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -555,32 +555,32 @@ export async function getJourneyDeploymentCustomerPing(client, deploymentId, cus
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { dl, dt, appNamespace, sessionId, sinceLastBeaconMilliseconds, signal } = options || {};
-  let path = '/api/v2/journey/deployments/{deploymentId}/customers/{customerCookieId}/ping';
-  path = path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
-  path = path.replace('{' + 'customerCookieId' + '}', encodeURIComponent(String(customerCookieId)));
+  let _path = '/api/v2/journey/deployments/{deploymentId}/customers/{customerCookieId}/ping';
+  _path = _path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
+  _path = _path.replace('{' + 'customerCookieId' + '}', encodeURIComponent(String(customerCookieId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (dl !== undefined && dl !== null) {
-    query.set('dl', String(dl));
+    _query.set('dl', String(dl));
   }
   if (dt !== undefined && dt !== null) {
-    query.set('dt', String(dt));
+    _query.set('dt', String(dt));
   }
   if (appNamespace !== undefined && appNamespace !== null) {
-    query.set('appNamespace', String(appNamespace));
+    _query.set('appNamespace', String(appNamespace));
   }
   if (sessionId !== undefined && sessionId !== null) {
-    query.set('sessionId', String(sessionId));
+    _query.set('sessionId', String(sessionId));
   }
   if (sinceLastBeaconMilliseconds !== undefined && sinceLastBeaconMilliseconds !== null) {
-    query.set('sinceLastBeaconMilliseconds', String(sinceLastBeaconMilliseconds));
+    _query.set('sinceLastBeaconMilliseconds', String(sinceLastBeaconMilliseconds));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -596,16 +596,16 @@ export async function getJourneyExternaleventsConfiguration(client, configId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/externalevents/configurations/{configId}';
-  path = path.replace('{' + 'configId' + '}', encodeURIComponent(String(configId)));
+  let _path = '/api/v2/journey/externalevents/configurations/{configId}';
+  _path = _path.replace('{' + 'configId' + '}', encodeURIComponent(String(configId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -620,21 +620,21 @@ export async function getJourneyExternaleventsConfigurations(client, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/journey/externalevents/configurations';
+  const _path = '/api/v2/journey/externalevents/configurations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -674,16 +674,16 @@ export async function getJourneyExternaleventsSchema(client, schemaId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/externalevents/schemas/{schemaId}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/journey/externalevents/schemas/{schemaId}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -700,17 +700,17 @@ export async function getJourneyExternaleventsSchemaVersion(client, schemaId, ve
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/externalevents/schemas/{schemaId}/versions/{versionId}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  let _path = '/api/v2/journey/externalevents/schemas/{schemaId}/versions/{versionId}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -726,16 +726,16 @@ export async function getJourneyExternaleventsSchemaVersions(client, schemaId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/externalevents/schemas/{schemaId}/versions';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/journey/externalevents/schemas/{schemaId}/versions';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -750,15 +750,15 @@ export async function getJourneyExternaleventsSchemas(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/journey/externalevents/schemas';
+  const _path = '/api/v2/journey/externalevents/schemas';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -774,16 +774,16 @@ export async function getJourneyExternaleventsSchemasCoretype(client, coreTypeNa
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/externalevents/schemas/coretypes/{coreTypeName}';
-  path = path.replace('{' + 'coreTypeName' + '}', encodeURIComponent(String(coreTypeName)));
+  let _path = '/api/v2/journey/externalevents/schemas/coretypes/{coreTypeName}';
+  _path = _path.replace('{' + 'coreTypeName' + '}', encodeURIComponent(String(coreTypeName)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -798,15 +798,15 @@ export async function getJourneyExternaleventsSchemasCoretypes(client, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/journey/externalevents/schemas/coretypes';
+  const _path = '/api/v2/journey/externalevents/schemas/coretypes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -821,15 +821,15 @@ export async function getJourneyExternaleventsSchemasLimits(client, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/journey/externalevents/schemas/limits';
+  const _path = '/api/v2/journey/externalevents/schemas/limits';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -848,16 +848,16 @@ export async function getJourneyOutcomesPredictor(client, predictorId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/outcomes/predictors/{predictorId}';
-  path = path.replace('{' + 'predictorId' + '}', encodeURIComponent(String(predictorId)));
+  let _path = '/api/v2/journey/outcomes/predictors/{predictorId}';
+  _path = _path.replace('{' + 'predictorId' + '}', encodeURIComponent(String(predictorId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -875,15 +875,15 @@ export async function getJourneyOutcomesPredictors(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/journey/outcomes/predictors';
+  const _path = '/api/v2/journey/outcomes/predictors';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -899,16 +899,16 @@ export async function getJourneySegment(client, segmentId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/segments/{segmentId}';
-  path = path.replace('{' + 'segmentId' + '}', encodeURIComponent(String(segmentId)));
+  let _path = '/api/v2/journey/segments/{segmentId}';
+  _path = _path.replace('{' + 'segmentId' + '}', encodeURIComponent(String(segmentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -923,45 +923,45 @@ export async function getJourneySegments(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { sortBy, pageSize, pageNumber, isActive, segmentIds, queryFields, queryValue, displayNames, signal } = options || {};
-  const path = '/api/v2/journey/segments';
+  const _path = '/api/v2/journey/segments';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (isActive !== undefined && isActive !== null) {
-    query.set('isActive', String(isActive));
+    _query.set('isActive', String(isActive));
   }
   if (Array.isArray(segmentIds)) {
     for (const item of segmentIds) {
-      if (item !== undefined && item !== null) query.append('segmentIds', String(item));
+      if (item !== undefined && item !== null) _query.append('segmentIds', String(item));
     }
   }
   if (Array.isArray(queryFields)) {
     for (const item of queryFields) {
-      if (item !== undefined && item !== null) query.append('queryFields', String(item));
+      if (item !== undefined && item !== null) _query.append('queryFields', String(item));
     }
   }
   if (queryValue !== undefined && queryValue !== null) {
-    query.set('queryValue', String(queryValue));
+    _query.set('queryValue', String(queryValue));
   }
   if (Array.isArray(displayNames)) {
     for (const item of displayNames) {
-      if (item !== undefined && item !== null) query.append('displayNames', String(item));
+      if (item !== undefined && item !== null) _query.append('displayNames', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1001,16 +1001,16 @@ export async function getJourneySession(client, sessionId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/sessions/{sessionId}';
-  path = path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
+  let _path = '/api/v2/journey/sessions/{sessionId}';
+  _path = _path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1026,25 +1026,25 @@ export async function getJourneySessionEvents(client, sessionId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, after, eventType, signal } = options || {};
-  let path = '/api/v2/journey/sessions/{sessionId}/events';
-  path = path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
+  let _path = '/api/v2/journey/sessions/{sessionId}/events';
+  _path = _path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (eventType !== undefined && eventType !== null) {
-    query.set('eventType', String(eventType));
+    _query.set('eventType', String(eventType));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1063,16 +1063,16 @@ export async function getJourneySessionOutcomescores(client, sessionId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/sessions/{sessionId}/outcomescores';
-  path = path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
+  let _path = '/api/v2/journey/sessions/{sessionId}/outcomescores';
+  _path = _path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1090,16 +1090,16 @@ export async function getJourneyView(client, viewId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/views/{viewId}';
-  path = path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
+  let _path = '/api/v2/journey/views/{viewId}';
+  _path = _path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1115,16 +1115,16 @@ export async function getJourneyViewSchedules(client, viewId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/views/{viewId}/schedules';
-  path = path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
+  let _path = '/api/v2/journey/views/{viewId}/schedules';
+  _path = _path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1141,17 +1141,17 @@ export async function getJourneyViewVersion(client, viewId, versionId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/views/{viewId}/versions/{versionId}';
-  path = path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  let _path = '/api/v2/journey/views/{viewId}/versions/{versionId}';
+  _path = _path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1171,18 +1171,18 @@ export async function getJourneyViewVersionChart(client, viewId, journeyViewVers
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/views/{viewId}/versions/{journeyViewVersion}/charts/{chartId}';
-  path = path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
-  path = path.replace('{' + 'journeyViewVersion' + '}', encodeURIComponent(String(journeyViewVersion)));
-  path = path.replace('{' + 'chartId' + '}', encodeURIComponent(String(chartId)));
+  let _path = '/api/v2/journey/views/{viewId}/versions/{journeyViewVersion}/charts/{chartId}';
+  _path = _path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
+  _path = _path.replace('{' + 'journeyViewVersion' + '}', encodeURIComponent(String(journeyViewVersion)));
+  _path = _path.replace('{' + 'chartId' + '}', encodeURIComponent(String(chartId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1201,19 +1201,19 @@ export async function getJourneyViewVersionChartVersion(client, viewId, journeyV
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/views/{viewId}/versions/{journeyViewVersion}/charts/{chartId}/versions/{chartVersion}';
-  path = path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
-  path = path.replace('{' + 'journeyViewVersion' + '}', encodeURIComponent(String(journeyViewVersion)));
-  path = path.replace('{' + 'chartId' + '}', encodeURIComponent(String(chartId)));
-  path = path.replace('{' + 'chartVersion' + '}', encodeURIComponent(String(chartVersion)));
+  let _path = '/api/v2/journey/views/{viewId}/versions/{journeyViewVersion}/charts/{chartId}/versions/{chartVersion}';
+  _path = _path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
+  _path = _path.replace('{' + 'journeyViewVersion' + '}', encodeURIComponent(String(journeyViewVersion)));
+  _path = _path.replace('{' + 'chartId' + '}', encodeURIComponent(String(chartId)));
+  _path = _path.replace('{' + 'chartVersion' + '}', encodeURIComponent(String(chartVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1231,18 +1231,18 @@ export async function getJourneyViewVersionJob(client, viewId, journeyVersionId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/views/{viewId}/versions/{journeyVersionId}/jobs/{jobId}';
-  path = path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
-  path = path.replace('{' + 'journeyVersionId' + '}', encodeURIComponent(String(journeyVersionId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/journey/views/{viewId}/versions/{journeyVersionId}/jobs/{jobId}';
+  _path = _path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
+  _path = _path.replace('{' + 'journeyVersionId' + '}', encodeURIComponent(String(journeyVersionId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1260,18 +1260,18 @@ export async function getJourneyViewVersionJobResults(client, viewId, journeyVie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/views/{viewId}/versions/{journeyViewVersion}/jobs/{jobId}/results';
-  path = path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
-  path = path.replace('{' + 'journeyViewVersion' + '}', encodeURIComponent(String(journeyViewVersion)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/journey/views/{viewId}/versions/{journeyViewVersion}/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
+  _path = _path.replace('{' + 'journeyViewVersion' + '}', encodeURIComponent(String(journeyViewVersion)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1290,19 +1290,19 @@ export async function getJourneyViewVersionJobResultsChart(client, viewId, journ
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/views/{viewId}/versions/{journeyVersionId}/jobs/{jobId}/results/charts/{chartId}';
-  path = path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
-  path = path.replace('{' + 'journeyVersionId' + '}', encodeURIComponent(String(journeyVersionId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
-  path = path.replace('{' + 'chartId' + '}', encodeURIComponent(String(chartId)));
+  let _path = '/api/v2/journey/views/{viewId}/versions/{journeyVersionId}/jobs/{jobId}/results/charts/{chartId}';
+  _path = _path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
+  _path = _path.replace('{' + 'journeyVersionId' + '}', encodeURIComponent(String(journeyVersionId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  _path = _path.replace('{' + 'chartId' + '}', encodeURIComponent(String(chartId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1319,17 +1319,17 @@ export async function getJourneyViewVersionJobsLatest(client, viewId, journeyVer
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/views/{viewId}/versions/{journeyVersionId}/jobs/latest';
-  path = path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
-  path = path.replace('{' + 'journeyVersionId' + '}', encodeURIComponent(String(journeyVersionId)));
+  let _path = '/api/v2/journey/views/{viewId}/versions/{journeyVersionId}/jobs/latest';
+  _path = _path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
+  _path = _path.replace('{' + 'journeyVersionId' + '}', encodeURIComponent(String(journeyVersionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1344,30 +1344,30 @@ export async function getJourneyViews(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, nameOrCreatedBy, expand, id, signal } = options || {};
-  const path = '/api/v2/journey/views';
+  const _path = '/api/v2/journey/views';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (nameOrCreatedBy !== undefined && nameOrCreatedBy !== null) {
-    query.set('nameOrCreatedBy', String(nameOrCreatedBy));
+    _query.set('nameOrCreatedBy', String(nameOrCreatedBy));
   }
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
   if (id !== undefined && id !== null) {
-    query.set('id', String(id));
+    _query.set('id', String(id));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1406,15 +1406,15 @@ export async function getJourneyViewsDataDetails(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/journey/views/data/details';
+  const _path = '/api/v2/journey/views/data/details';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1429,21 +1429,21 @@ export async function getJourneyViewsEffortScores(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { days, band, signal } = options || {};
-  const path = '/api/v2/journey/views/effort/scores';
+  const _path = '/api/v2/journey/views/effort/scores';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (days !== undefined && days !== null) {
-    query.set('days', String(days));
+    _query.set('days', String(days));
   }
   if (band !== undefined && band !== null) {
-    query.set('band', String(band));
+    _query.set('band', String(band));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1459,16 +1459,16 @@ export async function getJourneyViewsEventdefinition(client, eventDefinitionId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/views/eventdefinitions/{eventDefinitionId}';
-  path = path.replace('{' + 'eventDefinitionId' + '}', encodeURIComponent(String(eventDefinitionId)));
+  let _path = '/api/v2/journey/views/eventdefinitions/{eventDefinitionId}';
+  _path = _path.replace('{' + 'eventDefinitionId' + '}', encodeURIComponent(String(eventDefinitionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1483,15 +1483,15 @@ export async function getJourneyViewsEventdefinitions(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/journey/views/eventdefinitions';
+  const _path = '/api/v2/journey/views/eventdefinitions';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1506,15 +1506,15 @@ export async function getJourneyViewsEventdefinitionsExternal(client, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/journey/views/eventdefinitions/external';
+  const _path = '/api/v2/journey/views/eventdefinitions/external';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1529,15 +1529,15 @@ export async function getJourneyViewsEventdefinitionsExternalChanges(client, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/journey/views/eventdefinitions/external/changes';
+  const _path = '/api/v2/journey/views/eventdefinitions/external/changes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1552,27 +1552,27 @@ export async function getJourneyViewsJobs(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, interval, statuses, signal } = options || {};
-  const path = '/api/v2/journey/views/jobs';
+  const _path = '/api/v2/journey/views/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (interval !== undefined && interval !== null) {
-    query.set('interval', String(interval));
+    _query.set('interval', String(interval));
   }
   if (statuses !== undefined && statuses !== null) {
-    query.set('statuses', String(statuses));
+    _query.set('statuses', String(statuses));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1611,27 +1611,27 @@ export async function getJourneyViewsJobsMe(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, interval, statuses, signal } = options || {};
-  const path = '/api/v2/journey/views/jobs/me';
+  const _path = '/api/v2/journey/views/jobs/me';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (interval !== undefined && interval !== null) {
-    query.set('interval', String(interval));
+    _query.set('interval', String(interval));
   }
   if (statuses !== undefined && statuses !== null) {
-    query.set('statuses', String(statuses));
+    _query.set('statuses', String(statuses));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1670,21 +1670,21 @@ export async function getJourneyViewsSchedules(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  const path = '/api/v2/journey/views/schedules';
+  const _path = '/api/v2/journey/views/schedules';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1725,16 +1725,16 @@ export async function patchJourneyActionmap(client, actionMapId, body, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/actionmaps/{actionMapId}';
-  path = path.replace('{' + 'actionMapId' + '}', encodeURIComponent(String(actionMapId)));
+  let _path = '/api/v2/journey/actionmaps/{actionMapId}';
+  _path = _path.replace('{' + 'actionMapId' + '}', encodeURIComponent(String(actionMapId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1752,16 +1752,16 @@ export async function patchJourneyActiontemplate(client, actionTemplateId, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/actiontemplates/{actionTemplateId}';
-  path = path.replace('{' + 'actionTemplateId' + '}', encodeURIComponent(String(actionTemplateId)));
+  let _path = '/api/v2/journey/actiontemplates/{actionTemplateId}';
+  _path = _path.replace('{' + 'actionTemplateId' + '}', encodeURIComponent(String(actionTemplateId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1779,16 +1779,16 @@ export async function patchJourneyExternaleventsConfiguration(client, configId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/externalevents/configurations/{configId}';
-  path = path.replace('{' + 'configId' + '}', encodeURIComponent(String(configId)));
+  let _path = '/api/v2/journey/externalevents/configurations/{configId}';
+  _path = _path.replace('{' + 'configId' + '}', encodeURIComponent(String(configId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1806,16 +1806,16 @@ export async function patchJourneySegment(client, segmentId, body, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/segments/{segmentId}';
-  path = path.replace('{' + 'segmentId' + '}', encodeURIComponent(String(segmentId)));
+  let _path = '/api/v2/journey/segments/{segmentId}';
+  _path = _path.replace('{' + 'segmentId' + '}', encodeURIComponent(String(segmentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1835,18 +1835,18 @@ export async function patchJourneyViewVersionJob(client, viewId, journeyVersionI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/views/{viewId}/versions/{journeyVersionId}/jobs/{jobId}';
-  path = path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
-  path = path.replace('{' + 'journeyVersionId' + '}', encodeURIComponent(String(journeyVersionId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/journey/views/{viewId}/versions/{journeyVersionId}/jobs/{jobId}';
+  _path = _path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
+  _path = _path.replace('{' + 'journeyVersionId' + '}', encodeURIComponent(String(journeyVersionId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1863,15 +1863,15 @@ export async function postJourneyActionmaps(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/journey/actionmaps';
+  const _path = '/api/v2/journey/actionmaps';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1891,15 +1891,15 @@ export async function postJourneyActionmapsEstimatesJobs(client, body, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/journey/actionmaps/estimates/jobs';
+  const _path = '/api/v2/journey/actionmaps/estimates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1916,15 +1916,15 @@ export async function postJourneyActiontemplates(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/journey/actiontemplates';
+  const _path = '/api/v2/journey/actiontemplates';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1942,16 +1942,16 @@ export async function postJourneyDeploymentActionevent(client, deploymentId, bod
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/deployments/{deploymentId}/actionevent';
-  path = path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
+  let _path = '/api/v2/journey/deployments/{deploymentId}/actionevent';
+  _path = _path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1969,16 +1969,16 @@ export async function postJourneyDeploymentAppevents(client, deploymentId, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/deployments/{deploymentId}/appevents';
-  path = path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
+  let _path = '/api/v2/journey/deployments/{deploymentId}/appevents';
+  _path = _path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1996,16 +1996,16 @@ export async function postJourneyDeploymentWebevents(client, deploymentId, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/deployments/{deploymentId}/webevents';
-  path = path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
+  let _path = '/api/v2/journey/deployments/{deploymentId}/webevents';
+  _path = _path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2023,16 +2023,16 @@ export async function postJourneyExternaleventsConfigurationEvents(client, confi
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/externalevents/configurations/{configurationId}/events';
-  path = path.replace('{' + 'configurationId' + '}', encodeURIComponent(String(configurationId)));
+  let _path = '/api/v2/journey/externalevents/configurations/{configurationId}/events';
+  _path = _path.replace('{' + 'configurationId' + '}', encodeURIComponent(String(configurationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2049,15 +2049,15 @@ export async function postJourneyExternaleventsConfigurations(client, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/journey/externalevents/configurations';
+  const _path = '/api/v2/journey/externalevents/configurations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2074,15 +2074,15 @@ export async function postJourneyExternaleventsSchemas(client, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/journey/externalevents/schemas';
+  const _path = '/api/v2/journey/externalevents/schemas';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2099,15 +2099,15 @@ export async function postJourneyFlowsPathsQuery(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/journey/flows/paths/query';
+  const _path = '/api/v2/journey/flows/paths/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2127,15 +2127,15 @@ export async function postJourneyOutcomesPredictors(client, body, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/journey/outcomes/predictors';
+  const _path = '/api/v2/journey/outcomes/predictors';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2152,15 +2152,15 @@ export async function postJourneySegments(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/journey/segments';
+  const _path = '/api/v2/journey/segments';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2178,16 +2178,16 @@ export async function postJourneyViewSchedules(client, viewId, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/views/{viewId}/schedules';
-  path = path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
+  let _path = '/api/v2/journey/views/{viewId}/schedules';
+  _path = _path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2205,17 +2205,17 @@ export async function postJourneyViewVersionJobs(client, viewId, journeyVersionI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/views/{viewId}/versions/{journeyVersionId}/jobs';
-  path = path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
-  path = path.replace('{' + 'journeyVersionId' + '}', encodeURIComponent(String(journeyVersionId)));
+  let _path = '/api/v2/journey/views/{viewId}/versions/{journeyVersionId}/jobs';
+  _path = _path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
+  _path = _path.replace('{' + 'journeyVersionId' + '}', encodeURIComponent(String(journeyVersionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2234,16 +2234,16 @@ export async function postJourneyViewVersions(client, viewId, body, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/views/{viewId}/versions';
-  path = path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
+  let _path = '/api/v2/journey/views/{viewId}/versions';
+  _path = _path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2260,15 +2260,15 @@ export async function postJourneyViews(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/journey/views';
+  const _path = '/api/v2/journey/views';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2287,15 +2287,15 @@ export async function postJourneyViewsEncodingsValidate(client, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/journey/views/encodings/validate';
+  const _path = '/api/v2/journey/views/encodings/validate';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2313,16 +2313,16 @@ export async function putJourneyExternaleventsSchema(client, schemaId, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/externalevents/schemas/{schemaId}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/journey/externalevents/schemas/{schemaId}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2340,16 +2340,16 @@ export async function putJourneyViewSchedules(client, viewId, body, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/views/{viewId}/schedules';
-  path = path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
+  let _path = '/api/v2/journey/views/{viewId}/schedules';
+  _path = _path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2370,17 +2370,17 @@ export async function putJourneyViewVersion(client, viewId, versionId, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/views/{viewId}/versions/{versionId}';
-  path = path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  let _path = '/api/v2/journey/views/{viewId}/versions/{versionId}';
+  _path = _path.replace('{' + 'viewId' + '}', encodeURIComponent(String(viewId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2398,16 +2398,16 @@ export async function putJourneyViewsEventdefinition(client, eventDefinitionId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/views/eventdefinitions/{eventDefinitionId}';
-  path = path.replace('{' + 'eventDefinitionId' + '}', encodeURIComponent(String(eventDefinitionId)));
+  let _path = '/api/v2/journey/views/eventdefinitions/{eventDefinitionId}';
+  _path = _path.replace('{' + 'eventDefinitionId' + '}', encodeURIComponent(String(eventDefinitionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2425,16 +2425,16 @@ export async function putJourneyViewsEventdefinitionActivate(client, eventDefini
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/journey/views/eventdefinitions/{eventDefinitionId}/activate';
-  path = path.replace('{' + 'eventDefinitionId' + '}', encodeURIComponent(String(eventDefinitionId)));
+  let _path = '/api/v2/journey/views/eventdefinitions/{eventDefinitionId}/activate';
+  _path = _path.replace('{' + 'eventDefinitionId' + '}', encodeURIComponent(String(eventDefinitionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

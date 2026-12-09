@@ -11,16 +11,16 @@ export async function deleteLanguageunderstandingDomain(client, domainId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/domains/{domainId}';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/languageunderstanding/domains/{domainId}';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -37,17 +37,17 @@ export async function deleteLanguageunderstandingDomainFeedbackFeedbackId(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/domains/{domainId}/feedback/{feedbackId}';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
-  path = path.replace('{' + 'feedbackId' + '}', encodeURIComponent(String(feedbackId)));
+  let _path = '/api/v2/languageunderstanding/domains/{domainId}/feedback/{feedbackId}';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  _path = _path.replace('{' + 'feedbackId' + '}', encodeURIComponent(String(feedbackId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -64,17 +64,17 @@ export async function deleteLanguageunderstandingDomainVersion(client, domainId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/domains/{domainId}/versions/{domainVersionId}';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
-  path = path.replace('{' + 'domainVersionId' + '}', encodeURIComponent(String(domainVersionId)));
+  let _path = '/api/v2/languageunderstanding/domains/{domainId}/versions/{domainVersionId}';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  _path = _path.replace('{' + 'domainVersionId' + '}', encodeURIComponent(String(domainVersionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -90,16 +90,16 @@ export async function deleteLanguageunderstandingMiner(client, minerId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/miners/{minerId}';
-  path = path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
+  let _path = '/api/v2/languageunderstanding/miners/{minerId}';
+  _path = _path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -116,17 +116,17 @@ export async function deleteLanguageunderstandingMinerDraft(client, minerId, dra
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/miners/{minerId}/drafts/{draftId}';
-  path = path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
-  path = path.replace('{' + 'draftId' + '}', encodeURIComponent(String(draftId)));
+  let _path = '/api/v2/languageunderstanding/miners/{minerId}/drafts/{draftId}';
+  _path = _path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
+  _path = _path.replace('{' + 'draftId' + '}', encodeURIComponent(String(draftId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -142,16 +142,16 @@ export async function getLanguageunderstandingDomain(client, domainId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/domains/{domainId}';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/languageunderstanding/domains/{domainId}';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -167,54 +167,54 @@ export async function getLanguageunderstandingDomainFeedback(client, domainId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { intentName, assessment, dateStart, dateEnd, includeDeleted, language, pageNumber, pageSize, enableCursorPagination, includeTrainingUtterances, after, fields, signal } = options || {};
-  let path = '/api/v2/languageunderstanding/domains/{domainId}/feedback';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/languageunderstanding/domains/{domainId}/feedback';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (intentName !== undefined && intentName !== null) {
-    query.set('intentName', String(intentName));
+    _query.set('intentName', String(intentName));
   }
   if (assessment !== undefined && assessment !== null) {
-    query.set('assessment', String(assessment));
+    _query.set('assessment', String(assessment));
   }
   if (dateStart !== undefined && dateStart !== null) {
-    query.set('dateStart', String(dateStart));
+    _query.set('dateStart', String(dateStart));
   }
   if (dateEnd !== undefined && dateEnd !== null) {
-    query.set('dateEnd', String(dateEnd));
+    _query.set('dateEnd', String(dateEnd));
   }
   if (includeDeleted !== undefined && includeDeleted !== null) {
-    query.set('includeDeleted', String(includeDeleted));
+    _query.set('includeDeleted', String(includeDeleted));
   }
   if (language !== undefined && language !== null) {
-    query.set('language', String(language));
+    _query.set('language', String(language));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (enableCursorPagination !== undefined && enableCursorPagination !== null) {
-    query.set('enableCursorPagination', String(enableCursorPagination));
+    _query.set('enableCursorPagination', String(enableCursorPagination));
   }
   if (includeTrainingUtterances !== undefined && includeTrainingUtterances !== null) {
-    query.set('includeTrainingUtterances', String(includeTrainingUtterances));
+    _query.set('includeTrainingUtterances', String(includeTrainingUtterances));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (Array.isArray(fields)) {
     for (const item of fields) {
-      if (item !== undefined && item !== null) query.append('fields', String(item));
+      if (item !== undefined && item !== null) _query.append('fields', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -256,22 +256,22 @@ export async function getLanguageunderstandingDomainFeedbackFeedbackId(client, d
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { fields, signal } = options || {};
-  let path = '/api/v2/languageunderstanding/domains/{domainId}/feedback/{feedbackId}';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
-  path = path.replace('{' + 'feedbackId' + '}', encodeURIComponent(String(feedbackId)));
+  let _path = '/api/v2/languageunderstanding/domains/{domainId}/feedback/{feedbackId}';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  _path = _path.replace('{' + 'feedbackId' + '}', encodeURIComponent(String(feedbackId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(fields)) {
     for (const item of fields) {
-      if (item !== undefined && item !== null) query.append('fields', String(item));
+      if (item !== undefined && item !== null) _query.append('fields', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -288,20 +288,20 @@ export async function getLanguageunderstandingDomainVersion(client, domainId, do
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeUtterances, signal } = options || {};
-  let path = '/api/v2/languageunderstanding/domains/{domainId}/versions/{domainVersionId}';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
-  path = path.replace('{' + 'domainVersionId' + '}', encodeURIComponent(String(domainVersionId)));
+  let _path = '/api/v2/languageunderstanding/domains/{domainId}/versions/{domainVersionId}';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  _path = _path.replace('{' + 'domainVersionId' + '}', encodeURIComponent(String(domainVersionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeUtterances !== undefined && includeUtterances !== null) {
-    query.set('includeUtterances', String(includeUtterances));
+    _query.set('includeUtterances', String(includeUtterances));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -318,17 +318,17 @@ export async function getLanguageunderstandingDomainVersionReport(client, domain
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/domains/{domainId}/versions/{domainVersionId}/report';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
-  path = path.replace('{' + 'domainVersionId' + '}', encodeURIComponent(String(domainVersionId)));
+  let _path = '/api/v2/languageunderstanding/domains/{domainId}/versions/{domainVersionId}/report';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  _path = _path.replace('{' + 'domainVersionId' + '}', encodeURIComponent(String(domainVersionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -344,25 +344,25 @@ export async function getLanguageunderstandingDomainVersions(client, domainId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeUtterances, pageNumber, pageSize, signal } = options || {};
-  let path = '/api/v2/languageunderstanding/domains/{domainId}/versions';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/languageunderstanding/domains/{domainId}/versions';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeUtterances !== undefined && includeUtterances !== null) {
-    query.set('includeUtterances', String(includeUtterances));
+    _query.set('includeUtterances', String(includeUtterances));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -402,21 +402,21 @@ export async function getLanguageunderstandingDomains(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  const path = '/api/v2/languageunderstanding/domains';
+  const _path = '/api/v2/languageunderstanding/domains';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -456,31 +456,31 @@ export async function getLanguageunderstandingIgnorephrase(client, languageCode,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, text, sortOrder, sortBy, signal } = options || {};
-  let path = '/api/v2/languageunderstanding/ignorephrases/{languageCode}';
-  path = path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
+  let _path = '/api/v2/languageunderstanding/ignorephrases/{languageCode}';
+  _path = _path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (text !== undefined && text !== null) {
-    query.set('text', String(text));
+    _query.set('text', String(text));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -521,31 +521,31 @@ export async function getLanguageunderstandingIgnoretopic(client, languageCode, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, text, sortOrder, sortBy, signal } = options || {};
-  let path = '/api/v2/languageunderstanding/ignoretopics/{languageCode}';
-  path = path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
+  let _path = '/api/v2/languageunderstanding/ignoretopics/{languageCode}';
+  _path = _path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (text !== undefined && text !== null) {
-    query.set('text', String(text));
+    _query.set('text', String(text));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -586,16 +586,16 @@ export async function getLanguageunderstandingMiner(client, minerId, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/miners/{minerId}';
-  path = path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
+  let _path = '/api/v2/languageunderstanding/miners/{minerId}';
+  _path = _path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -612,23 +612,23 @@ export async function getLanguageunderstandingMinerDraft(client, minerId, draftI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { draftIntentId, draftTopicId, signal } = options || {};
-  let path = '/api/v2/languageunderstanding/miners/{minerId}/drafts/{draftId}';
-  path = path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
-  path = path.replace('{' + 'draftId' + '}', encodeURIComponent(String(draftId)));
+  let _path = '/api/v2/languageunderstanding/miners/{minerId}/drafts/{draftId}';
+  _path = _path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
+  _path = _path.replace('{' + 'draftId' + '}', encodeURIComponent(String(draftId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (draftIntentId !== undefined && draftIntentId !== null) {
-    query.set('draftIntentId', String(draftIntentId));
+    _query.set('draftIntentId', String(draftIntentId));
   }
   if (draftTopicId !== undefined && draftTopicId !== null) {
-    query.set('draftTopicId', String(draftTopicId));
+    _query.set('draftTopicId', String(draftTopicId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -644,16 +644,16 @@ export async function getLanguageunderstandingMinerDrafts(client, minerId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/miners/{minerId}/drafts';
-  path = path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
+  let _path = '/api/v2/languageunderstanding/miners/{minerId}/drafts';
+  _path = _path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -670,20 +670,20 @@ export async function getLanguageunderstandingMinerIntent(client, minerId, inten
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/languageunderstanding/miners/{minerId}/intents/{intentId}';
-  path = path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
-  path = path.replace('{' + 'intentId' + '}', encodeURIComponent(String(intentId)));
+  let _path = '/api/v2/languageunderstanding/miners/{minerId}/intents/{intentId}';
+  _path = _path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
+  _path = _path.replace('{' + 'intentId' + '}', encodeURIComponent(String(intentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -699,19 +699,19 @@ export async function getLanguageunderstandingMinerIntents(client, minerId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/languageunderstanding/miners/{minerId}/intents';
-  path = path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
+  let _path = '/api/v2/languageunderstanding/miners/{minerId}/intents';
+  _path = _path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -728,20 +728,20 @@ export async function getLanguageunderstandingMinerTopic(client, minerId, topicI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/languageunderstanding/miners/{minerId}/topics/{topicId}';
-  path = path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  let _path = '/api/v2/languageunderstanding/miners/{minerId}/topics/{topicId}';
+  _path = _path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -759,18 +759,18 @@ export async function getLanguageunderstandingMinerTopicPhrase(client, minerId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/miners/{minerId}/topics/{topicId}/phrases/{phraseId}';
-  path = path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'phraseId' + '}', encodeURIComponent(String(phraseId)));
+  let _path = '/api/v2/languageunderstanding/miners/{minerId}/topics/{topicId}/phrases/{phraseId}';
+  _path = _path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'phraseId' + '}', encodeURIComponent(String(phraseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -786,16 +786,16 @@ export async function getLanguageunderstandingMinerTopics(client, minerId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/miners/{minerId}/topics';
-  path = path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
+  let _path = '/api/v2/languageunderstanding/miners/{minerId}/topics';
+  _path = _path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -810,18 +810,18 @@ export async function getLanguageunderstandingMiners(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { minerType, signal } = options || {};
-  const path = '/api/v2/languageunderstanding/miners';
+  const _path = '/api/v2/languageunderstanding/miners';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (minerType !== undefined && minerType !== null) {
-    query.set('minerType', String(minerType));
+    _query.set('minerType', String(minerType));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -836,15 +836,15 @@ export async function getLanguageunderstandingSettings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/languageunderstanding/settings';
+  const _path = '/api/v2/languageunderstanding/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -861,16 +861,16 @@ export async function patchLanguageunderstandingDomain(client, domainId, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/domains/{domainId}';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/languageunderstanding/domains/{domainId}';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -889,17 +889,17 @@ export async function patchLanguageunderstandingMinerDraft(client, minerId, draf
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/miners/{minerId}/drafts/{draftId}';
-  path = path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
-  path = path.replace('{' + 'draftId' + '}', encodeURIComponent(String(draftId)));
+  let _path = '/api/v2/languageunderstanding/miners/{minerId}/drafts/{draftId}';
+  _path = _path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
+  _path = _path.replace('{' + 'draftId' + '}', encodeURIComponent(String(draftId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -917,16 +917,16 @@ export async function postLanguageunderstandingDomainFeedback(client, domainId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/domains/{domainId}/feedback';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/languageunderstanding/domains/{domainId}/feedback';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -945,17 +945,17 @@ export async function postLanguageunderstandingDomainVersionDetect(client, domai
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/domains/{domainId}/versions/{domainVersionId}/detect';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
-  path = path.replace('{' + 'domainVersionId' + '}', encodeURIComponent(String(domainVersionId)));
+  let _path = '/api/v2/languageunderstanding/domains/{domainId}/versions/{domainVersionId}/detect';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  _path = _path.replace('{' + 'domainVersionId' + '}', encodeURIComponent(String(domainVersionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -973,17 +973,17 @@ export async function postLanguageunderstandingDomainVersionPublish(client, doma
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/domains/{domainId}/versions/{domainVersionId}/publish';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
-  path = path.replace('{' + 'domainVersionId' + '}', encodeURIComponent(String(domainVersionId)));
+  let _path = '/api/v2/languageunderstanding/domains/{domainId}/versions/{domainVersionId}/publish';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  _path = _path.replace('{' + 'domainVersionId' + '}', encodeURIComponent(String(domainVersionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1000,17 +1000,17 @@ export async function postLanguageunderstandingDomainVersionTrain(client, domain
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/domains/{domainId}/versions/{domainVersionId}/train';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
-  path = path.replace('{' + 'domainVersionId' + '}', encodeURIComponent(String(domainVersionId)));
+  let _path = '/api/v2/languageunderstanding/domains/{domainId}/versions/{domainVersionId}/train';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  _path = _path.replace('{' + 'domainVersionId' + '}', encodeURIComponent(String(domainVersionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1027,19 +1027,19 @@ export async function postLanguageunderstandingDomainVersions(client, domainId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeUtterances, signal } = options || {};
-  let path = '/api/v2/languageunderstanding/domains/{domainId}/versions';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  let _path = '/api/v2/languageunderstanding/domains/{domainId}/versions';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeUtterances !== undefined && includeUtterances !== null) {
-    query.set('includeUtterances', String(includeUtterances));
+    _query.set('includeUtterances', String(includeUtterances));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1056,15 +1056,15 @@ export async function postLanguageunderstandingDomains(client, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/languageunderstanding/domains';
+  const _path = '/api/v2/languageunderstanding/domains';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1082,16 +1082,16 @@ export async function postLanguageunderstandingIgnorephrase(client, languageCode
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/ignorephrases/{languageCode}';
-  path = path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
+  let _path = '/api/v2/languageunderstanding/ignorephrases/{languageCode}';
+  _path = _path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1109,16 +1109,16 @@ export async function postLanguageunderstandingIgnorephraseRemove(client, langua
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/ignorephrases/{languageCode}/remove';
-  path = path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
+  let _path = '/api/v2/languageunderstanding/ignorephrases/{languageCode}/remove';
+  _path = _path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1136,16 +1136,16 @@ export async function postLanguageunderstandingIgnoretopic(client, languageCode,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/ignoretopics/{languageCode}';
-  path = path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
+  let _path = '/api/v2/languageunderstanding/ignoretopics/{languageCode}';
+  _path = _path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1163,16 +1163,16 @@ export async function postLanguageunderstandingIgnoretopicRemove(client, languag
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/ignoretopics/{languageCode}/remove';
-  path = path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
+  let _path = '/api/v2/languageunderstanding/ignoretopics/{languageCode}/remove';
+  _path = _path.replace('{' + 'languageCode' + '}', encodeURIComponent(String(languageCode)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1190,16 +1190,16 @@ export async function postLanguageunderstandingMinerDrafts(client, minerId, body
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/miners/{minerId}/drafts';
-  path = path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
+  let _path = '/api/v2/languageunderstanding/miners/{minerId}/drafts';
+  _path = _path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1217,16 +1217,16 @@ export async function postLanguageunderstandingMinerExecute(client, minerId, bod
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/miners/{minerId}/execute';
-  path = path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
+  let _path = '/api/v2/languageunderstanding/miners/{minerId}/execute';
+  _path = _path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1243,15 +1243,15 @@ export async function postLanguageunderstandingMiners(client, body, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/languageunderstanding/miners';
+  const _path = '/api/v2/languageunderstanding/miners';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1270,17 +1270,17 @@ export async function putLanguageunderstandingDomainVersion(client, domainId, do
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/domains/{domainId}/versions/{domainVersionId}';
-  path = path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
-  path = path.replace('{' + 'domainVersionId' + '}', encodeURIComponent(String(domainVersionId)));
+  let _path = '/api/v2/languageunderstanding/domains/{domainId}/versions/{domainVersionId}';
+  _path = _path.replace('{' + 'domainId' + '}', encodeURIComponent(String(domainId)));
+  _path = _path.replace('{' + 'domainVersionId' + '}', encodeURIComponent(String(domainVersionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

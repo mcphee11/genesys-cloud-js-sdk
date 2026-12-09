@@ -12,17 +12,17 @@ export async function deleteWebmessagingDeploymentPushdevice(client, deploymentI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/webmessaging/deployments/{deploymentId}/pushdevices/{tokenId}';
-  path = path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
-  path = path.replace('{' + 'tokenId' + '}', encodeURIComponent(String(tokenId)));
+  let _path = '/api/v2/webmessaging/deployments/{deploymentId}/pushdevices/{tokenId}';
+  _path = _path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
+  _path = _path.replace('{' + 'tokenId' + '}', encodeURIComponent(String(tokenId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -37,21 +37,21 @@ export async function getWebmessagingMessages(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/webmessaging/messages';
+  const _path = '/api/v2/webmessaging/messages';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -93,17 +93,17 @@ export async function patchWebmessagingDeploymentPushdevice(client, deploymentId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/webmessaging/deployments/{deploymentId}/pushdevices/{tokenId}';
-  path = path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
-  path = path.replace('{' + 'tokenId' + '}', encodeURIComponent(String(tokenId)));
+  let _path = '/api/v2/webmessaging/deployments/{deploymentId}/pushdevices/{tokenId}';
+  _path = _path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
+  _path = _path.replace('{' + 'tokenId' + '}', encodeURIComponent(String(tokenId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -122,17 +122,17 @@ export async function postWebmessagingDeploymentPushdevice(client, deploymentId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/webmessaging/deployments/{deploymentId}/pushdevices/{tokenId}';
-  path = path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
-  path = path.replace('{' + 'tokenId' + '}', encodeURIComponent(String(tokenId)));
+  let _path = '/api/v2/webmessaging/deployments/{deploymentId}/pushdevices/{tokenId}';
+  _path = _path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
+  _path = _path.replace('{' + 'tokenId' + '}', encodeURIComponent(String(tokenId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

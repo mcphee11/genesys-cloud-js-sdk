@@ -11,16 +11,16 @@ export async function deleteLocation(client, locationId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/locations/{locationId}';
-  path = path.replace('{' + 'locationId' + '}', encodeURIComponent(String(locationId)));
+  let _path = '/api/v2/locations/{locationId}';
+  _path = _path.replace('{' + 'locationId' + '}', encodeURIComponent(String(locationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,21 +36,21 @@ export async function getLocation(client, locationId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/locations/{locationId}';
-  path = path.replace('{' + 'locationId' + '}', encodeURIComponent(String(locationId)));
+  let _path = '/api/v2/locations/{locationId}';
+  _path = _path.replace('{' + 'locationId' + '}', encodeURIComponent(String(locationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -66,16 +66,16 @@ export async function getLocationSublocations(client, locationId, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/locations/{locationId}/sublocations';
-  path = path.replace('{' + 'locationId' + '}', encodeURIComponent(String(locationId)));
+  let _path = '/api/v2/locations/{locationId}/sublocations';
+  _path = _path.replace('{' + 'locationId' + '}', encodeURIComponent(String(locationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -90,29 +90,29 @@ export async function getLocations(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, id, sortOrder, signal } = options || {};
-  const path = '/api/v2/locations';
+  const _path = '/api/v2/locations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -152,23 +152,23 @@ export async function getLocationsSearch(client, q64, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/locations/search';
+  const _path = '/api/v2/locations/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (q64 !== undefined && q64 !== null) {
-    query.set('q64', String(q64));
+    _query.set('q64', String(q64));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -185,16 +185,16 @@ export async function patchLocation(client, locationId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/locations/{locationId}';
-  path = path.replace('{' + 'locationId' + '}', encodeURIComponent(String(locationId)));
+  let _path = '/api/v2/locations/{locationId}';
+  _path = _path.replace('{' + 'locationId' + '}', encodeURIComponent(String(locationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -211,15 +211,15 @@ export async function postLocations(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/locations';
+  const _path = '/api/v2/locations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -236,15 +236,15 @@ export async function postLocationsSearch(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/locations/search';
+  const _path = '/api/v2/locations/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

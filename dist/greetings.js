@@ -11,16 +11,16 @@ export async function deleteGreeting(client, greetingId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/greetings/{greetingId}';
-  path = path.replace('{' + 'greetingId' + '}', encodeURIComponent(String(greetingId)));
+  let _path = '/api/v2/greetings/{greetingId}';
+  _path = _path.replace('{' + 'greetingId' + '}', encodeURIComponent(String(greetingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,16 +36,16 @@ export async function getGreeting(client, greetingId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/greetings/{greetingId}';
-  path = path.replace('{' + 'greetingId' + '}', encodeURIComponent(String(greetingId)));
+  let _path = '/api/v2/greetings/{greetingId}';
+  _path = _path.replace('{' + 'greetingId' + '}', encodeURIComponent(String(greetingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -61,19 +61,19 @@ export async function getGreetingDownloads(client, greetingId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { formatId, signal } = options || {};
-  let path = '/api/v2/greetings/{greetingId}/downloads';
-  path = path.replace('{' + 'greetingId' + '}', encodeURIComponent(String(greetingId)));
+  let _path = '/api/v2/greetings/{greetingId}/downloads';
+  _path = _path.replace('{' + 'greetingId' + '}', encodeURIComponent(String(greetingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (formatId !== undefined && formatId !== null) {
-    query.set('formatId', String(formatId));
+    _query.set('formatId', String(formatId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -89,19 +89,19 @@ export async function getGreetingGroupsDownloads(client, greetingId, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { formatId, signal } = options || {};
-  let path = '/api/v2/greetings/{greetingId}/groups/downloads';
-  path = path.replace('{' + 'greetingId' + '}', encodeURIComponent(String(greetingId)));
+  let _path = '/api/v2/greetings/{greetingId}/groups/downloads';
+  _path = _path.replace('{' + 'greetingId' + '}', encodeURIComponent(String(greetingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (formatId !== undefined && formatId !== null) {
-    query.set('formatId', String(formatId));
+    _query.set('formatId', String(formatId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -119,19 +119,19 @@ export async function getGreetingMedia(client, greetingId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { formatId, signal } = options || {};
-  let path = '/api/v2/greetings/{greetingId}/media';
-  path = path.replace('{' + 'greetingId' + '}', encodeURIComponent(String(greetingId)));
+  let _path = '/api/v2/greetings/{greetingId}/media';
+  _path = _path.replace('{' + 'greetingId' + '}', encodeURIComponent(String(greetingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (formatId !== undefined && formatId !== null) {
-    query.set('formatId', String(formatId));
+    _query.set('formatId', String(formatId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -147,19 +147,19 @@ export async function getGreetingUsersDownloads(client, greetingId, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { formatId, signal } = options || {};
-  let path = '/api/v2/greetings/{greetingId}/users/downloads';
-  path = path.replace('{' + 'greetingId' + '}', encodeURIComponent(String(greetingId)));
+  let _path = '/api/v2/greetings/{greetingId}/users/downloads';
+  _path = _path.replace('{' + 'greetingId' + '}', encodeURIComponent(String(greetingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (formatId !== undefined && formatId !== null) {
-    query.set('formatId', String(formatId));
+    _query.set('formatId', String(formatId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -174,21 +174,21 @@ export async function getGreetings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/greetings';
+  const _path = '/api/v2/greetings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -227,15 +227,15 @@ export async function getGreetingsDefaults(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/greetings/defaults';
+  const _path = '/api/v2/greetings/defaults';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -251,22 +251,22 @@ export async function getGroupGreetings(client, groupId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  let path = '/api/v2/groups/{groupId}/greetings';
-  path = path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
+  let _path = '/api/v2/groups/{groupId}/greetings';
+  _path = _path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -307,16 +307,16 @@ export async function getGroupGreetingsDefaults(client, groupId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/groups/{groupId}/greetings/defaults';
-  path = path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
+  let _path = '/api/v2/groups/{groupId}/greetings/defaults';
+  _path = _path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -332,22 +332,22 @@ export async function getUserGreetings(client, userId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  let path = '/api/v2/users/{userId}/greetings';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/users/{userId}/greetings';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -388,16 +388,16 @@ export async function getUserGreetingsDefaults(client, userId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/users/{userId}/greetings/defaults';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/users/{userId}/greetings/defaults';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -413,15 +413,15 @@ export async function postGreetings(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/greetings';
+  const _path = '/api/v2/greetings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -439,16 +439,16 @@ export async function postGroupGreetings(client, groupId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/groups/{groupId}/greetings';
-  path = path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
+  let _path = '/api/v2/groups/{groupId}/greetings';
+  _path = _path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -466,16 +466,16 @@ export async function postUserGreetings(client, userId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/users/{userId}/greetings';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/users/{userId}/greetings';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -493,16 +493,16 @@ export async function putGreeting(client, greetingId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/greetings/{greetingId}';
-  path = path.replace('{' + 'greetingId' + '}', encodeURIComponent(String(greetingId)));
+  let _path = '/api/v2/greetings/{greetingId}';
+  _path = _path.replace('{' + 'greetingId' + '}', encodeURIComponent(String(greetingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -519,15 +519,15 @@ export async function putGreetingsDefaults(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/greetings/defaults';
+  const _path = '/api/v2/greetings/defaults';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -545,16 +545,16 @@ export async function putGroupGreetingsDefaults(client, groupId, body, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/groups/{groupId}/greetings/defaults';
-  path = path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
+  let _path = '/api/v2/groups/{groupId}/greetings/defaults';
+  _path = _path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -572,16 +572,16 @@ export async function putUserGreetingsDefaults(client, userId, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/users/{userId}/greetings/defaults';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/users/{userId}/greetings/defaults';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

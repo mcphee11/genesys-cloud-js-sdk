@@ -11,18 +11,18 @@ export async function getCarrierservicesIntegrationsEmergencylocationsMe(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/carrierservices/integrations/emergencylocations/me';
+  const _path = '/api/v2/carrierservices/integrations/emergencylocations/me';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (phoneNumber !== undefined && phoneNumber !== null) {
-    query.set('phoneNumber', String(phoneNumber));
+    _query.set('phoneNumber', String(phoneNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -38,15 +38,15 @@ export async function postCarrierservicesIntegrationsEmergencylocationsMe(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/carrierservices/integrations/emergencylocations/me';
+  const _path = '/api/v2/carrierservices/integrations/emergencylocations/me';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

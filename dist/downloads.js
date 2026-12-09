@@ -13,25 +13,25 @@ export async function getDownload(client, downloadId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { contentDisposition, issueRedirect, redirectToAuth, signal } = options || {};
-  let path = '/api/v2/downloads/{downloadId}';
-  path = path.replace('{' + 'downloadId' + '}', encodeURIComponent(String(downloadId)));
+  let _path = '/api/v2/downloads/{downloadId}';
+  _path = _path.replace('{' + 'downloadId' + '}', encodeURIComponent(String(downloadId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (contentDisposition !== undefined && contentDisposition !== null) {
-    query.set('contentDisposition', String(contentDisposition));
+    _query.set('contentDisposition', String(contentDisposition));
   }
   if (issueRedirect !== undefined && issueRedirect !== null) {
-    query.set('issueRedirect', String(issueRedirect));
+    _query.set('issueRedirect', String(issueRedirect));
   }
   if (redirectToAuth !== undefined && redirectToAuth !== null) {
-    query.set('redirectToAuth', String(redirectToAuth));
+    _query.set('redirectToAuth', String(redirectToAuth));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }

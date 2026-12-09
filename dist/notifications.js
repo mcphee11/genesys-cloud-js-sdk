@@ -11,16 +11,16 @@ export async function deleteNotificationsChannelSubscriptions(client, channelId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/notifications/channels/{channelId}/subscriptions';
-  path = path.replace('{' + 'channelId' + '}', encodeURIComponent(String(channelId)));
+  let _path = '/api/v2/notifications/channels/{channelId}/subscriptions';
+  _path = _path.replace('{' + 'channelId' + '}', encodeURIComponent(String(channelId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -35,23 +35,23 @@ export async function getNotificationsAvailabletopics(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, includePreview, signal } = options || {};
-  const path = '/api/v2/notifications/availabletopics';
+  const _path = '/api/v2/notifications/availabletopics';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (includePreview !== undefined && includePreview !== null) {
-    query.set('includePreview', String(includePreview));
+    _query.set('includePreview', String(includePreview));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -67,16 +67,16 @@ export async function getNotificationsChannelSubscriptions(client, channelId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/notifications/channels/{channelId}/subscriptions';
-  path = path.replace('{' + 'channelId' + '}', encodeURIComponent(String(channelId)));
+  let _path = '/api/v2/notifications/channels/{channelId}/subscriptions';
+  _path = _path.replace('{' + 'channelId' + '}', encodeURIComponent(String(channelId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -91,18 +91,18 @@ export async function getNotificationsChannels(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includechannels, signal } = options || {};
-  const path = '/api/v2/notifications/channels';
+  const _path = '/api/v2/notifications/channels';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includechannels !== undefined && includechannels !== null) {
-    query.set('includechannels', String(includechannels));
+    _query.set('includechannels', String(includechannels));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -119,19 +119,19 @@ export async function postNotificationsChannelSubscriptions(client, channelId, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { ignoreErrors, signal } = options || {};
-  let path = '/api/v2/notifications/channels/{channelId}/subscriptions';
-  path = path.replace('{' + 'channelId' + '}', encodeURIComponent(String(channelId)));
+  let _path = '/api/v2/notifications/channels/{channelId}/subscriptions';
+  _path = _path.replace('{' + 'channelId' + '}', encodeURIComponent(String(channelId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (ignoreErrors !== undefined && ignoreErrors !== null) {
-    query.set('ignoreErrors', String(ignoreErrors));
+    _query.set('ignoreErrors', String(ignoreErrors));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -149,15 +149,15 @@ export async function postNotificationsChannels(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/notifications/channels';
+  const _path = '/api/v2/notifications/channels';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -174,19 +174,19 @@ export async function putNotificationsChannelSubscriptions(client, channelId, bo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { ignoreErrors, signal } = options || {};
-  let path = '/api/v2/notifications/channels/{channelId}/subscriptions';
-  path = path.replace('{' + 'channelId' + '}', encodeURIComponent(String(channelId)));
+  let _path = '/api/v2/notifications/channels/{channelId}/subscriptions';
+  _path = _path.replace('{' + 'channelId' + '}', encodeURIComponent(String(channelId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (ignoreErrors !== undefined && ignoreErrors !== null) {
-    query.set('ignoreErrors', String(ignoreErrors));
+    _query.set('ignoreErrors', String(ignoreErrors));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

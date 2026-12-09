@@ -11,16 +11,16 @@ export async function deleteAnalyticsActionsAggregatesJob(client, jobId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/actions/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/actions/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,16 +36,16 @@ export async function deleteAnalyticsAgentcopilotsAggregatesJob(client, jobId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/agentcopilots/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/agentcopilots/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -61,16 +61,16 @@ export async function deleteAnalyticsAgenticvirtualagentsAggregatesJob(client, j
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/agenticvirtualagents/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/agenticvirtualagents/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -86,16 +86,16 @@ export async function deleteAnalyticsBotsAggregatesJob(client, jobId, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/bots/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/bots/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -111,16 +111,16 @@ export async function deleteAnalyticsCasemanagementAggregatesJob(client, jobId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/casemanagement/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/casemanagement/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -136,16 +136,16 @@ export async function deleteAnalyticsConversationsAggregatesJob(client, jobId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/conversations/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/conversations/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -161,16 +161,16 @@ export async function deleteAnalyticsConversationsDetailsJob(client, jobId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/conversations/details/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/conversations/details/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -186,16 +186,16 @@ export async function deleteAnalyticsCopilotsAggregatesJob(client, jobId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/copilots/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/copilots/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -211,16 +211,16 @@ export async function deleteAnalyticsEvaluationsAggregatesJob(client, jobId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/evaluations/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/evaluations/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -236,16 +236,16 @@ export async function deleteAnalyticsFlowexecutionsAggregatesJob(client, jobId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/flowexecutions/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/flowexecutions/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -261,16 +261,16 @@ export async function deleteAnalyticsFlowsAggregatesJob(client, jobId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/flows/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/flows/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -286,16 +286,16 @@ export async function deleteAnalyticsJourneysAggregatesJob(client, jobId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/journeys/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/journeys/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -311,16 +311,16 @@ export async function deleteAnalyticsKnowledgeAggregatesJob(client, jobId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/knowledge/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/knowledge/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -336,16 +336,16 @@ export async function deleteAnalyticsKpiattributionsAggregatesJob(client, jobId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/kpiattributions/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/kpiattributions/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -361,16 +361,16 @@ export async function deleteAnalyticsResolutionsAggregatesJob(client, jobId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/resolutions/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/resolutions/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -386,16 +386,16 @@ export async function deleteAnalyticsSummariesAggregatesJob(client, jobId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/summaries/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/summaries/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -411,16 +411,16 @@ export async function deleteAnalyticsSurveysAggregatesJob(client, jobId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/surveys/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/surveys/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -436,16 +436,16 @@ export async function deleteAnalyticsTaskmanagementAggregatesJob(client, jobId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/taskmanagement/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/taskmanagement/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -461,16 +461,16 @@ export async function deleteAnalyticsTranscriptsAggregatesJob(client, jobId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/transcripts/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/transcripts/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -486,16 +486,16 @@ export async function deleteAnalyticsUsersAggregatesJob(client, jobId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/users/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/users/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -511,16 +511,16 @@ export async function deleteAnalyticsUsersDetailsJob(client, jobId, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/users/details/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/users/details/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -536,16 +536,16 @@ export async function getAnalyticsActionsAggregatesJob(client, jobId, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/actions/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/actions/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -561,19 +561,19 @@ export async function getAnalyticsActionsAggregatesJobResults(client, jobId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/analytics/actions/aggregates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/actions/aggregates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -589,16 +589,16 @@ export async function getAnalyticsAgentStatus(client, userId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/agents/{userId}/status';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/analytics/agents/{userId}/status';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -614,16 +614,16 @@ export async function getAnalyticsAgentcopilotsAggregatesJob(client, jobId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/agentcopilots/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/agentcopilots/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -639,19 +639,19 @@ export async function getAnalyticsAgentcopilotsAggregatesJobResults(client, jobI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/analytics/agentcopilots/aggregates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/agentcopilots/aggregates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -667,16 +667,16 @@ export async function getAnalyticsAgenticvirtualagentsAggregatesJob(client, jobI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/agenticvirtualagents/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/agenticvirtualagents/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -692,19 +692,19 @@ export async function getAnalyticsAgenticvirtualagentsAggregatesJobResults(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/analytics/agenticvirtualagents/aggregates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/agenticvirtualagents/aggregates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -722,37 +722,37 @@ export async function getAnalyticsBotflowDivisionsReportingturns(client, botFlow
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, interval, actionId, sessionId, language, askActionResults, signal } = options || {};
-  let path = '/api/v2/analytics/botflows/{botFlowId}/divisions/reportingturns';
-  path = path.replace('{' + 'botFlowId' + '}', encodeURIComponent(String(botFlowId)));
+  let _path = '/api/v2/analytics/botflows/{botFlowId}/divisions/reportingturns';
+  _path = _path.replace('{' + 'botFlowId' + '}', encodeURIComponent(String(botFlowId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (interval !== undefined && interval !== null) {
-    query.set('interval', String(interval));
+    _query.set('interval', String(interval));
   }
   if (actionId !== undefined && actionId !== null) {
-    query.set('actionId', String(actionId));
+    _query.set('actionId', String(actionId));
   }
   if (sessionId !== undefined && sessionId !== null) {
-    query.set('sessionId', String(sessionId));
+    _query.set('sessionId', String(sessionId));
   }
   if (language !== undefined && language !== null) {
-    query.set('language', String(language));
+    _query.set('language', String(language));
   }
   if (askActionResults !== undefined && askActionResults !== null) {
-    query.set('askActionResults', String(askActionResults));
+    _query.set('askActionResults', String(askActionResults));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -771,37 +771,37 @@ export async function getAnalyticsBotflowReportingturns(client, botFlowId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, interval, actionId, sessionId, language, askActionResults, signal } = options || {};
-  let path = '/api/v2/analytics/botflows/{botFlowId}/reportingturns';
-  path = path.replace('{' + 'botFlowId' + '}', encodeURIComponent(String(botFlowId)));
+  let _path = '/api/v2/analytics/botflows/{botFlowId}/reportingturns';
+  _path = _path.replace('{' + 'botFlowId' + '}', encodeURIComponent(String(botFlowId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (interval !== undefined && interval !== null) {
-    query.set('interval', String(interval));
+    _query.set('interval', String(interval));
   }
   if (actionId !== undefined && actionId !== null) {
-    query.set('actionId', String(actionId));
+    _query.set('actionId', String(actionId));
   }
   if (sessionId !== undefined && sessionId !== null) {
-    query.set('sessionId', String(sessionId));
+    _query.set('sessionId', String(sessionId));
   }
   if (language !== undefined && language !== null) {
-    query.set('language', String(language));
+    _query.set('language', String(language));
   }
   if (askActionResults !== undefined && askActionResults !== null) {
-    query.set('askActionResults', String(askActionResults));
+    _query.set('askActionResults', String(askActionResults));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -819,31 +819,31 @@ export async function getAnalyticsBotflowSessions(client, botFlowId, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, interval, botResultCategories, endLanguage, signal } = options || {};
-  let path = '/api/v2/analytics/botflows/{botFlowId}/sessions';
-  path = path.replace('{' + 'botFlowId' + '}', encodeURIComponent(String(botFlowId)));
+  let _path = '/api/v2/analytics/botflows/{botFlowId}/sessions';
+  _path = _path.replace('{' + 'botFlowId' + '}', encodeURIComponent(String(botFlowId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (interval !== undefined && interval !== null) {
-    query.set('interval', String(interval));
+    _query.set('interval', String(interval));
   }
   if (botResultCategories !== undefined && botResultCategories !== null) {
-    query.set('botResultCategories', String(botResultCategories));
+    _query.set('botResultCategories', String(botResultCategories));
   }
   if (endLanguage !== undefined && endLanguage !== null) {
-    query.set('endLanguage', String(endLanguage));
+    _query.set('endLanguage', String(endLanguage));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -859,16 +859,16 @@ export async function getAnalyticsBotsAggregatesJob(client, jobId, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/bots/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/bots/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -884,19 +884,19 @@ export async function getAnalyticsBotsAggregatesJobResults(client, jobId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/analytics/bots/aggregates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/bots/aggregates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -912,16 +912,16 @@ export async function getAnalyticsCasemanagementAggregatesJob(client, jobId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/casemanagement/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/casemanagement/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -937,19 +937,19 @@ export async function getAnalyticsCasemanagementAggregatesJobResults(client, job
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/analytics/casemanagement/aggregates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/casemanagement/aggregates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -965,16 +965,16 @@ export async function getAnalyticsConversationDetails(client, conversationId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/conversations/{conversationId}/details';
-  path = path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
+  let _path = '/api/v2/analytics/conversations/{conversationId}/details';
+  _path = _path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -990,16 +990,16 @@ export async function getAnalyticsConversationsAggregatesJob(client, jobId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/conversations/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/conversations/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1015,19 +1015,19 @@ export async function getAnalyticsConversationsAggregatesJobResults(client, jobI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/analytics/conversations/aggregates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/conversations/aggregates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1042,20 +1042,20 @@ export async function getAnalyticsConversationsDetails(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { id, signal } = options || {};
-  const path = '/api/v2/analytics/conversations/details';
+  const _path = '/api/v2/analytics/conversations/details';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1071,16 +1071,16 @@ export async function getAnalyticsConversationsDetailsJob(client, jobId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/conversations/details/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/conversations/details/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1096,22 +1096,22 @@ export async function getAnalyticsConversationsDetailsJobResults(client, jobId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, pageSize, signal } = options || {};
-  let path = '/api/v2/analytics/conversations/details/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/conversations/details/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1126,15 +1126,15 @@ export async function getAnalyticsConversationsDetailsJobsAvailability(client, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/conversations/details/jobs/availability';
+  const _path = '/api/v2/analytics/conversations/details/jobs/availability';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1150,16 +1150,16 @@ export async function getAnalyticsCopilotsAggregatesJob(client, jobId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/copilots/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/copilots/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1175,19 +1175,19 @@ export async function getAnalyticsCopilotsAggregatesJobResults(client, jobId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/analytics/copilots/aggregates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/copilots/aggregates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1203,16 +1203,16 @@ export async function getAnalyticsDataextractionDownload(client, downloadId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/dataextraction/downloads/{downloadId}';
-  path = path.replace('{' + 'downloadId' + '}', encodeURIComponent(String(downloadId)));
+  let _path = '/api/v2/analytics/dataextraction/downloads/{downloadId}';
+  _path = _path.replace('{' + 'downloadId' + '}', encodeURIComponent(String(downloadId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1227,33 +1227,33 @@ export async function getAnalyticsDataextractionDownloadsMetadata(client, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, dataSchema, dateStart, dateEnd, signal } = options || {};
-  const path = '/api/v2/analytics/dataextraction/downloads/metadata';
+  const _path = '/api/v2/analytics/dataextraction/downloads/metadata';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (dataSchema !== undefined && dataSchema !== null) {
-    query.set('dataSchema', String(dataSchema));
+    _query.set('dataSchema', String(dataSchema));
   }
   if (dateStart !== undefined && dateStart !== null) {
-    query.set('dateStart', String(dateStart));
+    _query.set('dateStart', String(dateStart));
   }
   if (dateEnd !== undefined && dateEnd !== null) {
-    query.set('dateEnd', String(dateEnd));
+    _query.set('dateEnd', String(dateEnd));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1268,15 +1268,15 @@ export async function getAnalyticsDataretentionSettings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/dataretention/settings';
+  const _path = '/api/v2/analytics/dataretention/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1292,16 +1292,16 @@ export async function getAnalyticsEvaluationsAggregatesJob(client, jobId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/evaluations/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/evaluations/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1317,19 +1317,19 @@ export async function getAnalyticsEvaluationsAggregatesJobResults(client, jobId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/analytics/evaluations/aggregates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/evaluations/aggregates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1345,16 +1345,16 @@ export async function getAnalyticsFlowexecutionsAggregatesJob(client, jobId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/flowexecutions/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/flowexecutions/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1370,19 +1370,19 @@ export async function getAnalyticsFlowexecutionsAggregatesJobResults(client, job
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/analytics/flowexecutions/aggregates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/flowexecutions/aggregates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1398,16 +1398,16 @@ export async function getAnalyticsFlowsAggregatesJob(client, jobId, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/flows/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/flows/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1423,19 +1423,19 @@ export async function getAnalyticsFlowsAggregatesJobResults(client, jobId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/analytics/flows/aggregates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/flows/aggregates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1451,16 +1451,16 @@ export async function getAnalyticsJourneysAggregatesJob(client, jobId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/journeys/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/journeys/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1476,19 +1476,19 @@ export async function getAnalyticsJourneysAggregatesJobResults(client, jobId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/analytics/journeys/aggregates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/journeys/aggregates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1504,16 +1504,16 @@ export async function getAnalyticsKnowledgeAggregatesJob(client, jobId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/knowledge/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/knowledge/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1529,19 +1529,19 @@ export async function getAnalyticsKnowledgeAggregatesJobResults(client, jobId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/analytics/knowledge/aggregates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/knowledge/aggregates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1557,16 +1557,16 @@ export async function getAnalyticsKpiattributionsAggregatesJob(client, jobId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/kpiattributions/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/kpiattributions/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1582,19 +1582,19 @@ export async function getAnalyticsKpiattributionsAggregatesJobResults(client, jo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/analytics/kpiattributions/aggregates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/kpiattributions/aggregates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1610,16 +1610,16 @@ export async function getAnalyticsReportingDashboardsUser(client, userId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/reporting/dashboards/users/{userId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/analytics/reporting/dashboards/users/{userId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1634,35 +1634,35 @@ export async function getAnalyticsReportingDashboardsUsers(client, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { sortBy, pageNumber, pageSize, id, state, deletedOnly, signal } = options || {};
-  const path = '/api/v2/analytics/reporting/dashboards/users';
+  const _path = '/api/v2/analytics/reporting/dashboards/users';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (state !== undefined && state !== null) {
-    query.set('state', String(state));
+    _query.set('state', String(state));
   }
   if (deletedOnly !== undefined && deletedOnly !== null) {
-    query.set('deletedOnly', String(deletedOnly));
+    _query.set('deletedOnly', String(deletedOnly));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1701,21 +1701,21 @@ export async function getAnalyticsReportingExports(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  const path = '/api/v2/analytics/reporting/exports';
+  const _path = '/api/v2/analytics/reporting/exports';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1754,15 +1754,15 @@ export async function getAnalyticsReportingExportsMetadata(client, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/reporting/exports/metadata';
+  const _path = '/api/v2/analytics/reporting/exports/metadata';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1777,15 +1777,15 @@ export async function getAnalyticsReportingSettings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/reporting/settings';
+  const _path = '/api/v2/analytics/reporting/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1802,36 +1802,36 @@ export async function getAnalyticsReportingSettingsDashboardsQuery(client, dashb
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { name, dashboardState, sortBy, pageNumber, pageSize, signal } = options || {};
-  const path = '/api/v2/analytics/reporting/settings/dashboards/query';
+  const _path = '/api/v2/analytics/reporting/settings/dashboards/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (dashboardType !== undefined && dashboardType !== null) {
-    query.set('dashboardType', String(dashboardType));
+    _query.set('dashboardType', String(dashboardType));
   }
   if (dashboardAccessFilter !== undefined && dashboardAccessFilter !== null) {
-    query.set('dashboardAccessFilter', String(dashboardAccessFilter));
+    _query.set('dashboardAccessFilter', String(dashboardAccessFilter));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (dashboardState !== undefined && dashboardState !== null) {
-    query.set('dashboardState', String(dashboardState));
+    _query.set('dashboardState', String(dashboardState));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1873,37 +1873,37 @@ export async function getAnalyticsReportingSettingsUserDashboards(client, userId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { sortBy, pageNumber, pageSize, publicOnly, favoriteOnly, deletedOnly, name, signal } = options || {};
-  let path = '/api/v2/analytics/reporting/settings/users/{userId}/dashboards';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/analytics/reporting/settings/users/{userId}/dashboards';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (publicOnly !== undefined && publicOnly !== null) {
-    query.set('publicOnly', String(publicOnly));
+    _query.set('publicOnly', String(publicOnly));
   }
   if (favoriteOnly !== undefined && favoriteOnly !== null) {
-    query.set('favoriteOnly', String(favoriteOnly));
+    _query.set('favoriteOnly', String(favoriteOnly));
   }
   if (deletedOnly !== undefined && deletedOnly !== null) {
-    query.set('deletedOnly', String(deletedOnly));
+    _query.set('deletedOnly', String(deletedOnly));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1944,16 +1944,16 @@ export async function getAnalyticsResolutionsAggregatesJob(client, jobId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/resolutions/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/resolutions/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1969,19 +1969,19 @@ export async function getAnalyticsResolutionsAggregatesJobResults(client, jobId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/analytics/resolutions/aggregates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/resolutions/aggregates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1997,16 +1997,16 @@ export async function getAnalyticsSummariesAggregatesJob(client, jobId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/summaries/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/summaries/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2022,19 +2022,19 @@ export async function getAnalyticsSummariesAggregatesJobResults(client, jobId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/analytics/summaries/aggregates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/summaries/aggregates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2050,16 +2050,16 @@ export async function getAnalyticsSurveysAggregatesJob(client, jobId, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/surveys/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/surveys/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2075,19 +2075,19 @@ export async function getAnalyticsSurveysAggregatesJobResults(client, jobId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/analytics/surveys/aggregates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/surveys/aggregates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2103,16 +2103,16 @@ export async function getAnalyticsTaskmanagementAggregatesJob(client, jobId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/taskmanagement/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/taskmanagement/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2128,19 +2128,19 @@ export async function getAnalyticsTaskmanagementAggregatesJobResults(client, job
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/analytics/taskmanagement/aggregates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/taskmanagement/aggregates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2156,16 +2156,16 @@ export async function getAnalyticsTranscriptsAggregatesJob(client, jobId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/transcripts/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/transcripts/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2181,19 +2181,19 @@ export async function getAnalyticsTranscriptsAggregatesJobResults(client, jobId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/analytics/transcripts/aggregates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/transcripts/aggregates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2209,16 +2209,16 @@ export async function getAnalyticsUsersAggregatesJob(client, jobId, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/users/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/users/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2234,19 +2234,19 @@ export async function getAnalyticsUsersAggregatesJobResults(client, jobId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/analytics/users/aggregates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/users/aggregates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2262,16 +2262,16 @@ export async function getAnalyticsUsersDetailsJob(client, jobId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/users/details/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/users/details/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2287,22 +2287,22 @@ export async function getAnalyticsUsersDetailsJobResults(client, jobId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, pageSize, signal } = options || {};
-  let path = '/api/v2/analytics/users/details/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/analytics/users/details/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2317,15 +2317,15 @@ export async function getAnalyticsUsersDetailsJobsAvailability(client, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/users/details/jobs/availability';
+  const _path = '/api/v2/analytics/users/details/jobs/availability';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2341,15 +2341,15 @@ export async function patchAnalyticsReportingSettings(client, body, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/reporting/settings';
+  const _path = '/api/v2/analytics/reporting/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2366,15 +2366,15 @@ export async function postAnalyticsActionsAggregatesJobs(client, body, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/actions/aggregates/jobs';
+  const _path = '/api/v2/analytics/actions/aggregates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2391,15 +2391,15 @@ export async function postAnalyticsActionsAggregatesQuery(client, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/actions/aggregates/query';
+  const _path = '/api/v2/analytics/actions/aggregates/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2416,15 +2416,15 @@ export async function postAnalyticsAgentcopilotsAggregatesJobs(client, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/agentcopilots/aggregates/jobs';
+  const _path = '/api/v2/analytics/agentcopilots/aggregates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2441,15 +2441,15 @@ export async function postAnalyticsAgentcopilotsAggregatesQuery(client, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/agentcopilots/aggregates/query';
+  const _path = '/api/v2/analytics/agentcopilots/aggregates/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2466,15 +2466,15 @@ export async function postAnalyticsAgenticvirtualagentsAggregatesJobs(client, bo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/agenticvirtualagents/aggregates/jobs';
+  const _path = '/api/v2/analytics/agenticvirtualagents/aggregates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2491,15 +2491,15 @@ export async function postAnalyticsAgenticvirtualagentsAggregatesQuery(client, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/agenticvirtualagents/aggregates/query';
+  const _path = '/api/v2/analytics/agenticvirtualagents/aggregates/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2516,20 +2516,20 @@ export async function postAnalyticsAgentsStatusCounts(client, body, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { groupBy, signal } = options || {};
-  const path = '/api/v2/analytics/agents/status/counts';
+  const _path = '/api/v2/analytics/agents/status/counts';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(groupBy)) {
     for (const item of groupBy) {
-      if (item !== undefined && item !== null) query.append('groupBy', String(item));
+      if (item !== undefined && item !== null) _query.append('groupBy', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2546,15 +2546,15 @@ export async function postAnalyticsAgentsStatusQuery(client, body, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/agents/status/query';
+  const _path = '/api/v2/analytics/agents/status/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2571,15 +2571,15 @@ export async function postAnalyticsBotsAggregatesJobs(client, body, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/bots/aggregates/jobs';
+  const _path = '/api/v2/analytics/bots/aggregates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2596,15 +2596,15 @@ export async function postAnalyticsBotsAggregatesQuery(client, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/bots/aggregates/query';
+  const _path = '/api/v2/analytics/bots/aggregates/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2621,15 +2621,15 @@ export async function postAnalyticsCasemanagementAggregatesJobs(client, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/casemanagement/aggregates/jobs';
+  const _path = '/api/v2/analytics/casemanagement/aggregates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2646,15 +2646,15 @@ export async function postAnalyticsCasemanagementAggregatesQuery(client, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/casemanagement/aggregates/query';
+  const _path = '/api/v2/analytics/casemanagement/aggregates/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2672,16 +2672,16 @@ export async function postAnalyticsConversationDetailsProperties(client, convers
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/analytics/conversations/{conversationId}/details/properties';
-  path = path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
+  let _path = '/api/v2/analytics/conversations/{conversationId}/details/properties';
+  _path = _path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2698,21 +2698,21 @@ export async function postAnalyticsConversationsActivityQuery(client, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/analytics/conversations/activity/query';
+  const _path = '/api/v2/analytics/conversations/activity/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2729,15 +2729,15 @@ export async function postAnalyticsConversationsAggregatesJobs(client, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/conversations/aggregates/jobs';
+  const _path = '/api/v2/analytics/conversations/aggregates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2754,15 +2754,15 @@ export async function postAnalyticsConversationsAggregatesQuery(client, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/conversations/aggregates/query';
+  const _path = '/api/v2/analytics/conversations/aggregates/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2779,15 +2779,15 @@ export async function postAnalyticsConversationsDetailsJobs(client, body, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/conversations/details/jobs';
+  const _path = '/api/v2/analytics/conversations/details/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2804,15 +2804,15 @@ export async function postAnalyticsConversationsDetailsQuery(client, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/conversations/details/query';
+  const _path = '/api/v2/analytics/conversations/details/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2829,15 +2829,15 @@ export async function postAnalyticsCopilotsAggregatesJobs(client, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/copilots/aggregates/jobs';
+  const _path = '/api/v2/analytics/copilots/aggregates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2854,15 +2854,15 @@ export async function postAnalyticsCopilotsAggregatesQuery(client, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/copilots/aggregates/query';
+  const _path = '/api/v2/analytics/copilots/aggregates/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2879,15 +2879,15 @@ export async function postAnalyticsDataextractionDownloadsBulk(client, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/dataextraction/downloads/bulk';
+  const _path = '/api/v2/analytics/dataextraction/downloads/bulk';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2904,15 +2904,15 @@ export async function postAnalyticsEvaluationsAggregatesJobs(client, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/evaluations/aggregates/jobs';
+  const _path = '/api/v2/analytics/evaluations/aggregates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2929,15 +2929,15 @@ export async function postAnalyticsEvaluationsAggregatesQuery(client, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/evaluations/aggregates/query';
+  const _path = '/api/v2/analytics/evaluations/aggregates/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2954,15 +2954,15 @@ export async function postAnalyticsFlowexecutionsAggregatesJobs(client, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/flowexecutions/aggregates/jobs';
+  const _path = '/api/v2/analytics/flowexecutions/aggregates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2979,15 +2979,15 @@ export async function postAnalyticsFlowexecutionsAggregatesQuery(client, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/flowexecutions/aggregates/query';
+  const _path = '/api/v2/analytics/flowexecutions/aggregates/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3004,21 +3004,21 @@ export async function postAnalyticsFlowsActivityQuery(client, body, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/analytics/flows/activity/query';
+  const _path = '/api/v2/analytics/flows/activity/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3035,15 +3035,15 @@ export async function postAnalyticsFlowsAggregatesJobs(client, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/flows/aggregates/jobs';
+  const _path = '/api/v2/analytics/flows/aggregates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3060,15 +3060,15 @@ export async function postAnalyticsFlowsAggregatesQuery(client, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/flows/aggregates/query';
+  const _path = '/api/v2/analytics/flows/aggregates/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3085,15 +3085,15 @@ export async function postAnalyticsFlowsObservationsQuery(client, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/flows/observations/query';
+  const _path = '/api/v2/analytics/flows/observations/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3110,15 +3110,15 @@ export async function postAnalyticsJourneysAggregatesJobs(client, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/journeys/aggregates/jobs';
+  const _path = '/api/v2/analytics/journeys/aggregates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3135,15 +3135,15 @@ export async function postAnalyticsJourneysAggregatesQuery(client, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/journeys/aggregates/query';
+  const _path = '/api/v2/analytics/journeys/aggregates/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3160,15 +3160,15 @@ export async function postAnalyticsKnowledgeAggregatesJobs(client, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/knowledge/aggregates/jobs';
+  const _path = '/api/v2/analytics/knowledge/aggregates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3185,15 +3185,15 @@ export async function postAnalyticsKnowledgeAggregatesQuery(client, body, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/knowledge/aggregates/query';
+  const _path = '/api/v2/analytics/knowledge/aggregates/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3210,15 +3210,15 @@ export async function postAnalyticsKpiattributionsAggregatesJobs(client, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/kpiattributions/aggregates/jobs';
+  const _path = '/api/v2/analytics/kpiattributions/aggregates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3235,15 +3235,15 @@ export async function postAnalyticsKpiattributionsAggregatesQuery(client, body, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/kpiattributions/aggregates/query';
+  const _path = '/api/v2/analytics/kpiattributions/aggregates/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3260,15 +3260,15 @@ export async function postAnalyticsQueuesObservationsQuery(client, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/queues/observations/query';
+  const _path = '/api/v2/analytics/queues/observations/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3287,15 +3287,15 @@ export async function postAnalyticsRatelimitsAggregatesQuery(client, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/ratelimits/aggregates/query';
+  const _path = '/api/v2/analytics/ratelimits/aggregates/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3312,15 +3312,15 @@ export async function postAnalyticsReportingDashboardsUsersBulkRemove(client, bo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/reporting/dashboards/users/bulk/remove';
+  const _path = '/api/v2/analytics/reporting/dashboards/users/bulk/remove';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3339,15 +3339,15 @@ export async function postAnalyticsReportingExports(client, body, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/reporting/exports';
+  const _path = '/api/v2/analytics/reporting/exports';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3364,15 +3364,15 @@ export async function postAnalyticsReportingSettingsDashboardsBulkRemove(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/reporting/settings/dashboards/bulk/remove';
+  const _path = '/api/v2/analytics/reporting/settings/dashboards/bulk/remove';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3389,15 +3389,15 @@ export async function postAnalyticsReportingSettingsDashboardsQuery(client, body
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/reporting/settings/dashboards/query';
+  const _path = '/api/v2/analytics/reporting/settings/dashboards/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3414,15 +3414,15 @@ export async function postAnalyticsResolutionsAggregatesJobs(client, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/resolutions/aggregates/jobs';
+  const _path = '/api/v2/analytics/resolutions/aggregates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3439,15 +3439,15 @@ export async function postAnalyticsResolutionsAggregatesQuery(client, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/resolutions/aggregates/query';
+  const _path = '/api/v2/analytics/resolutions/aggregates/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3464,21 +3464,21 @@ export async function postAnalyticsRoutingActivityQuery(client, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/analytics/routing/activity/query';
+  const _path = '/api/v2/analytics/routing/activity/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3495,15 +3495,15 @@ export async function postAnalyticsSummariesAggregatesJobs(client, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/summaries/aggregates/jobs';
+  const _path = '/api/v2/analytics/summaries/aggregates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3520,15 +3520,15 @@ export async function postAnalyticsSummariesAggregatesQuery(client, body, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/summaries/aggregates/query';
+  const _path = '/api/v2/analytics/summaries/aggregates/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3545,15 +3545,15 @@ export async function postAnalyticsSurveysAggregatesJobs(client, body, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/surveys/aggregates/jobs';
+  const _path = '/api/v2/analytics/surveys/aggregates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3570,15 +3570,15 @@ export async function postAnalyticsSurveysAggregatesQuery(client, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/surveys/aggregates/query';
+  const _path = '/api/v2/analytics/surveys/aggregates/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3595,15 +3595,15 @@ export async function postAnalyticsTaskmanagementAggregatesJobs(client, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/taskmanagement/aggregates/jobs';
+  const _path = '/api/v2/analytics/taskmanagement/aggregates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3620,15 +3620,15 @@ export async function postAnalyticsTaskmanagementAggregatesQuery(client, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/taskmanagement/aggregates/query';
+  const _path = '/api/v2/analytics/taskmanagement/aggregates/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3645,21 +3645,21 @@ export async function postAnalyticsTaskmanagementMetricsQuery(client, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, signal } = options || {};
-  const path = '/api/v2/analytics/taskmanagement/metrics/query';
+  const _path = '/api/v2/analytics/taskmanagement/metrics/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3676,21 +3676,21 @@ export async function postAnalyticsTeamsActivityQuery(client, body, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/analytics/teams/activity/query';
+  const _path = '/api/v2/analytics/teams/activity/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3707,15 +3707,15 @@ export async function postAnalyticsTranscriptsAggregatesJobs(client, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/transcripts/aggregates/jobs';
+  const _path = '/api/v2/analytics/transcripts/aggregates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3732,15 +3732,15 @@ export async function postAnalyticsTranscriptsAggregatesQuery(client, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/transcripts/aggregates/query';
+  const _path = '/api/v2/analytics/transcripts/aggregates/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3757,21 +3757,21 @@ export async function postAnalyticsUsersActivityQuery(client, body, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/analytics/users/activity/query';
+  const _path = '/api/v2/analytics/users/activity/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3788,15 +3788,15 @@ export async function postAnalyticsUsersAggregatesJobs(client, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/users/aggregates/jobs';
+  const _path = '/api/v2/analytics/users/aggregates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3813,15 +3813,15 @@ export async function postAnalyticsUsersAggregatesQuery(client, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/users/aggregates/query';
+  const _path = '/api/v2/analytics/users/aggregates/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3838,15 +3838,15 @@ export async function postAnalyticsUsersDetailsJobs(client, body, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/users/details/jobs';
+  const _path = '/api/v2/analytics/users/details/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3863,15 +3863,15 @@ export async function postAnalyticsUsersDetailsQuery(client, body, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/users/details/query';
+  const _path = '/api/v2/analytics/users/details/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3888,15 +3888,15 @@ export async function postAnalyticsUsersObservationsQuery(client, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/users/observations/query';
+  const _path = '/api/v2/analytics/users/observations/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3913,15 +3913,15 @@ export async function putAnalyticsDataretentionSettings(client, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/analytics/dataretention/settings';
+  const _path = '/api/v2/analytics/dataretention/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

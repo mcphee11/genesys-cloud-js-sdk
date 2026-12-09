@@ -1707,48 +1707,48 @@ export async function {{ $ep.FuncName }}(client, {{ range $ep.PathParams }}{{ .J
   }
   const { {{ range $ep.OptionFields }}{{ .JSName }}, {{ end }}signal } = options || {};
 {{- if $ep.PathParams }}
-  let path = '{{ $ep.Path }}';
+  let _path = '{{ $ep.Path }}';
 {{- range $ep.PathParams }}
-  path = path.replace('{' + '{{ .WireName }}' + '}', encodeURIComponent(String({{ .JSName }})));
+  _path = _path.replace('{' + '{{ .WireName }}' + '}', encodeURIComponent(String({{ .JSName }})));
 {{- end }}
 {{- else }}
-  const path = '{{ $ep.Path }}';
+  const _path = '{{ $ep.Path }}';
 {{- end }}
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 {{- range $ep.RequiredQueryParams }}{{- if .IsArray }}
   if (Array.isArray({{ .JSName }})) {
     for (const item of {{ .JSName }}) {
-      if (item !== undefined && item !== null) query.append('{{ .WireName }}', String(item));
+      if (item !== undefined && item !== null) _query.append('{{ .WireName }}', String(item));
     }
   }
 {{- else }}
   if ({{ .JSName }} !== undefined && {{ .JSName }} !== null) {
-    query.set('{{ .WireName }}', String({{ .JSName }}));
+    _query.set('{{ .WireName }}', String({{ .JSName }}));
   }
 {{- end }}{{- end }}
 {{- range $ep.OptionFields }}{{- if eq .Kind "query" }}{{- if .IsArray }}
   if (Array.isArray({{ .JSName }})) {
     for (const item of {{ .JSName }}) {
-      if (item !== undefined && item !== null) query.append('{{ .WireName }}', String(item));
+      if (item !== undefined && item !== null) _query.append('{{ .WireName }}', String(item));
     }
   }
 {{- else }}
   if ({{ .JSName }} !== undefined && {{ .JSName }} !== null) {
-    query.set('{{ .WireName }}', String({{ .JSName }}));
+    _query.set('{{ .WireName }}', String({{ .JSName }}));
   }
 {{- end }}{{- end }}{{- end }}
 
-  const headers = {};
+  const _headers = {};
 {{- range $ep.OptionFields }}{{- if eq .Kind "header" }}
   if ({{ .JSName }} !== undefined && {{ .JSName }} !== null) {
-    headers['{{ .WireName }}'] = String({{ .JSName }});
+    _headers['{{ .WireName }}'] = String({{ .JSName }});
   }
 {{- end }}{{- end }}
 
-  return client.request('{{ $ep.Method }}', path, {
-    query,
-    headers,
+  return client.request('{{ $ep.Method }}', _path, {
+    query: _query,
+    headers: _headers,
 {{- if $ep.HasBody }}
     body,
 {{- end }}

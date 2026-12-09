@@ -11,16 +11,16 @@ export async function deleteOrgauthorizationTrustee(client, trusteeOrgId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -37,17 +37,17 @@ export async function deleteOrgauthorizationTrusteeCloneduser(client, trusteeOrg
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/clonedusers/{trusteeUserId}';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
-  path = path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/clonedusers/{trusteeUserId}';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  _path = _path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -64,17 +64,17 @@ export async function deleteOrgauthorizationTrusteeGroup(client, trusteeOrgId, t
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/groups/{trusteeGroupId}';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
-  path = path.replace('{' + 'trusteeGroupId' + '}', encodeURIComponent(String(trusteeGroupId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/groups/{trusteeGroupId}';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  _path = _path.replace('{' + 'trusteeGroupId' + '}', encodeURIComponent(String(trusteeGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -91,17 +91,17 @@ export async function deleteOrgauthorizationTrusteeGroupRoles(client, trusteeOrg
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/groups/{trusteeGroupId}/roles';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
-  path = path.replace('{' + 'trusteeGroupId' + '}', encodeURIComponent(String(trusteeGroupId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/groups/{trusteeGroupId}/roles';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  _path = _path.replace('{' + 'trusteeGroupId' + '}', encodeURIComponent(String(trusteeGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -118,17 +118,17 @@ export async function deleteOrgauthorizationTrusteeUser(client, trusteeOrgId, tr
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/users/{trusteeUserId}';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
-  path = path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/users/{trusteeUserId}';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  _path = _path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -145,17 +145,17 @@ export async function deleteOrgauthorizationTrusteeUserRoles(client, trusteeOrgI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/users/{trusteeUserId}/roles';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
-  path = path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/users/{trusteeUserId}/roles';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  _path = _path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -171,16 +171,16 @@ export async function deleteOrgauthorizationTrustor(client, trustorOrgId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustors/{trustorOrgId}';
-  path = path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
+  let _path = '/api/v2/orgauthorization/trustors/{trustorOrgId}';
+  _path = _path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -197,17 +197,17 @@ export async function deleteOrgauthorizationTrustorCloneduser(client, trustorOrg
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/clonedusers/{trusteeUserId}';
-  path = path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
-  path = path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
+  let _path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/clonedusers/{trusteeUserId}';
+  _path = _path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
+  _path = _path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -224,17 +224,17 @@ export async function deleteOrgauthorizationTrustorGroup(client, trustorOrgId, t
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/groups/{trustorGroupId}';
-  path = path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
-  path = path.replace('{' + 'trustorGroupId' + '}', encodeURIComponent(String(trustorGroupId)));
+  let _path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/groups/{trustorGroupId}';
+  _path = _path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
+  _path = _path.replace('{' + 'trustorGroupId' + '}', encodeURIComponent(String(trustorGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -251,17 +251,17 @@ export async function deleteOrgauthorizationTrustorUser(client, trustorOrgId, tr
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/users/{trusteeUserId}';
-  path = path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
-  path = path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
+  let _path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/users/{trusteeUserId}';
+  _path = _path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
+  _path = _path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -277,16 +277,16 @@ export async function getOrgauthorizationPairing(client, pairingId, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/pairings/{pairingId}';
-  path = path.replace('{' + 'pairingId' + '}', encodeURIComponent(String(pairingId)));
+  let _path = '/api/v2/orgauthorization/pairings/{pairingId}';
+  _path = _path.replace('{' + 'pairingId' + '}', encodeURIComponent(String(pairingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -302,16 +302,16 @@ export async function getOrgauthorizationTrustee(client, trusteeOrgId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -329,16 +329,16 @@ export async function getOrgauthorizationTrusteeClonedusers(client, trusteeOrgId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/clonedusers';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/clonedusers';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -355,17 +355,17 @@ export async function getOrgauthorizationTrusteeGroup(client, trusteeOrgId, trus
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/groups/{trusteeGroupId}';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
-  path = path.replace('{' + 'trusteeGroupId' + '}', encodeURIComponent(String(trusteeGroupId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/groups/{trusteeGroupId}';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  _path = _path.replace('{' + 'trusteeGroupId' + '}', encodeURIComponent(String(trusteeGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -382,17 +382,17 @@ export async function getOrgauthorizationTrusteeGroupRoles(client, trusteeOrgId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/groups/{trusteeGroupId}/roles';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
-  path = path.replace('{' + 'trusteeGroupId' + '}', encodeURIComponent(String(trusteeGroupId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/groups/{trusteeGroupId}/roles';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  _path = _path.replace('{' + 'trusteeGroupId' + '}', encodeURIComponent(String(trusteeGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -408,22 +408,22 @@ export async function getOrgauthorizationTrusteeGroups(client, trusteeOrgId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/groups';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/groups';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -465,17 +465,17 @@ export async function getOrgauthorizationTrusteeUser(client, trusteeOrgId, trust
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/users/{trusteeUserId}';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
-  path = path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/users/{trusteeUserId}';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  _path = _path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -492,17 +492,17 @@ export async function getOrgauthorizationTrusteeUserRoles(client, trusteeOrgId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/users/{trusteeUserId}/roles';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
-  path = path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/users/{trusteeUserId}/roles';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  _path = _path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -518,22 +518,22 @@ export async function getOrgauthorizationTrusteeUsers(client, trusteeOrgId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/users';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/users';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -573,21 +573,21 @@ export async function getOrgauthorizationTrustees(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/orgauthorization/trustees';
+  const _path = '/api/v2/orgauthorization/trustees';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -626,15 +626,15 @@ export async function getOrgauthorizationTrusteesCare(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/orgauthorization/trustees/care';
+  const _path = '/api/v2/orgauthorization/trustees/care';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -649,15 +649,15 @@ export async function getOrgauthorizationTrusteesDefault(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/orgauthorization/trustees/default';
+  const _path = '/api/v2/orgauthorization/trustees/default';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -673,16 +673,16 @@ export async function getOrgauthorizationTrustor(client, trustorOrgId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustors/{trustorOrgId}';
-  path = path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
+  let _path = '/api/v2/orgauthorization/trustors/{trustorOrgId}';
+  _path = _path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -699,17 +699,17 @@ export async function getOrgauthorizationTrustorCloneduser(client, trustorOrgId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/clonedusers/{trusteeUserId}';
-  path = path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
-  path = path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
+  let _path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/clonedusers/{trusteeUserId}';
+  _path = _path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
+  _path = _path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -725,16 +725,16 @@ export async function getOrgauthorizationTrustorClonedusers(client, trustorOrgId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/clonedusers';
-  path = path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
+  let _path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/clonedusers';
+  _path = _path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -751,17 +751,17 @@ export async function getOrgauthorizationTrustorGroup(client, trustorOrgId, trus
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/groups/{trustorGroupId}';
-  path = path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
-  path = path.replace('{' + 'trustorGroupId' + '}', encodeURIComponent(String(trustorGroupId)));
+  let _path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/groups/{trustorGroupId}';
+  _path = _path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
+  _path = _path.replace('{' + 'trustorGroupId' + '}', encodeURIComponent(String(trustorGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -777,22 +777,22 @@ export async function getOrgauthorizationTrustorGroups(client, trustorOrgId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/groups';
-  path = path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
+  let _path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/groups';
+  _path = _path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -834,17 +834,17 @@ export async function getOrgauthorizationTrustorUser(client, trustorOrgId, trust
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/users/{trusteeUserId}';
-  path = path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
-  path = path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
+  let _path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/users/{trusteeUserId}';
+  _path = _path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
+  _path = _path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -860,22 +860,22 @@ export async function getOrgauthorizationTrustorUsers(client, trustorOrgId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/users';
-  path = path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
+  let _path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/users';
+  _path = _path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -915,21 +915,21 @@ export async function getOrgauthorizationTrustors(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/orgauthorization/trustors';
+  const _path = '/api/v2/orgauthorization/trustors';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -969,15 +969,15 @@ export async function postOrgauthorizationPairings(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/orgauthorization/pairings';
+  const _path = '/api/v2/orgauthorization/pairings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -995,16 +995,16 @@ export async function postOrgauthorizationTrusteeGroups(client, trusteeOrgId, bo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/groups';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/groups';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1022,16 +1022,16 @@ export async function postOrgauthorizationTrusteeUsers(client, trusteeOrgId, bod
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/users';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/users';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1048,15 +1048,15 @@ export async function postOrgauthorizationTrustees(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/orgauthorization/trustees';
+  const _path = '/api/v2/orgauthorization/trustees';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1073,27 +1073,27 @@ export async function postOrgauthorizationTrusteesAudits(client, body, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, sortOrder, signal } = options || {};
-  const path = '/api/v2/orgauthorization/trustees/audits';
+  const _path = '/api/v2/orgauthorization/trustees/audits';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1109,27 +1109,27 @@ export async function postOrgauthorizationTrusteesCare(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { assignDefaultRole, autoExpire, assignFullAccess, allowTrustedUserAccess, signal } = options || {};
-  const path = '/api/v2/orgauthorization/trustees/care';
+  const _path = '/api/v2/orgauthorization/trustees/care';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (assignDefaultRole !== undefined && assignDefaultRole !== null) {
-    query.set('assignDefaultRole', String(assignDefaultRole));
+    _query.set('assignDefaultRole', String(assignDefaultRole));
   }
   if (autoExpire !== undefined && autoExpire !== null) {
-    query.set('autoExpire', String(autoExpire));
+    _query.set('autoExpire', String(autoExpire));
   }
   if (assignFullAccess !== undefined && assignFullAccess !== null) {
-    query.set('assignFullAccess', String(assignFullAccess));
+    _query.set('assignFullAccess', String(assignFullAccess));
   }
   if (allowTrustedUserAccess !== undefined && allowTrustedUserAccess !== null) {
-    query.set('allowTrustedUserAccess', String(allowTrustedUserAccess));
+    _query.set('allowTrustedUserAccess', String(allowTrustedUserAccess));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1144,21 +1144,21 @@ export async function postOrgauthorizationTrusteesDefault(client, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { assignDefaultRole, autoExpire, signal } = options || {};
-  const path = '/api/v2/orgauthorization/trustees/default';
+  const _path = '/api/v2/orgauthorization/trustees/default';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (assignDefaultRole !== undefined && assignDefaultRole !== null) {
-    query.set('assignDefaultRole', String(assignDefaultRole));
+    _query.set('assignDefaultRole', String(assignDefaultRole));
   }
   if (autoExpire !== undefined && autoExpire !== null) {
-    query.set('autoExpire', String(autoExpire));
+    _query.set('autoExpire', String(autoExpire));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1174,27 +1174,27 @@ export async function postOrgauthorizationTrustorAudits(client, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, sortOrder, signal } = options || {};
-  const path = '/api/v2/orgauthorization/trustor/audits';
+  const _path = '/api/v2/orgauthorization/trustor/audits';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1212,16 +1212,16 @@ export async function putOrgauthorizationTrustee(client, trusteeOrgId, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1240,17 +1240,17 @@ export async function putOrgauthorizationTrusteeGroupRoledivisions(client, trust
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/groups/{trusteeGroupId}/roledivisions';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
-  path = path.replace('{' + 'trusteeGroupId' + '}', encodeURIComponent(String(trusteeGroupId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/groups/{trusteeGroupId}/roledivisions';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  _path = _path.replace('{' + 'trusteeGroupId' + '}', encodeURIComponent(String(trusteeGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1269,17 +1269,17 @@ export async function putOrgauthorizationTrusteeGroupRoles(client, trusteeOrgId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/groups/{trusteeGroupId}/roles';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
-  path = path.replace('{' + 'trusteeGroupId' + '}', encodeURIComponent(String(trusteeGroupId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/groups/{trusteeGroupId}/roles';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  _path = _path.replace('{' + 'trusteeGroupId' + '}', encodeURIComponent(String(trusteeGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1298,17 +1298,17 @@ export async function putOrgauthorizationTrusteeUserRoledivisions(client, truste
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/users/{trusteeUserId}/roledivisions';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
-  path = path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/users/{trusteeUserId}/roledivisions';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  _path = _path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1327,17 +1327,17 @@ export async function putOrgauthorizationTrusteeUserRoles(client, trusteeOrgId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/users/{trusteeUserId}/roles';
-  path = path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
-  path = path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
+  let _path = '/api/v2/orgauthorization/trustees/{trusteeOrgId}/users/{trusteeUserId}/roles';
+  _path = _path.replace('{' + 'trusteeOrgId' + '}', encodeURIComponent(String(trusteeOrgId)));
+  _path = _path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1355,17 +1355,17 @@ export async function putOrgauthorizationTrustorCloneduser(client, trustorOrgId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/clonedusers/{trusteeUserId}';
-  path = path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
-  path = path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
+  let _path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/clonedusers/{trusteeUserId}';
+  _path = _path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
+  _path = _path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1382,17 +1382,17 @@ export async function putOrgauthorizationTrustorGroup(client, trustorOrgId, trus
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/groups/{trustorGroupId}';
-  path = path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
-  path = path.replace('{' + 'trustorGroupId' + '}', encodeURIComponent(String(trustorGroupId)));
+  let _path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/groups/{trustorGroupId}';
+  _path = _path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
+  _path = _path.replace('{' + 'trustorGroupId' + '}', encodeURIComponent(String(trustorGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1409,17 +1409,17 @@ export async function putOrgauthorizationTrustorUser(client, trustorOrgId, trust
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/users/{trusteeUserId}';
-  path = path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
-  path = path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
+  let _path = '/api/v2/orgauthorization/trustors/{trustorOrgId}/users/{trusteeUserId}';
+  _path = _path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
+  _path = _path.replace('{' + 'trusteeUserId' + '}', encodeURIComponent(String(trusteeUserId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }

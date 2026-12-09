@@ -12,19 +12,19 @@ export async function deleteQualityCalibration(client, calibrationId, calibrator
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/calibrations/{calibrationId}';
-  path = path.replace('{' + 'calibrationId' + '}', encodeURIComponent(String(calibrationId)));
+  let _path = '/api/v2/quality/calibrations/{calibrationId}';
+  _path = _path.replace('{' + 'calibrationId' + '}', encodeURIComponent(String(calibrationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (calibratorId !== undefined && calibratorId !== null) {
-    query.set('calibratorId', String(calibratorId));
+    _query.set('calibratorId', String(calibratorId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -41,20 +41,20 @@ export async function deleteQualityConversationEvaluation(client, conversationId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/quality/conversations/{conversationId}/evaluations/{evaluationId}';
-  path = path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
-  path = path.replace('{' + 'evaluationId' + '}', encodeURIComponent(String(evaluationId)));
+  let _path = '/api/v2/quality/conversations/{conversationId}/evaluations/{evaluationId}';
+  _path = _path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
+  _path = _path.replace('{' + 'evaluationId' + '}', encodeURIComponent(String(evaluationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -71,16 +71,16 @@ export async function deleteQualityForm(client, formId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/forms/{formId}';
-  path = path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
+  let _path = '/api/v2/quality/forms/{formId}';
+  _path = _path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -96,16 +96,16 @@ export async function deleteQualityFormsEvaluation(client, formId, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/forms/evaluations/{formId}';
-  path = path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
+  let _path = '/api/v2/quality/forms/evaluations/{formId}';
+  _path = _path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -121,16 +121,16 @@ export async function deleteQualityFormsSurvey(client, formId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/forms/surveys/{formId}';
-  path = path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
+  let _path = '/api/v2/quality/forms/surveys/{formId}';
+  _path = _path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -147,17 +147,17 @@ export async function deleteQualityProgramAgentscoringrule(client, programId, ru
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/programs/{programId}/agentscoringrules/{ruleId}';
-  path = path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
-  path = path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
+  let _path = '/api/v2/quality/programs/{programId}/agentscoringrules/{ruleId}';
+  _path = _path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
+  _path = _path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -174,64 +174,64 @@ export async function getQualityAgentsActivity(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, expand, nextPage, previousPage, startTime, endTime, agentUserId, evaluatorUserId, name, group, agentTeamId, formContextId, userState, signal } = options || {};
-  const path = '/api/v2/quality/agents/activity';
+  const _path = '/api/v2/quality/agents/activity';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (previousPage !== undefined && previousPage !== null) {
-    query.set('previousPage', String(previousPage));
+    _query.set('previousPage', String(previousPage));
   }
   if (startTime !== undefined && startTime !== null) {
-    query.set('startTime', String(startTime));
+    _query.set('startTime', String(startTime));
   }
   if (endTime !== undefined && endTime !== null) {
-    query.set('endTime', String(endTime));
+    _query.set('endTime', String(endTime));
   }
   if (Array.isArray(agentUserId)) {
     for (const item of agentUserId) {
-      if (item !== undefined && item !== null) query.append('agentUserId', String(item));
+      if (item !== undefined && item !== null) _query.append('agentUserId', String(item));
     }
   }
   if (evaluatorUserId !== undefined && evaluatorUserId !== null) {
-    query.set('evaluatorUserId', String(evaluatorUserId));
+    _query.set('evaluatorUserId', String(evaluatorUserId));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (group !== undefined && group !== null) {
-    query.set('group', String(group));
+    _query.set('group', String(group));
   }
   if (agentTeamId !== undefined && agentTeamId !== null) {
-    query.set('agentTeamId', String(agentTeamId));
+    _query.set('agentTeamId', String(agentTeamId));
   }
   if (formContextId !== undefined && formContextId !== null) {
-    query.set('formContextId', String(formContextId));
+    _query.set('formContextId', String(formContextId));
   }
   if (userState !== undefined && userState !== null) {
-    query.set('userState', String(userState));
+    _query.set('userState', String(userState));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -271,22 +271,22 @@ export async function getQualityCalibration(client, calibrationId, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { calibratorId, conversationId, signal } = options || {};
-  let path = '/api/v2/quality/calibrations/{calibrationId}';
-  path = path.replace('{' + 'calibrationId' + '}', encodeURIComponent(String(calibrationId)));
+  let _path = '/api/v2/quality/calibrations/{calibrationId}';
+  _path = _path.replace('{' + 'calibrationId' + '}', encodeURIComponent(String(calibrationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (calibratorId !== undefined && calibratorId !== null) {
-    query.set('calibratorId', String(calibratorId));
+    _query.set('calibratorId', String(calibratorId));
   }
   if (conversationId !== undefined && conversationId !== null) {
-    query.set('conversationId', String(conversationId));
+    _query.set('conversationId', String(conversationId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -304,47 +304,47 @@ export async function getQualityCalibrations(client, calibratorId, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, expand, nextPage, previousPage, conversationId, startTime, endTime, signal } = options || {};
-  const path = '/api/v2/quality/calibrations';
+  const _path = '/api/v2/quality/calibrations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (calibratorId !== undefined && calibratorId !== null) {
-    query.set('calibratorId', String(calibratorId));
+    _query.set('calibratorId', String(calibratorId));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (previousPage !== undefined && previousPage !== null) {
-    query.set('previousPage', String(previousPage));
+    _query.set('previousPage', String(previousPage));
   }
   if (conversationId !== undefined && conversationId !== null) {
-    query.set('conversationId', String(conversationId));
+    _query.set('conversationId', String(conversationId));
   }
   if (startTime !== undefined && startTime !== null) {
-    query.set('startTime', String(startTime));
+    _query.set('startTime', String(startTime));
   }
   if (endTime !== undefined && endTime !== null) {
-    query.set('endTime', String(endTime));
+    _query.set('endTime', String(endTime));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -386,20 +386,20 @@ export async function getQualityConversationEvaluation(client, conversationId, e
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/quality/conversations/{conversationId}/evaluations/{evaluationId}';
-  path = path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
-  path = path.replace('{' + 'evaluationId' + '}', encodeURIComponent(String(evaluationId)));
+  let _path = '/api/v2/quality/conversations/{conversationId}/evaluations/{evaluationId}';
+  _path = _path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
+  _path = _path.replace('{' + 'evaluationId' + '}', encodeURIComponent(String(evaluationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -415,16 +415,16 @@ export async function getQualityConversationSurveys(client, conversationId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/conversations/{conversationId}/surveys';
-  path = path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
+  let _path = '/api/v2/quality/conversations/{conversationId}/surveys';
+  _path = _path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -440,16 +440,16 @@ export async function getQualityConversationsAuditsQueryTransactionId(client, tr
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/conversations/audits/query/{transactionId}';
-  path = path.replace('{' + 'transactionId' + '}', encodeURIComponent(String(transactionId)));
+  let _path = '/api/v2/quality/conversations/audits/query/{transactionId}';
+  _path = _path.replace('{' + 'transactionId' + '}', encodeURIComponent(String(transactionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -465,27 +465,27 @@ export async function getQualityConversationsAuditsQueryTransactionIdResults(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, pageSize, expand, signal } = options || {};
-  let path = '/api/v2/quality/conversations/audits/query/{transactionId}/results';
-  path = path.replace('{' + 'transactionId' + '}', encodeURIComponent(String(transactionId)));
+  let _path = '/api/v2/quality/conversations/audits/query/{transactionId}/results';
+  _path = _path.replace('{' + 'transactionId' + '}', encodeURIComponent(String(transactionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -502,79 +502,79 @@ export async function getQualityEvaluationsQuery(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, expand, previousPage, conversationId, agentUserId, agentTeamId, evaluatorUserId, assigneeUserId, queueId, startTime, endTime, formContextId, evaluationState, isReleased, agentHasRead, expandAnswerTotalScores, maximum, sortOrder, includeDeletedUsers, signal } = options || {};
-  const path = '/api/v2/quality/evaluations/query';
+  const _path = '/api/v2/quality/evaluations/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (previousPage !== undefined && previousPage !== null) {
-    query.set('previousPage', String(previousPage));
+    _query.set('previousPage', String(previousPage));
   }
   if (conversationId !== undefined && conversationId !== null) {
-    query.set('conversationId', String(conversationId));
+    _query.set('conversationId', String(conversationId));
   }
   if (agentUserId !== undefined && agentUserId !== null) {
-    query.set('agentUserId', String(agentUserId));
+    _query.set('agentUserId', String(agentUserId));
   }
   if (agentTeamId !== undefined && agentTeamId !== null) {
-    query.set('agentTeamId', String(agentTeamId));
+    _query.set('agentTeamId', String(agentTeamId));
   }
   if (evaluatorUserId !== undefined && evaluatorUserId !== null) {
-    query.set('evaluatorUserId', String(evaluatorUserId));
+    _query.set('evaluatorUserId', String(evaluatorUserId));
   }
   if (assigneeUserId !== undefined && assigneeUserId !== null) {
-    query.set('assigneeUserId', String(assigneeUserId));
+    _query.set('assigneeUserId', String(assigneeUserId));
   }
   if (queueId !== undefined && queueId !== null) {
-    query.set('queueId', String(queueId));
+    _query.set('queueId', String(queueId));
   }
   if (startTime !== undefined && startTime !== null) {
-    query.set('startTime', String(startTime));
+    _query.set('startTime', String(startTime));
   }
   if (endTime !== undefined && endTime !== null) {
-    query.set('endTime', String(endTime));
+    _query.set('endTime', String(endTime));
   }
   if (formContextId !== undefined && formContextId !== null) {
-    query.set('formContextId', String(formContextId));
+    _query.set('formContextId', String(formContextId));
   }
   if (Array.isArray(evaluationState)) {
     for (const item of evaluationState) {
-      if (item !== undefined && item !== null) query.append('evaluationState', String(item));
+      if (item !== undefined && item !== null) _query.append('evaluationState', String(item));
     }
   }
   if (isReleased !== undefined && isReleased !== null) {
-    query.set('isReleased', String(isReleased));
+    _query.set('isReleased', String(isReleased));
   }
   if (agentHasRead !== undefined && agentHasRead !== null) {
-    query.set('agentHasRead', String(agentHasRead));
+    _query.set('agentHasRead', String(agentHasRead));
   }
   if (expandAnswerTotalScores !== undefined && expandAnswerTotalScores !== null) {
-    query.set('expandAnswerTotalScores', String(expandAnswerTotalScores));
+    _query.set('expandAnswerTotalScores', String(expandAnswerTotalScores));
   }
   if (maximum !== undefined && maximum !== null) {
-    query.set('maximum', String(maximum));
+    _query.set('maximum', String(maximum));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (includeDeletedUsers !== undefined && includeDeletedUsers !== null) {
-    query.set('includeDeletedUsers', String(includeDeletedUsers));
+    _query.set('includeDeletedUsers', String(includeDeletedUsers));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -613,55 +613,55 @@ export async function getQualityEvaluatorsActivity(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, expand, nextPage, previousPage, startTime, endTime, name, permission, group, agentTeamId, signal } = options || {};
-  const path = '/api/v2/quality/evaluators/activity';
+  const _path = '/api/v2/quality/evaluators/activity';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (previousPage !== undefined && previousPage !== null) {
-    query.set('previousPage', String(previousPage));
+    _query.set('previousPage', String(previousPage));
   }
   if (startTime !== undefined && startTime !== null) {
-    query.set('startTime', String(startTime));
+    _query.set('startTime', String(startTime));
   }
   if (endTime !== undefined && endTime !== null) {
-    query.set('endTime', String(endTime));
+    _query.set('endTime', String(endTime));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(permission)) {
     for (const item of permission) {
-      if (item !== undefined && item !== null) query.append('permission', String(item));
+      if (item !== undefined && item !== null) _query.append('permission', String(item));
     }
   }
   if (group !== undefined && group !== null) {
-    query.set('group', String(group));
+    _query.set('group', String(group));
   }
   if (agentTeamId !== undefined && agentTeamId !== null) {
-    query.set('agentTeamId', String(agentTeamId));
+    _query.set('agentTeamId', String(agentTeamId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -702,16 +702,16 @@ export async function getQualityForm(client, formId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/forms/{formId}';
-  path = path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
+  let _path = '/api/v2/quality/forms/{formId}';
+  _path = _path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -728,25 +728,25 @@ export async function getQualityFormVersions(client, formId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortOrder, signal } = options || {};
-  let path = '/api/v2/quality/forms/{formId}/versions';
-  path = path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
+  let _path = '/api/v2/quality/forms/{formId}/versions';
+  _path = _path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -787,42 +787,42 @@ export async function getQualityForms(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, nextPage, previousPage, expand, name, sortOrder, evaluationFormType, signal } = options || {};
-  const path = '/api/v2/quality/forms';
+  const _path = '/api/v2/quality/forms';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (previousPage !== undefined && previousPage !== null) {
-    query.set('previousPage', String(previousPage));
+    _query.set('previousPage', String(previousPage));
   }
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (evaluationFormType !== undefined && evaluationFormType !== null) {
-    query.set('evaluationFormType', String(evaluationFormType));
+    _query.set('evaluationFormType', String(evaluationFormType));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -862,16 +862,16 @@ export async function getQualityFormsEvaluation(client, formId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/forms/evaluations/{formId}';
-  path = path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
+  let _path = '/api/v2/quality/forms/evaluations/{formId}';
+  _path = _path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -887,25 +887,25 @@ export async function getQualityFormsEvaluationVersions(client, formId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortOrder, signal } = options || {};
-  let path = '/api/v2/quality/forms/evaluations/{formId}/versions';
-  path = path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
+  let _path = '/api/v2/quality/forms/evaluations/{formId}/versions';
+  _path = _path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -948,42 +948,42 @@ export async function getQualityFormsEvaluations(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, nextPage, previousPage, expand, name, sortOrder, evaluationFormType, signal } = options || {};
-  const path = '/api/v2/quality/forms/evaluations';
+  const _path = '/api/v2/quality/forms/evaluations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (previousPage !== undefined && previousPage !== null) {
-    query.set('previousPage', String(previousPage));
+    _query.set('previousPage', String(previousPage));
   }
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (evaluationFormType !== undefined && evaluationFormType !== null) {
-    query.set('evaluationFormType', String(evaluationFormType));
+    _query.set('evaluationFormType', String(evaluationFormType));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1023,23 +1023,23 @@ export async function getQualityFormsEvaluationsBulk(client, id, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeLatestVersionFormName, signal } = options || {};
-  const path = '/api/v2/quality/forms/evaluations/bulk';
+  const _path = '/api/v2/quality/forms/evaluations/bulk';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (includeLatestVersionFormName !== undefined && includeLatestVersionFormName !== null) {
-    query.set('includeLatestVersionFormName', String(includeLatestVersionFormName));
+    _query.set('includeLatestVersionFormName', String(includeLatestVersionFormName));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1055,20 +1055,20 @@ export async function getQualityFormsEvaluationsBulkContexts(client, contextId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/quality/forms/evaluations/bulk/contexts';
+  const _path = '/api/v2/quality/forms/evaluations/bulk/contexts';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(contextId)) {
     for (const item of contextId) {
-      if (item !== undefined && item !== null) query.append('contextId', String(item));
+      if (item !== undefined && item !== null) _query.append('contextId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1084,16 +1084,16 @@ export async function getQualityFormsSurvey(client, formId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/forms/surveys/{formId}';
-  path = path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
+  let _path = '/api/v2/quality/forms/surveys/{formId}';
+  _path = _path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1109,22 +1109,22 @@ export async function getQualityFormsSurveyVersions(client, formId, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  let path = '/api/v2/quality/forms/surveys/{formId}/versions';
-  path = path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
+  let _path = '/api/v2/quality/forms/surveys/{formId}/versions';
+  _path = _path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1164,39 +1164,39 @@ export async function getQualityFormsSurveys(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, nextPage, previousPage, expand, name, sortOrder, signal } = options || {};
-  const path = '/api/v2/quality/forms/surveys';
+  const _path = '/api/v2/quality/forms/surveys';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (previousPage !== undefined && previousPage !== null) {
-    query.set('previousPage', String(previousPage));
+    _query.set('previousPage', String(previousPage));
   }
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1236,20 +1236,20 @@ export async function getQualityFormsSurveysBulk(client, id, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/quality/forms/surveys/bulk';
+  const _path = '/api/v2/quality/forms/surveys/bulk';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1265,23 +1265,23 @@ export async function getQualityFormsSurveysBulkContexts(client, contextId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { published, signal } = options || {};
-  const path = '/api/v2/quality/forms/surveys/bulk/contexts';
+  const _path = '/api/v2/quality/forms/surveys/bulk/contexts';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(contextId)) {
     for (const item of contextId) {
-      if (item !== undefined && item !== null) query.append('contextId', String(item));
+      if (item !== undefined && item !== null) _query.append('contextId', String(item));
     }
   }
   if (published !== undefined && published !== null) {
-    query.set('published', String(published));
+    _query.set('published', String(published));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1298,17 +1298,17 @@ export async function getQualityProgramAgentscoringrule(client, programId, ruleI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/programs/{programId}/agentscoringrules/{ruleId}';
-  path = path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
-  path = path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
+  let _path = '/api/v2/quality/programs/{programId}/agentscoringrules/{ruleId}';
+  _path = _path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
+  _path = _path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1324,16 +1324,16 @@ export async function getQualityProgramAgentscoringrules(client, programId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/programs/{programId}/agentscoringrules';
-  path = path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
+  let _path = '/api/v2/quality/programs/{programId}/agentscoringrules';
+  _path = _path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1350,16 +1350,16 @@ export async function getQualityPublishedform(client, formId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/publishedforms/{formId}';
-  path = path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
+  let _path = '/api/v2/quality/publishedforms/{formId}';
+  _path = _path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1375,30 +1375,30 @@ export async function getQualityPublishedforms(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, name, onlyLatestPerContext, evaluationFormType, signal } = options || {};
-  const path = '/api/v2/quality/publishedforms';
+  const _path = '/api/v2/quality/publishedforms';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (onlyLatestPerContext !== undefined && onlyLatestPerContext !== null) {
-    query.set('onlyLatestPerContext', String(onlyLatestPerContext));
+    _query.set('onlyLatestPerContext', String(onlyLatestPerContext));
   }
   if (evaluationFormType !== undefined && evaluationFormType !== null) {
-    query.set('evaluationFormType', String(evaluationFormType));
+    _query.set('evaluationFormType', String(evaluationFormType));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1438,16 +1438,16 @@ export async function getQualityPublishedformsEvaluation(client, formId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/publishedforms/evaluations/{formId}';
-  path = path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
+  let _path = '/api/v2/quality/publishedforms/evaluations/{formId}';
+  _path = _path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1462,30 +1462,30 @@ export async function getQualityPublishedformsEvaluations(client, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, name, onlyLatestPerContext, evaluationFormType, signal } = options || {};
-  const path = '/api/v2/quality/publishedforms/evaluations';
+  const _path = '/api/v2/quality/publishedforms/evaluations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (onlyLatestPerContext !== undefined && onlyLatestPerContext !== null) {
-    query.set('onlyLatestPerContext', String(onlyLatestPerContext));
+    _query.set('onlyLatestPerContext', String(onlyLatestPerContext));
   }
   if (evaluationFormType !== undefined && evaluationFormType !== null) {
-    query.set('evaluationFormType', String(evaluationFormType));
+    _query.set('evaluationFormType', String(evaluationFormType));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1525,16 +1525,16 @@ export async function getQualityPublishedformsEvaluationsDivisionview(client, ev
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/publishedforms/evaluations/divisionviews/{evaluationFormId}';
-  path = path.replace('{' + 'evaluationFormId' + '}', encodeURIComponent(String(evaluationFormId)));
+  let _path = '/api/v2/quality/publishedforms/evaluations/divisionviews/{evaluationFormId}';
+  _path = _path.replace('{' + 'evaluationFormId' + '}', encodeURIComponent(String(evaluationFormId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1550,35 +1550,35 @@ export async function getQualityPublishedformsEvaluationsDivisionviews(client, i
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, name, evaluationFormType, divisionId, signal } = options || {};
-  const path = '/api/v2/quality/publishedforms/evaluations/divisionviews';
+  const _path = '/api/v2/quality/publishedforms/evaluations/divisionviews';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (evaluationFormType !== undefined && evaluationFormType !== null) {
-    query.set('evaluationFormType', String(evaluationFormType));
+    _query.set('evaluationFormType', String(evaluationFormType));
   }
   if (divisionId !== undefined && divisionId !== null) {
-    query.set('divisionId', String(divisionId));
+    _query.set('divisionId', String(divisionId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1619,16 +1619,16 @@ export async function getQualityPublishedformsSurvey(client, formId, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/publishedforms/surveys/{formId}';
-  path = path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
+  let _path = '/api/v2/quality/publishedforms/surveys/{formId}';
+  _path = _path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1643,27 +1643,27 @@ export async function getQualityPublishedformsSurveys(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, name, onlyLatestEnabledPerContext, signal } = options || {};
-  const path = '/api/v2/quality/publishedforms/surveys';
+  const _path = '/api/v2/quality/publishedforms/surveys';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (onlyLatestEnabledPerContext !== undefined && onlyLatestEnabledPerContext !== null) {
-    query.set('onlyLatestEnabledPerContext', String(onlyLatestEnabledPerContext));
+    _query.set('onlyLatestEnabledPerContext', String(onlyLatestEnabledPerContext));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1703,16 +1703,16 @@ export async function getQualityPublishedformsSurveysDivisionview(client, survey
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/publishedforms/surveys/divisionviews/{surveyFormId}';
-  path = path.replace('{' + 'surveyFormId' + '}', encodeURIComponent(String(surveyFormId)));
+  let _path = '/api/v2/quality/publishedforms/surveys/divisionviews/{surveyFormId}';
+  _path = _path.replace('{' + 'surveyFormId' + '}', encodeURIComponent(String(surveyFormId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1728,32 +1728,32 @@ export async function getQualityPublishedformsSurveysDivisionviews(client, id, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, name, divisionId, signal } = options || {};
-  const path = '/api/v2/quality/publishedforms/surveys/divisionviews';
+  const _path = '/api/v2/quality/publishedforms/surveys/divisionviews';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (divisionId !== undefined && divisionId !== null) {
-    query.set('divisionId', String(divisionId));
+    _query.set('divisionId', String(divisionId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1794,16 +1794,16 @@ export async function getQualitySurvey(client, surveyId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/surveys/{surveyId}';
-  path = path.replace('{' + 'surveyId' + '}', encodeURIComponent(String(surveyId)));
+  let _path = '/api/v2/quality/surveys/{surveyId}';
+  _path = _path.replace('{' + 'surveyId' + '}', encodeURIComponent(String(surveyId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1819,18 +1819,18 @@ export async function getQualitySurveysScorable(client, customerSurveyUrl, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/quality/surveys/scorable';
+  const _path = '/api/v2/quality/surveys/scorable';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (customerSurveyUrl !== undefined && customerSurveyUrl !== null) {
-    query.set('customerSurveyUrl', String(customerSurveyUrl));
+    _query.set('customerSurveyUrl', String(customerSurveyUrl));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1847,16 +1847,16 @@ export async function patchQualityFormsSurvey(client, formId, body, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/forms/surveys/{formId}';
-  path = path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
+  let _path = '/api/v2/quality/forms/surveys/{formId}';
+  _path = _path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1873,18 +1873,18 @@ export async function postQualityCalibrations(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/quality/calibrations';
+  const _path = '/api/v2/quality/calibrations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1902,22 +1902,22 @@ export async function postQualityConversationEvaluations(client, conversationId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { idempotencyKey, expand, signal } = options || {};
-  let path = '/api/v2/quality/conversations/{conversationId}/evaluations';
-  path = path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
+  let _path = '/api/v2/quality/conversations/{conversationId}/evaluations';
+  _path = _path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
   if (idempotencyKey !== undefined && idempotencyKey !== null) {
-    headers['Idempotency-Key'] = String(idempotencyKey);
+    _headers['Idempotency-Key'] = String(idempotencyKey);
   }
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1934,15 +1934,15 @@ export async function postQualityConversationsAuditsQuery(client, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/quality/conversations/audits/query';
+  const _path = '/api/v2/quality/conversations/audits/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1959,15 +1959,15 @@ export async function postQualityEvaluationsAggregatesQueryMe(client, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/quality/evaluations/aggregates/query/me';
+  const _path = '/api/v2/quality/evaluations/aggregates/query/me';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1984,15 +1984,15 @@ export async function postQualityEvaluationsScoring(client, body, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/quality/evaluations/scoring';
+  const _path = '/api/v2/quality/evaluations/scoring';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2025,15 +2025,15 @@ export async function postQualityEvaluationsSearch(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/quality/evaluations/search';
+  const _path = '/api/v2/quality/evaluations/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2051,15 +2051,15 @@ export async function postQualityForms(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/quality/forms';
+  const _path = '/api/v2/quality/forms';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2076,15 +2076,15 @@ export async function postQualityFormsEvaluations(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/quality/forms/evaluations';
+  const _path = '/api/v2/quality/forms/evaluations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2101,15 +2101,15 @@ export async function postQualityFormsSurveys(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/quality/forms/surveys';
+  const _path = '/api/v2/quality/forms/surveys';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2129,16 +2129,16 @@ export async function postQualityProgramAgentscoringrules(client, programId, bod
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/programs/{programId}/agentscoringrules';
-  path = path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
+  let _path = '/api/v2/quality/programs/{programId}/agentscoringrules';
+  _path = _path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2156,15 +2156,15 @@ export async function postQualityPublishedforms(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/quality/publishedforms';
+  const _path = '/api/v2/quality/publishedforms';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2181,15 +2181,15 @@ export async function postQualityPublishedformsEvaluations(client, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/quality/publishedforms/evaluations';
+  const _path = '/api/v2/quality/publishedforms/evaluations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2206,15 +2206,15 @@ export async function postQualityPublishedformsSurveys(client, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/quality/publishedforms/surveys';
+  const _path = '/api/v2/quality/publishedforms/surveys';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2231,15 +2231,15 @@ export async function postQualitySurveys(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/quality/surveys';
+  const _path = '/api/v2/quality/surveys';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2256,15 +2256,15 @@ export async function postQualitySurveysScoring(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/quality/surveys/scoring';
+  const _path = '/api/v2/quality/surveys/scoring';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2282,16 +2282,16 @@ export async function putQualityCalibration(client, calibrationId, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/calibrations/{calibrationId}';
-  path = path.replace('{' + 'calibrationId' + '}', encodeURIComponent(String(calibrationId)));
+  let _path = '/api/v2/quality/calibrations/{calibrationId}';
+  _path = _path.replace('{' + 'calibrationId' + '}', encodeURIComponent(String(calibrationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2312,20 +2312,20 @@ export async function putQualityConversationEvaluation(client, conversationId, e
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/quality/conversations/{conversationId}/evaluations/{evaluationId}';
-  path = path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
-  path = path.replace('{' + 'evaluationId' + '}', encodeURIComponent(String(evaluationId)));
+  let _path = '/api/v2/quality/conversations/{conversationId}/evaluations/{evaluationId}';
+  _path = _path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
+  _path = _path.replace('{' + 'evaluationId' + '}', encodeURIComponent(String(evaluationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2344,16 +2344,16 @@ export async function putQualityForm(client, formId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/forms/{formId}';
-  path = path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
+  let _path = '/api/v2/quality/forms/{formId}';
+  _path = _path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2371,16 +2371,16 @@ export async function putQualityFormsEvaluation(client, formId, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/forms/evaluations/{formId}';
-  path = path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
+  let _path = '/api/v2/quality/forms/evaluations/{formId}';
+  _path = _path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2398,16 +2398,16 @@ export async function putQualityFormsEvaluationAiscoringSettings(client, formId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/forms/evaluations/{formId}/aiscoring/settings';
-  path = path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
+  let _path = '/api/v2/quality/forms/evaluations/{formId}/aiscoring/settings';
+  _path = _path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2425,16 +2425,16 @@ export async function putQualityFormsSurvey(client, formId, body, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/forms/surveys/{formId}';
-  path = path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
+  let _path = '/api/v2/quality/forms/surveys/{formId}';
+  _path = _path.replace('{' + 'formId' + '}', encodeURIComponent(String(formId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2453,17 +2453,17 @@ export async function putQualityProgramAgentscoringrule(client, programId, ruleI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/quality/programs/{programId}/agentscoringrules/{ruleId}';
-  path = path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
-  path = path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
+  let _path = '/api/v2/quality/programs/{programId}/agentscoringrules/{ruleId}';
+  _path = _path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
+  _path = _path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2481,18 +2481,18 @@ export async function putQualitySurveysScorable(client, customerSurveyUrl, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/quality/surveys/scorable';
+  const _path = '/api/v2/quality/surveys/scorable';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (customerSurveyUrl !== undefined && customerSurveyUrl !== null) {
-    query.set('customerSurveyUrl', String(customerSurveyUrl));
+    _query.set('customerSurveyUrl', String(customerSurveyUrl));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

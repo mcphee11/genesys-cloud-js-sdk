@@ -11,16 +11,16 @@ export async function deleteCasemanagementCase(client, caseId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/{caseId}';
-  path = path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
+  let _path = '/api/v2/casemanagement/cases/{caseId}';
+  _path = _path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -37,17 +37,17 @@ export async function deleteCasemanagementCaseCommentsMeCommentId(client, caseId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/{caseId}/comments/me/{commentId}';
-  path = path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
-  path = path.replace('{' + 'commentId' + '}', encodeURIComponent(String(commentId)));
+  let _path = '/api/v2/casemanagement/cases/{caseId}/comments/me/{commentId}';
+  _path = _path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
+  _path = _path.replace('{' + 'commentId' + '}', encodeURIComponent(String(commentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -63,16 +63,16 @@ export async function deleteCasemanagementCaseplan(client, caseplanId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -89,17 +89,17 @@ export async function deleteCasemanagementCaseplanDataschema(client, caseplanId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}/dataschemas/{schemaKeyName}';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
-  path = path.replace('{' + 'schemaKeyName' + '}', encodeURIComponent(String(schemaKeyName)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}/dataschemas/{schemaKeyName}';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  _path = _path.replace('{' + 'schemaKeyName' + '}', encodeURIComponent(String(schemaKeyName)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -116,17 +116,17 @@ export async function deleteCasemanagementCaseplanStageplan(client, caseplanId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}/stageplans/{stageplanId}';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
-  path = path.replace('{' + 'stageplanId' + '}', encodeURIComponent(String(stageplanId)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}/stageplans/{stageplanId}';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  _path = _path.replace('{' + 'stageplanId' + '}', encodeURIComponent(String(stageplanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -142,21 +142,21 @@ export async function getCasemanagementCase(client, caseId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expands, signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/{caseId}';
-  path = path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
+  let _path = '/api/v2/casemanagement/cases/{caseId}';
+  _path = _path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expands)) {
     for (const item of expands) {
-      if (item !== undefined && item !== null) query.append('expands', String(item));
+      if (item !== undefined && item !== null) _query.append('expands', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -173,17 +173,17 @@ export async function getCasemanagementCaseAssociation(client, caseId, associati
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/{caseId}/associations/{associationId}';
-  path = path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
-  path = path.replace('{' + 'associationId' + '}', encodeURIComponent(String(associationId)));
+  let _path = '/api/v2/casemanagement/cases/{caseId}/associations/{associationId}';
+  _path = _path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
+  _path = _path.replace('{' + 'associationId' + '}', encodeURIComponent(String(associationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -199,22 +199,22 @@ export async function getCasemanagementCaseAssociations(client, caseId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/{caseId}/associations';
-  path = path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
+  let _path = '/api/v2/casemanagement/cases/{caseId}/associations';
+  _path = _path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -231,17 +231,17 @@ export async function getCasemanagementCaseComment(client, caseId, commentId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/{caseId}/comments/{commentId}';
-  path = path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
-  path = path.replace('{' + 'commentId' + '}', encodeURIComponent(String(commentId)));
+  let _path = '/api/v2/casemanagement/cases/{caseId}/comments/{commentId}';
+  _path = _path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
+  _path = _path.replace('{' + 'commentId' + '}', encodeURIComponent(String(commentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -257,25 +257,25 @@ export async function getCasemanagementCaseComments(client, caseId, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, sortOrder, signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/{caseId}/comments';
-  path = path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
+  let _path = '/api/v2/casemanagement/cases/{caseId}/comments';
+  _path = _path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -292,17 +292,17 @@ export async function getCasemanagementCaseStage(client, caseId, stageId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/{caseId}/stages/{stageId}';
-  path = path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
-  path = path.replace('{' + 'stageId' + '}', encodeURIComponent(String(stageId)));
+  let _path = '/api/v2/casemanagement/cases/{caseId}/stages/{stageId}';
+  _path = _path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
+  _path = _path.replace('{' + 'stageId' + '}', encodeURIComponent(String(stageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -320,18 +320,18 @@ export async function getCasemanagementCaseStageStep(client, caseId, stageId, st
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/{caseId}/stages/{stageId}/steps/{stepId}';
-  path = path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
-  path = path.replace('{' + 'stageId' + '}', encodeURIComponent(String(stageId)));
-  path = path.replace('{' + 'stepId' + '}', encodeURIComponent(String(stepId)));
+  let _path = '/api/v2/casemanagement/cases/{caseId}/stages/{stageId}/steps/{stepId}';
+  _path = _path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
+  _path = _path.replace('{' + 'stageId' + '}', encodeURIComponent(String(stageId)));
+  _path = _path.replace('{' + 'stepId' + '}', encodeURIComponent(String(stepId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -348,23 +348,23 @@ export async function getCasemanagementCaseStageSteps(client, caseId, stageId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/{caseId}/stages/{stageId}/steps';
-  path = path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
-  path = path.replace('{' + 'stageId' + '}', encodeURIComponent(String(stageId)));
+  let _path = '/api/v2/casemanagement/cases/{caseId}/stages/{stageId}/steps';
+  _path = _path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
+  _path = _path.replace('{' + 'stageId' + '}', encodeURIComponent(String(stageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -380,22 +380,22 @@ export async function getCasemanagementCaseStages(client, caseId, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/{caseId}/stages';
-  path = path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
+  let _path = '/api/v2/casemanagement/cases/{caseId}/stages';
+  _path = _path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -412,17 +412,17 @@ export async function getCasemanagementCaseTerminateJob(client, caseId, jobId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/{caseId}/terminate/jobs/{jobId}';
-  path = path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/casemanagement/cases/{caseId}/terminate/jobs/{jobId}';
+  _path = _path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -438,16 +438,16 @@ export async function getCasemanagementCaseplan(client, caseplanId, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -464,17 +464,17 @@ export async function getCasemanagementCaseplanVersion(client, caseplanId, versi
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}/versions/{versionId}';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}/versions/{versionId}';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -491,17 +491,17 @@ export async function getCasemanagementCaseplanVersionDataschemas(client, casepl
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}/versions/{versionId}/dataschemas';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}/versions/{versionId}/dataschemas';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -518,17 +518,17 @@ export async function getCasemanagementCaseplanVersionIntakesettings(client, cas
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}/versions/{versionId}/intakesettings';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}/versions/{versionId}/intakesettings';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -546,23 +546,23 @@ export async function getCasemanagementCaseplanVersionStageplan(client, caseplan
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expands, signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}/versions/{versionId}/stageplans/{stageplanId}';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
-  path = path.replace('{' + 'stageplanId' + '}', encodeURIComponent(String(stageplanId)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}/versions/{versionId}/stageplans/{stageplanId}';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  _path = _path.replace('{' + 'stageplanId' + '}', encodeURIComponent(String(stageplanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expands)) {
     for (const item of expands) {
-      if (item !== undefined && item !== null) query.append('expands', String(item));
+      if (item !== undefined && item !== null) _query.append('expands', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -581,24 +581,24 @@ export async function getCasemanagementCaseplanVersionStageplanStepplan(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expands, signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}/versions/{versionId}/stageplans/{stageplanId}/stepplans/{stepplanId}';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
-  path = path.replace('{' + 'stageplanId' + '}', encodeURIComponent(String(stageplanId)));
-  path = path.replace('{' + 'stepplanId' + '}', encodeURIComponent(String(stepplanId)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}/versions/{versionId}/stageplans/{stageplanId}/stepplans/{stepplanId}';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  _path = _path.replace('{' + 'stageplanId' + '}', encodeURIComponent(String(stageplanId)));
+  _path = _path.replace('{' + 'stepplanId' + '}', encodeURIComponent(String(stepplanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expands)) {
     for (const item of expands) {
-      if (item !== undefined && item !== null) query.append('expands', String(item));
+      if (item !== undefined && item !== null) _query.append('expands', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -616,29 +616,29 @@ export async function getCasemanagementCaseplanVersionStageplanStepplans(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, expands, signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}/versions/{versionId}/stageplans/{stageplanId}/stepplans';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
-  path = path.replace('{' + 'stageplanId' + '}', encodeURIComponent(String(stageplanId)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}/versions/{versionId}/stageplans/{stageplanId}/stepplans';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  _path = _path.replace('{' + 'stageplanId' + '}', encodeURIComponent(String(stageplanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (Array.isArray(expands)) {
     for (const item of expands) {
-      if (item !== undefined && item !== null) query.append('expands', String(item));
+      if (item !== undefined && item !== null) _query.append('expands', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -655,28 +655,28 @@ export async function getCasemanagementCaseplanVersionStageplans(client, casepla
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, expands, signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}/versions/{versionId}/stageplans';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}/versions/{versionId}/stageplans';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (Array.isArray(expands)) {
     for (const item of expands) {
-      if (item !== undefined && item !== null) query.append('expands', String(item));
+      if (item !== undefined && item !== null) _query.append('expands', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -691,27 +691,27 @@ export async function getCasemanagementCaseplans(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, customerIntentId, divisionIds, signal } = options || {};
-  const path = '/api/v2/casemanagement/caseplans';
+  const _path = '/api/v2/casemanagement/caseplans';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (customerIntentId !== undefined && customerIntentId !== null) {
-    query.set('customerIntentId', String(customerIntentId));
+    _query.set('customerIntentId', String(customerIntentId));
   }
   if (divisionIds !== undefined && divisionIds !== null) {
-    query.set('divisionIds', String(divisionIds));
+    _query.set('divisionIds', String(divisionIds));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -727,30 +727,30 @@ export async function getCasemanagementCasesExternalcontact(client, externalCont
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, divisionIds, expands, signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/externalcontacts/{externalContactId}';
-  path = path.replace('{' + 'externalContactId' + '}', encodeURIComponent(String(externalContactId)));
+  let _path = '/api/v2/casemanagement/cases/externalcontacts/{externalContactId}';
+  _path = _path.replace('{' + 'externalContactId' + '}', encodeURIComponent(String(externalContactId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (divisionIds !== undefined && divisionIds !== null) {
-    query.set('divisionIds', String(divisionIds));
+    _query.set('divisionIds', String(divisionIds));
   }
   if (Array.isArray(expands)) {
     for (const item of expands) {
-      if (item !== undefined && item !== null) query.append('expands', String(item));
+      if (item !== undefined && item !== null) _query.append('expands', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -766,16 +766,16 @@ export async function getCasemanagementCasesQueryJob(client, jobId, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/query/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/casemanagement/cases/query/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -791,16 +791,16 @@ export async function getCasemanagementCasesQueryJobResults(client, jobId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/query/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/casemanagement/cases/query/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -816,21 +816,21 @@ export async function getCasemanagementCasesReference(client, referenceId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expands, signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/references/{referenceId}';
-  path = path.replace('{' + 'referenceId' + '}', encodeURIComponent(String(referenceId)));
+  let _path = '/api/v2/casemanagement/cases/references/{referenceId}';
+  _path = _path.replace('{' + 'referenceId' + '}', encodeURIComponent(String(referenceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expands)) {
     for (const item of expands) {
-      if (item !== undefined && item !== null) query.append('expands', String(item));
+      if (item !== undefined && item !== null) _query.append('expands', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -847,16 +847,16 @@ export async function patchCasemanagementCaseDatedue(client, caseId, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/{caseId}/datedue';
-  path = path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
+  let _path = '/api/v2/casemanagement/cases/{caseId}/datedue';
+  _path = _path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -874,16 +874,16 @@ export async function patchCasemanagementCaseOwner(client, caseId, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/{caseId}/owner';
-  path = path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
+  let _path = '/api/v2/casemanagement/cases/{caseId}/owner';
+  _path = _path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -901,16 +901,16 @@ export async function patchCasemanagementCasePriority(client, caseId, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/{caseId}/priority';
-  path = path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
+  let _path = '/api/v2/casemanagement/cases/{caseId}/priority';
+  _path = _path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -928,16 +928,16 @@ export async function patchCasemanagementCaseSummary(client, caseId, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/{caseId}/summary';
-  path = path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
+  let _path = '/api/v2/casemanagement/cases/{caseId}/summary';
+  _path = _path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -955,16 +955,16 @@ export async function patchCasemanagementCaseplan(client, caseplanId, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -983,17 +983,17 @@ export async function patchCasemanagementCaseplanStageplan(client, caseplanId, s
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}/stageplans/{stageplanId}';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
-  path = path.replace('{' + 'stageplanId' + '}', encodeURIComponent(String(stageplanId)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}/stageplans/{stageplanId}';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  _path = _path.replace('{' + 'stageplanId' + '}', encodeURIComponent(String(stageplanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1013,18 +1013,18 @@ export async function patchCasemanagementCaseplanStageplanStepplan(client, casep
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}/stageplans/{stageplanId}/stepplans/{stepplanId}';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
-  path = path.replace('{' + 'stageplanId' + '}', encodeURIComponent(String(stageplanId)));
-  path = path.replace('{' + 'stepplanId' + '}', encodeURIComponent(String(stepplanId)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}/stageplans/{stageplanId}/stepplans/{stepplanId}';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  _path = _path.replace('{' + 'stageplanId' + '}', encodeURIComponent(String(stageplanId)));
+  _path = _path.replace('{' + 'stepplanId' + '}', encodeURIComponent(String(stepplanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1042,16 +1042,16 @@ export async function postCasemanagementCaseAssociations(client, caseId, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/{caseId}/associations';
-  path = path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
+  let _path = '/api/v2/casemanagement/cases/{caseId}/associations';
+  _path = _path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1069,16 +1069,16 @@ export async function postCasemanagementCaseComments(client, caseId, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/{caseId}/comments';
-  path = path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
+  let _path = '/api/v2/casemanagement/cases/{caseId}/comments';
+  _path = _path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1095,16 +1095,16 @@ export async function postCasemanagementCaseTerminateJobs(client, caseId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/cases/{caseId}/terminate/jobs';
-  path = path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
+  let _path = '/api/v2/casemanagement/cases/{caseId}/terminate/jobs';
+  _path = _path.replace('{' + 'caseId' + '}', encodeURIComponent(String(caseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1121,16 +1121,16 @@ export async function postCasemanagementCaseplanDataschemas(client, caseplanId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}/dataschemas';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}/dataschemas';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1147,16 +1147,16 @@ export async function postCasemanagementCaseplanPublish(client, caseplanId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}/publish';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}/publish';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1174,17 +1174,17 @@ export async function postCasemanagementCaseplanStageplanReposition(client, case
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}/stageplans/{stageplanId}/reposition';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
-  path = path.replace('{' + 'stageplanId' + '}', encodeURIComponent(String(stageplanId)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}/stageplans/{stageplanId}/reposition';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  _path = _path.replace('{' + 'stageplanId' + '}', encodeURIComponent(String(stageplanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1202,16 +1202,16 @@ export async function postCasemanagementCaseplanStageplans(client, caseplanId, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}/stageplans';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}/stageplans';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1228,16 +1228,16 @@ export async function postCasemanagementCaseplanVersions(client, caseplanId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}/versions';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}/versions';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1253,15 +1253,15 @@ export async function postCasemanagementCaseplans(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/casemanagement/caseplans';
+  const _path = '/api/v2/casemanagement/caseplans';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1280,15 +1280,15 @@ export async function postCasemanagementCaseplansQuery(client, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/casemanagement/caseplans/query';
+  const _path = '/api/v2/casemanagement/caseplans/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1305,15 +1305,15 @@ export async function postCasemanagementCases(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/casemanagement/cases';
+  const _path = '/api/v2/casemanagement/cases';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1330,15 +1330,15 @@ export async function postCasemanagementCasesAssociationsQuery(client, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/casemanagement/cases/associations/query';
+  const _path = '/api/v2/casemanagement/cases/associations/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1355,15 +1355,15 @@ export async function postCasemanagementCasesQueryJobs(client, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/casemanagement/cases/query/jobs';
+  const _path = '/api/v2/casemanagement/cases/query/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1382,17 +1382,17 @@ export async function putCasemanagementCaseplanDataschema(client, caseplanId, sc
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}/dataschemas/{schemaKeyName}';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
-  path = path.replace('{' + 'schemaKeyName' + '}', encodeURIComponent(String(schemaKeyName)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}/dataschemas/{schemaKeyName}';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  _path = _path.replace('{' + 'schemaKeyName' + '}', encodeURIComponent(String(schemaKeyName)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1410,16 +1410,16 @@ export async function putCasemanagementCaseplanIntakesettings(client, caseplanId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/casemanagement/caseplans/{caseplanId}/intakesettings';
-  path = path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
+  let _path = '/api/v2/casemanagement/caseplans/{caseplanId}/intakesettings';
+  _path = _path.replace('{' + 'caseplanId' + '}', encodeURIComponent(String(caseplanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

@@ -11,16 +11,16 @@ export async function deleteWebdeploymentsConfiguration(client, configurationId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/webdeployments/configurations/{configurationId}';
-  path = path.replace('{' + 'configurationId' + '}', encodeURIComponent(String(configurationId)));
+  let _path = '/api/v2/webdeployments/configurations/{configurationId}';
+  _path = _path.replace('{' + 'configurationId' + '}', encodeURIComponent(String(configurationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,16 +36,16 @@ export async function deleteWebdeploymentsDeployment(client, deploymentId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/webdeployments/deployments/{deploymentId}';
-  path = path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
+  let _path = '/api/v2/webdeployments/deployments/{deploymentId}';
+  _path = _path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -62,17 +62,17 @@ export async function deleteWebdeploymentsDeploymentCobrowseSessionId(client, de
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/webdeployments/deployments/{deploymentId}/cobrowse/{sessionId}';
-  path = path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
-  path = path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
+  let _path = '/api/v2/webdeployments/deployments/{deploymentId}/cobrowse/{sessionId}';
+  _path = _path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
+  _path = _path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -87,21 +87,21 @@ export async function deleteWebdeploymentsTokenRevoke(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { xJourneySessionId, xJourneySessionType, signal } = options || {};
-  const path = '/api/v2/webdeployments/token/revoke';
+  const _path = '/api/v2/webdeployments/token/revoke';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
   if (xJourneySessionId !== undefined && xJourneySessionId !== null) {
-    headers['X-Journey-Session-Id'] = String(xJourneySessionId);
+    _headers['X-Journey-Session-Id'] = String(xJourneySessionId);
   }
   if (xJourneySessionType !== undefined && xJourneySessionType !== null) {
-    headers['X-Journey-Session-Type'] = String(xJourneySessionType);
+    _headers['X-Journey-Session-Type'] = String(xJourneySessionType);
   }
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -118,17 +118,17 @@ export async function getWebdeploymentsConfigurationVersion(client, configuratio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/webdeployments/configurations/{configurationId}/versions/{versionId}';
-  path = path.replace('{' + 'configurationId' + '}', encodeURIComponent(String(configurationId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  let _path = '/api/v2/webdeployments/configurations/{configurationId}/versions/{versionId}';
+  _path = _path.replace('{' + 'configurationId' + '}', encodeURIComponent(String(configurationId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -144,25 +144,25 @@ export async function getWebdeploymentsConfigurationVersions(client, configurati
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, before, after, signal } = options || {};
-  let path = '/api/v2/webdeployments/configurations/{configurationId}/versions';
-  path = path.replace('{' + 'configurationId' + '}', encodeURIComponent(String(configurationId)));
+  let _path = '/api/v2/webdeployments/configurations/{configurationId}/versions';
+  _path = _path.replace('{' + 'configurationId' + '}', encodeURIComponent(String(configurationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -178,16 +178,16 @@ export async function getWebdeploymentsConfigurationVersionsDraft(client, config
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/webdeployments/configurations/{configurationId}/versions/draft';
-  path = path.replace('{' + 'configurationId' + '}', encodeURIComponent(String(configurationId)));
+  let _path = '/api/v2/webdeployments/configurations/{configurationId}/versions/draft';
+  _path = _path.replace('{' + 'configurationId' + '}', encodeURIComponent(String(configurationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -202,27 +202,27 @@ export async function getWebdeploymentsConfigurations(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, before, after, showOnlyPublished, signal } = options || {};
-  const path = '/api/v2/webdeployments/configurations';
+  const _path = '/api/v2/webdeployments/configurations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (showOnlyPublished !== undefined && showOnlyPublished !== null) {
-    query.set('showOnlyPublished', String(showOnlyPublished));
+    _query.set('showOnlyPublished', String(showOnlyPublished));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -238,21 +238,21 @@ export async function getWebdeploymentsDeployment(client, deploymentId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/webdeployments/deployments/{deploymentId}';
-  path = path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
+  let _path = '/api/v2/webdeployments/deployments/{deploymentId}';
+  _path = _path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -269,17 +269,17 @@ export async function getWebdeploymentsDeploymentCobrowseSessionId(client, deplo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/webdeployments/deployments/{deploymentId}/cobrowse/{sessionId}';
-  path = path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
-  path = path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
+  let _path = '/api/v2/webdeployments/deployments/{deploymentId}/cobrowse/{sessionId}';
+  _path = _path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
+  _path = _path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -295,24 +295,24 @@ export async function getWebdeploymentsDeploymentConfigurations(client, deployme
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { type, expand, signal } = options || {};
-  let path = '/api/v2/webdeployments/deployments/{deploymentId}/configurations';
-  path = path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
+  let _path = '/api/v2/webdeployments/deployments/{deploymentId}/configurations';
+  _path = _path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (type !== undefined && type !== null) {
-    query.set('type', String(type));
+    _query.set('type', String(type));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -328,16 +328,16 @@ export async function getWebdeploymentsDeploymentIdentityresolution(client, depl
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/webdeployments/deployments/{deploymentId}/identityresolution';
-  path = path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
+  let _path = '/api/v2/webdeployments/deployments/{deploymentId}/identityresolution';
+  _path = _path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -352,29 +352,29 @@ export async function getWebdeploymentsDeployments(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, before, after, expand, signal } = options || {};
-  const path = '/api/v2/webdeployments/deployments';
+  const _path = '/api/v2/webdeployments/deployments';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -390,16 +390,16 @@ export async function postWebdeploymentsConfigurationVersionsDraftPublish(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/webdeployments/configurations/{configurationId}/versions/draft/publish';
-  path = path.replace('{' + 'configurationId' + '}', encodeURIComponent(String(configurationId)));
+  let _path = '/api/v2/webdeployments/configurations/{configurationId}/versions/draft/publish';
+  _path = _path.replace('{' + 'configurationId' + '}', encodeURIComponent(String(configurationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -415,15 +415,15 @@ export async function postWebdeploymentsConfigurations(client, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/webdeployments/configurations';
+  const _path = '/api/v2/webdeployments/configurations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -440,15 +440,15 @@ export async function postWebdeploymentsDeployments(client, body, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/webdeployments/deployments';
+  const _path = '/api/v2/webdeployments/deployments';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -465,15 +465,15 @@ export async function postWebdeploymentsTokenOauthcodegrantjwtexchange(client, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/webdeployments/token/oauthcodegrantjwtexchange';
+  const _path = '/api/v2/webdeployments/token/oauthcodegrantjwtexchange';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -490,15 +490,15 @@ export async function postWebdeploymentsTokenRefresh(client, body, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/webdeployments/token/refresh';
+  const _path = '/api/v2/webdeployments/token/refresh';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -516,16 +516,16 @@ export async function putWebdeploymentsConfigurationVersionsDraft(client, config
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/webdeployments/configurations/{configurationId}/versions/draft';
-  path = path.replace('{' + 'configurationId' + '}', encodeURIComponent(String(configurationId)));
+  let _path = '/api/v2/webdeployments/configurations/{configurationId}/versions/draft';
+  _path = _path.replace('{' + 'configurationId' + '}', encodeURIComponent(String(configurationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -543,16 +543,16 @@ export async function putWebdeploymentsDeployment(client, deploymentId, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/webdeployments/deployments/{deploymentId}';
-  path = path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
+  let _path = '/api/v2/webdeployments/deployments/{deploymentId}';
+  _path = _path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -570,16 +570,16 @@ export async function putWebdeploymentsDeploymentIdentityresolution(client, depl
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/webdeployments/deployments/{deploymentId}/identityresolution';
-  path = path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
+  let _path = '/api/v2/webdeployments/deployments/{deploymentId}/identityresolution';
+  _path = _path.replace('{' + 'deploymentId' + '}', encodeURIComponent(String(deploymentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

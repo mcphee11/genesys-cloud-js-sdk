@@ -11,16 +11,16 @@ export async function getAssistantCopilot(client, assistantId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/assistants/{assistantId}/copilot';
-  path = path.replace('{' + 'assistantId' + '}', encodeURIComponent(String(assistantId)));
+  let _path = '/api/v2/assistants/{assistantId}/copilot';
+  _path = _path.replace('{' + 'assistantId' + '}', encodeURIComponent(String(assistantId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -35,18 +35,18 @@ export async function getAssistantsCopilotFeaturesupport(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { language, signal } = options || {};
-  const path = '/api/v2/assistants/copilot/featuresupport';
+  const _path = '/api/v2/assistants/copilot/featuresupport';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (language !== undefined && language !== null) {
-    query.set('language', String(language));
+    _query.set('language', String(language));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -63,16 +63,16 @@ export async function putAssistantCopilot(client, assistantId, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/assistants/{assistantId}/copilot';
-  path = path.replace('{' + 'assistantId' + '}', encodeURIComponent(String(assistantId)));
+  let _path = '/api/v2/assistants/{assistantId}/copilot';
+  _path = _path.replace('{' + 'assistantId' + '}', encodeURIComponent(String(assistantId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

@@ -11,16 +11,16 @@ export async function deleteKnowledgeConnection(client, connectionId, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/connections/{connectionId}';
-  path = path.replace('{' + 'connectionId' + '}', encodeURIComponent(String(connectionId)));
+  let _path = '/api/v2/knowledge/connections/{connectionId}';
+  _path = _path.replace('{' + 'connectionId' + '}', encodeURIComponent(String(connectionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,16 +36,16 @@ export async function deleteKnowledgeKnowledgebase(client, knowledgeBaseId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -62,17 +62,17 @@ export async function deleteKnowledgeKnowledgebaseCategory(client, knowledgeBase
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/categories/{categoryId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'categoryId' + '}', encodeURIComponent(String(categoryId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/categories/{categoryId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'categoryId' + '}', encodeURIComponent(String(categoryId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -89,17 +89,17 @@ export async function deleteKnowledgeKnowledgebaseDocument(client, knowledgeBase
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -117,18 +117,18 @@ export async function deleteKnowledgeKnowledgebaseDocumentVariation(client, docu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/variations/{documentVariationId}';
-  path = path.replace('{' + 'documentVariationId' + '}', encodeURIComponent(String(documentVariationId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/variations/{documentVariationId}';
+  _path = _path.replace('{' + 'documentVariationId' + '}', encodeURIComponent(String(documentVariationId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -145,17 +145,17 @@ export async function deleteKnowledgeKnowledgebaseExportJob(client, knowledgeBas
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/export/jobs/{exportJobId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'exportJobId' + '}', encodeURIComponent(String(exportJobId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/export/jobs/{exportJobId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'exportJobId' + '}', encodeURIComponent(String(exportJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -172,17 +172,17 @@ export async function deleteKnowledgeKnowledgebaseImportJob(client, knowledgeBas
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/import/jobs/{importJobId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'importJobId' + '}', encodeURIComponent(String(importJobId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/import/jobs/{importJobId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'importJobId' + '}', encodeURIComponent(String(importJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -199,17 +199,17 @@ export async function deleteKnowledgeKnowledgebaseLabel(client, knowledgeBaseId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/labels/{labelId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'labelId' + '}', encodeURIComponent(String(labelId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/labels/{labelId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'labelId' + '}', encodeURIComponent(String(labelId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -226,17 +226,17 @@ export async function deleteKnowledgeKnowledgebaseSourcesSalesforceSourceId(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources/salesforce/{sourceId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources/salesforce/{sourceId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -253,17 +253,17 @@ export async function deleteKnowledgeKnowledgebaseSourcesServicenowSourceId(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources/servicenow/{sourceId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources/servicenow/{sourceId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -280,17 +280,17 @@ export async function deleteKnowledgeKnowledgebaseSynchronizeJob(client, knowled
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/synchronize/jobs/{syncJobId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'syncJobId' + '}', encodeURIComponent(String(syncJobId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/synchronize/jobs/{syncJobId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'syncJobId' + '}', encodeURIComponent(String(syncJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -306,16 +306,16 @@ export async function deleteKnowledgeSetting(client, knowledgeSettingId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/settings/{knowledgeSettingId}';
-  path = path.replace('{' + 'knowledgeSettingId' + '}', encodeURIComponent(String(knowledgeSettingId)));
+  let _path = '/api/v2/knowledge/settings/{knowledgeSettingId}';
+  _path = _path.replace('{' + 'knowledgeSettingId' + '}', encodeURIComponent(String(knowledgeSettingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -331,16 +331,16 @@ export async function deleteKnowledgeSource(client, sourceId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/sources/{sourceId}';
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  let _path = '/api/v2/knowledge/sources/{sourceId}';
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -358,18 +358,18 @@ export async function deleteKnowledgeSourceSynchronizationDeletion(client, sourc
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/sources/{sourceId}/synchronizations/{synchronizationId}/deletions/{fileId}';
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
-  path = path.replace('{' + 'synchronizationId' + '}', encodeURIComponent(String(synchronizationId)));
-  path = path.replace('{' + 'fileId' + '}', encodeURIComponent(String(fileId)));
+  let _path = '/api/v2/knowledge/sources/{sourceId}/synchronizations/{synchronizationId}/deletions/{fileId}';
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  _path = _path.replace('{' + 'synchronizationId' + '}', encodeURIComponent(String(synchronizationId)));
+  _path = _path.replace('{' + 'fileId' + '}', encodeURIComponent(String(fileId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -387,18 +387,18 @@ export async function deleteKnowledgeSourceSynchronizationUpload(client, sourceI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/sources/{sourceId}/synchronizations/{synchronizationId}/uploads/{fileId}';
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
-  path = path.replace('{' + 'synchronizationId' + '}', encodeURIComponent(String(synchronizationId)));
-  path = path.replace('{' + 'fileId' + '}', encodeURIComponent(String(fileId)));
+  let _path = '/api/v2/knowledge/sources/{sourceId}/synchronizations/{synchronizationId}/uploads/{fileId}';
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  _path = _path.replace('{' + 'synchronizationId' + '}', encodeURIComponent(String(synchronizationId)));
+  _path = _path.replace('{' + 'fileId' + '}', encodeURIComponent(String(fileId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -414,21 +414,21 @@ export async function getKnowledgeConnection(client, connectionId, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/knowledge/connections/{connectionId}';
-  path = path.replace('{' + 'connectionId' + '}', encodeURIComponent(String(connectionId)));
+  let _path = '/api/v2/knowledge/connections/{connectionId}';
+  _path = _path.replace('{' + 'connectionId' + '}', encodeURIComponent(String(connectionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -444,25 +444,25 @@ export async function getKnowledgeConnectionOptions(client, connectionId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, parentId, signal } = options || {};
-  let path = '/api/v2/knowledge/connections/{connectionId}/options';
-  path = path.replace('{' + 'connectionId' + '}', encodeURIComponent(String(connectionId)));
+  let _path = '/api/v2/knowledge/connections/{connectionId}/options';
+  _path = _path.replace('{' + 'connectionId' + '}', encodeURIComponent(String(connectionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (parentId !== undefined && parentId !== null) {
-    query.set('parentId', String(parentId));
+    _query.set('parentId', String(parentId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -477,15 +477,15 @@ export async function getKnowledgeConnections(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/knowledge/connections';
+  const _path = '/api/v2/knowledge/connections';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -501,43 +501,43 @@ export async function getKnowledgeGuestSessionCategories(client, sessionId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, parentId, isRoot, name, sortBy, expand, includeDocumentCount, signal } = options || {};
-  let path = '/api/v2/knowledge/guest/sessions/{sessionId}/categories';
-  path = path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
+  let _path = '/api/v2/knowledge/guest/sessions/{sessionId}/categories';
+  _path = _path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (parentId !== undefined && parentId !== null) {
-    query.set('parentId', String(parentId));
+    _query.set('parentId', String(parentId));
   }
   if (isRoot !== undefined && isRoot !== null) {
-    query.set('isRoot', String(isRoot));
+    _query.set('isRoot', String(isRoot));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
   if (includeDocumentCount !== undefined && includeDocumentCount !== null) {
-    query.set('includeDocumentCount', String(includeDocumentCount));
+    _query.set('includeDocumentCount', String(includeDocumentCount));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -554,17 +554,17 @@ export async function getKnowledgeGuestSessionDocument(client, sessionId, docume
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/guest/sessions/{sessionId}/documents/{documentId}';
-  path = path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  let _path = '/api/v2/knowledge/guest/sessions/{sessionId}/documents/{documentId}';
+  _path = _path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -580,24 +580,24 @@ export async function getKnowledgeGuestSessionDocuments(client, sessionId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { categoryId, pageSize, signal } = options || {};
-  let path = '/api/v2/knowledge/guest/sessions/{sessionId}/documents';
-  path = path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
+  let _path = '/api/v2/knowledge/guest/sessions/{sessionId}/documents';
+  _path = _path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(categoryId)) {
     for (const item of categoryId) {
-      if (item !== undefined && item !== null) query.append('categoryId', String(item));
+      if (item !== undefined && item !== null) _query.append('categoryId', String(item));
     }
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -613,21 +613,21 @@ export async function getKnowledgeIntegrationOptions(client, integrationId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { knowledgeBaseIds, signal } = options || {};
-  let path = '/api/v2/knowledge/integrations/{integrationId}/options';
-  path = path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
+  let _path = '/api/v2/knowledge/integrations/{integrationId}/options';
+  _path = _path.replace('{' + 'integrationId' + '}', encodeURIComponent(String(integrationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(knowledgeBaseIds)) {
     for (const item of knowledgeBaseIds) {
-      if (item !== undefined && item !== null) query.append('knowledgeBaseIds', String(item));
+      if (item !== undefined && item !== null) _query.append('knowledgeBaseIds', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -643,16 +643,16 @@ export async function getKnowledgeKnowledgebase(client, knowledgeBaseId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -668,43 +668,43 @@ export async function getKnowledgeKnowledgebaseCategories(client, knowledgeBaseI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, parentId, isRoot, name, sortBy, expand, includeDocumentCount, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/categories';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/categories';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (parentId !== undefined && parentId !== null) {
-    query.set('parentId', String(parentId));
+    _query.set('parentId', String(parentId));
   }
   if (isRoot !== undefined && isRoot !== null) {
-    query.set('isRoot', String(isRoot));
+    _query.set('isRoot', String(isRoot));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
   if (includeDocumentCount !== undefined && includeDocumentCount !== null) {
-    query.set('includeDocumentCount', String(includeDocumentCount));
+    _query.set('includeDocumentCount', String(includeDocumentCount));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -721,17 +721,17 @@ export async function getKnowledgeKnowledgebaseCategory(client, knowledgeBaseId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/categories/{categoryId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'categoryId' + '}', encodeURIComponent(String(categoryId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/categories/{categoryId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'categoryId' + '}', encodeURIComponent(String(categoryId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -748,25 +748,25 @@ export async function getKnowledgeKnowledgebaseDocument(client, knowledgeBaseId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, state, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (state !== undefined && state !== null) {
-    query.set('state', String(state));
+    _query.set('state', String(state));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -783,50 +783,50 @@ export async function getKnowledgeKnowledgebaseDocumentFeedback(client, knowledg
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, onlyCommented, documentVersionId, documentVariationId, appType, queryType, userId, queueId, state, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/feedback';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/feedback';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (onlyCommented !== undefined && onlyCommented !== null) {
-    query.set('onlyCommented', String(onlyCommented));
+    _query.set('onlyCommented', String(onlyCommented));
   }
   if (documentVersionId !== undefined && documentVersionId !== null) {
-    query.set('documentVersionId', String(documentVersionId));
+    _query.set('documentVersionId', String(documentVersionId));
   }
   if (documentVariationId !== undefined && documentVariationId !== null) {
-    query.set('documentVariationId', String(documentVariationId));
+    _query.set('documentVariationId', String(documentVariationId));
   }
   if (appType !== undefined && appType !== null) {
-    query.set('appType', String(appType));
+    _query.set('appType', String(appType));
   }
   if (queryType !== undefined && queryType !== null) {
-    query.set('queryType', String(queryType));
+    _query.set('queryType', String(queryType));
   }
   if (userId !== undefined && userId !== null) {
-    query.set('userId', String(userId));
+    _query.set('userId', String(userId));
   }
   if (queueId !== undefined && queueId !== null) {
-    query.set('queueId', String(queueId));
+    _query.set('queueId', String(queueId));
   }
   if (state !== undefined && state !== null) {
-    query.set('state', String(state));
+    _query.set('state', String(state));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -844,18 +844,18 @@ export async function getKnowledgeKnowledgebaseDocumentFeedbackFeedbackId(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/feedback/{feedbackId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
-  path = path.replace('{' + 'feedbackId' + '}', encodeURIComponent(String(feedbackId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/feedback/{feedbackId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  _path = _path.replace('{' + 'feedbackId' + '}', encodeURIComponent(String(feedbackId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -873,26 +873,26 @@ export async function getKnowledgeKnowledgebaseDocumentVariation(client, documen
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { documentState, expand, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/variations/{documentVariationId}';
-  path = path.replace('{' + 'documentVariationId' + '}', encodeURIComponent(String(documentVariationId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/variations/{documentVariationId}';
+  _path = _path.replace('{' + 'documentVariationId' + '}', encodeURIComponent(String(documentVariationId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (documentState !== undefined && documentState !== null) {
-    query.set('documentState', String(documentState));
+    _query.set('documentState', String(documentState));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -909,34 +909,34 @@ export async function getKnowledgeKnowledgebaseDocumentVariations(client, knowle
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, documentState, expand, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/variations';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/variations';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (documentState !== undefined && documentState !== null) {
-    query.set('documentState', String(documentState));
+    _query.set('documentState', String(documentState));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -954,23 +954,23 @@ export async function getKnowledgeKnowledgebaseDocumentVersion(client, knowledge
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/versions/{versionId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/versions/{versionId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -989,19 +989,19 @@ export async function getKnowledgeKnowledgebaseDocumentVersionVariation(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/versions/{versionId}/variations/{variationId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
-  path = path.replace('{' + 'variationId' + '}', encodeURIComponent(String(variationId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/versions/{versionId}/variations/{variationId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  _path = _path.replace('{' + 'variationId' + '}', encodeURIComponent(String(variationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1019,27 +1019,27 @@ export async function getKnowledgeKnowledgebaseDocumentVersionVariations(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/versions/{versionId}/variations';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/versions/{versionId}/variations';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1056,31 +1056,31 @@ export async function getKnowledgeKnowledgebaseDocumentVersions(client, knowledg
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, expand, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/versions';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/versions';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1096,59 +1096,59 @@ export async function getKnowledgeKnowledgebaseDocuments(client, knowledgeBaseId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, interval, documentId, categoryId, includeSubcategories, includeDrafts, labelIds, expand, externalIds, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (interval !== undefined && interval !== null) {
-    query.set('interval', String(interval));
+    _query.set('interval', String(interval));
   }
   if (Array.isArray(documentId)) {
     for (const item of documentId) {
-      if (item !== undefined && item !== null) query.append('documentId', String(item));
+      if (item !== undefined && item !== null) _query.append('documentId', String(item));
     }
   }
   if (Array.isArray(categoryId)) {
     for (const item of categoryId) {
-      if (item !== undefined && item !== null) query.append('categoryId', String(item));
+      if (item !== undefined && item !== null) _query.append('categoryId', String(item));
     }
   }
   if (includeSubcategories !== undefined && includeSubcategories !== null) {
-    query.set('includeSubcategories', String(includeSubcategories));
+    _query.set('includeSubcategories', String(includeSubcategories));
   }
   if (includeDrafts !== undefined && includeDrafts !== null) {
-    query.set('includeDrafts', String(includeDrafts));
+    _query.set('includeDrafts', String(includeDrafts));
   }
   if (Array.isArray(labelIds)) {
     for (const item of labelIds) {
-      if (item !== undefined && item !== null) query.append('labelIds', String(item));
+      if (item !== undefined && item !== null) _query.append('labelIds', String(item));
     }
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (Array.isArray(externalIds)) {
     for (const item of externalIds) {
-      if (item !== undefined && item !== null) query.append('externalIds', String(item));
+      if (item !== undefined && item !== null) _query.append('externalIds', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1164,49 +1164,49 @@ export async function getKnowledgeKnowledgebaseDocumentsFeedback(client, knowled
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, onlyCommented, documentVersionId, documentVariationId, appType, queryType, userId, queueId, state, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/feedback';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/feedback';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (onlyCommented !== undefined && onlyCommented !== null) {
-    query.set('onlyCommented', String(onlyCommented));
+    _query.set('onlyCommented', String(onlyCommented));
   }
   if (documentVersionId !== undefined && documentVersionId !== null) {
-    query.set('documentVersionId', String(documentVersionId));
+    _query.set('documentVersionId', String(documentVersionId));
   }
   if (documentVariationId !== undefined && documentVariationId !== null) {
-    query.set('documentVariationId', String(documentVariationId));
+    _query.set('documentVariationId', String(documentVariationId));
   }
   if (appType !== undefined && appType !== null) {
-    query.set('appType', String(appType));
+    _query.set('appType', String(appType));
   }
   if (queryType !== undefined && queryType !== null) {
-    query.set('queryType', String(queryType));
+    _query.set('queryType', String(queryType));
   }
   if (userId !== undefined && userId !== null) {
-    query.set('userId', String(userId));
+    _query.set('userId', String(userId));
   }
   if (queueId !== undefined && queueId !== null) {
-    query.set('queueId', String(queueId));
+    _query.set('queueId', String(queueId));
   }
   if (state !== undefined && state !== null) {
-    query.set('state', String(state));
+    _query.set('state', String(state));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1223,17 +1223,17 @@ export async function getKnowledgeKnowledgebaseExportJob(client, knowledgeBaseId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/export/jobs/{exportJobId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'exportJobId' + '}', encodeURIComponent(String(exportJobId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/export/jobs/{exportJobId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'exportJobId' + '}', encodeURIComponent(String(exportJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1250,22 +1250,22 @@ export async function getKnowledgeKnowledgebaseImportJob(client, knowledgeBaseId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/import/jobs/{importJobId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'importJobId' + '}', encodeURIComponent(String(importJobId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/import/jobs/{importJobId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'importJobId' + '}', encodeURIComponent(String(importJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1282,17 +1282,17 @@ export async function getKnowledgeKnowledgebaseLabel(client, knowledgeBaseId, la
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/labels/{labelId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'labelId' + '}', encodeURIComponent(String(labelId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/labels/{labelId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'labelId' + '}', encodeURIComponent(String(labelId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1308,31 +1308,31 @@ export async function getKnowledgeKnowledgebaseLabels(client, knowledgeBaseId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, name, includeDocumentCount, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/labels';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/labels';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (includeDocumentCount !== undefined && includeDocumentCount !== null) {
-    query.set('includeDocumentCount', String(includeDocumentCount));
+    _query.set('includeDocumentCount', String(includeDocumentCount));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1348,48 +1348,48 @@ export async function getKnowledgeKnowledgebaseOperations(client, knowledgeBaseI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, userId, type, status, interval, sourceId, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/operations';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/operations';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (Array.isArray(userId)) {
     for (const item of userId) {
-      if (item !== undefined && item !== null) query.append('userId', String(item));
+      if (item !== undefined && item !== null) _query.append('userId', String(item));
     }
   }
   if (Array.isArray(type)) {
     for (const item of type) {
-      if (item !== undefined && item !== null) query.append('type', String(item));
+      if (item !== undefined && item !== null) _query.append('type', String(item));
     }
   }
   if (Array.isArray(status)) {
     for (const item of status) {
-      if (item !== undefined && item !== null) query.append('status', String(item));
+      if (item !== undefined && item !== null) _query.append('status', String(item));
     }
   }
   if (interval !== undefined && interval !== null) {
-    query.set('interval', String(interval));
+    _query.set('interval', String(interval));
   }
   if (Array.isArray(sourceId)) {
     for (const item of sourceId) {
-      if (item !== undefined && item !== null) query.append('sourceId', String(item));
+      if (item !== undefined && item !== null) _query.append('sourceId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1405,16 +1405,16 @@ export async function getKnowledgeKnowledgebaseOperationsUsersQuery(client, know
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/operations/users/query';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/operations/users/query';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1431,22 +1431,22 @@ export async function getKnowledgeKnowledgebaseParseJob(client, knowledgeBaseId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/parse/jobs/{parseJobId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'parseJobId' + '}', encodeURIComponent(String(parseJobId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/parse/jobs/{parseJobId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'parseJobId' + '}', encodeURIComponent(String(parseJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1462,29 +1462,29 @@ export async function getKnowledgeKnowledgebaseSources(client, knowledgeBaseId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { type, expand, ids, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (type !== undefined && type !== null) {
-    query.set('type', String(type));
+    _query.set('type', String(type));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (Array.isArray(ids)) {
     for (const item of ids) {
-      if (item !== undefined && item !== null) query.append('ids', String(item));
+      if (item !== undefined && item !== null) _query.append('ids', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1501,22 +1501,22 @@ export async function getKnowledgeKnowledgebaseSourcesSalesforceSourceId(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources/salesforce/{sourceId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources/salesforce/{sourceId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1533,22 +1533,22 @@ export async function getKnowledgeKnowledgebaseSourcesServicenowSourceId(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources/servicenow/{sourceId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources/servicenow/{sourceId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1565,17 +1565,17 @@ export async function getKnowledgeKnowledgebaseSynchronizeJob(client, knowledgeB
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/synchronize/jobs/{syncJobId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'syncJobId' + '}', encodeURIComponent(String(syncJobId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/synchronize/jobs/{syncJobId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'syncJobId' + '}', encodeURIComponent(String(syncJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1592,26 +1592,26 @@ export async function getKnowledgeKnowledgebaseUnansweredGroup(client, knowledge
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { app, dateStart, dateEnd, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/unanswered/groups/{groupId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/unanswered/groups/{groupId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (app !== undefined && app !== null) {
-    query.set('app', String(app));
+    _query.set('app', String(app));
   }
   if (dateStart !== undefined && dateStart !== null) {
-    query.set('dateStart', String(dateStart));
+    _query.set('dateStart', String(dateStart));
   }
   if (dateEnd !== undefined && dateEnd !== null) {
-    query.set('dateEnd', String(dateEnd));
+    _query.set('dateEnd', String(dateEnd));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1629,27 +1629,27 @@ export async function getKnowledgeKnowledgebaseUnansweredGroupPhrasegroup(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { app, dateStart, dateEnd, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/unanswered/groups/{groupId}/phrasegroups/{phraseGroupId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
-  path = path.replace('{' + 'phraseGroupId' + '}', encodeURIComponent(String(phraseGroupId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/unanswered/groups/{groupId}/phrasegroups/{phraseGroupId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
+  _path = _path.replace('{' + 'phraseGroupId' + '}', encodeURIComponent(String(phraseGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (app !== undefined && app !== null) {
-    query.set('app', String(app));
+    _query.set('app', String(app));
   }
   if (dateStart !== undefined && dateStart !== null) {
-    query.set('dateStart', String(dateStart));
+    _query.set('dateStart', String(dateStart));
   }
   if (dateEnd !== undefined && dateEnd !== null) {
-    query.set('dateEnd', String(dateEnd));
+    _query.set('dateEnd', String(dateEnd));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1665,25 +1665,25 @@ export async function getKnowledgeKnowledgebaseUnansweredGroups(client, knowledg
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { app, dateStart, dateEnd, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/unanswered/groups';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/unanswered/groups';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (app !== undefined && app !== null) {
-    query.set('app', String(app));
+    _query.set('app', String(app));
   }
   if (dateStart !== undefined && dateStart !== null) {
-    query.set('dateStart', String(dateStart));
+    _query.set('dateStart', String(dateStart));
   }
   if (dateEnd !== undefined && dateEnd !== null) {
-    query.set('dateEnd', String(dateEnd));
+    _query.set('dateEnd', String(dateEnd));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1700,17 +1700,17 @@ export async function getKnowledgeKnowledgebaseUploadsUrlsJob(client, knowledgeB
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/uploads/urls/jobs/{jobId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/uploads/urls/jobs/{jobId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1725,42 +1725,42 @@ export async function getKnowledgeKnowledgebases(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, limit, pageSize, name, coreLanguage, published, sortBy, sortOrder, signal } = options || {};
-  const path = '/api/v2/knowledge/knowledgebases';
+  const _path = '/api/v2/knowledge/knowledgebases';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (limit !== undefined && limit !== null) {
-    query.set('limit', String(limit));
+    _query.set('limit', String(limit));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (coreLanguage !== undefined && coreLanguage !== null) {
-    query.set('coreLanguage', String(coreLanguage));
+    _query.set('coreLanguage', String(coreLanguage));
   }
   if (published !== undefined && published !== null) {
-    query.set('published', String(published));
+    _query.set('published', String(published));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1776,16 +1776,16 @@ export async function getKnowledgeSetting(client, knowledgeSettingId, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/settings/{knowledgeSettingId}';
-  path = path.replace('{' + 'knowledgeSettingId' + '}', encodeURIComponent(String(knowledgeSettingId)));
+  let _path = '/api/v2/knowledge/settings/{knowledgeSettingId}';
+  _path = _path.replace('{' + 'knowledgeSettingId' + '}', encodeURIComponent(String(knowledgeSettingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1800,36 +1800,36 @@ export async function getKnowledgeSettings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, name, sourceId, sortBy, sortOrder, signal } = options || {};
-  const path = '/api/v2/knowledge/settings';
+  const _path = '/api/v2/knowledge/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (sourceId !== undefined && sourceId !== null) {
-    query.set('sourceId', String(sourceId));
+    _query.set('sourceId', String(sourceId));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1845,21 +1845,21 @@ export async function getKnowledgeSource(client, sourceId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/knowledge/sources/{sourceId}';
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  let _path = '/api/v2/knowledge/sources/{sourceId}';
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1876,17 +1876,17 @@ export async function getKnowledgeSourceSynchronization(client, sourceId, synchr
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/sources/{sourceId}/synchronizations/{synchronizationId}';
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
-  path = path.replace('{' + 'synchronizationId' + '}', encodeURIComponent(String(synchronizationId)));
+  let _path = '/api/v2/knowledge/sources/{sourceId}/synchronizations/{synchronizationId}';
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  _path = _path.replace('{' + 'synchronizationId' + '}', encodeURIComponent(String(synchronizationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1904,18 +1904,18 @@ export async function getKnowledgeSourceSynchronizationDeletion(client, sourceId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/sources/{sourceId}/synchronizations/{synchronizationId}/deletions/{fileId}';
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
-  path = path.replace('{' + 'synchronizationId' + '}', encodeURIComponent(String(synchronizationId)));
-  path = path.replace('{' + 'fileId' + '}', encodeURIComponent(String(fileId)));
+  let _path = '/api/v2/knowledge/sources/{sourceId}/synchronizations/{synchronizationId}/deletions/{fileId}';
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  _path = _path.replace('{' + 'synchronizationId' + '}', encodeURIComponent(String(synchronizationId)));
+  _path = _path.replace('{' + 'fileId' + '}', encodeURIComponent(String(fileId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1932,26 +1932,26 @@ export async function getKnowledgeSourceSynchronizationDeletions(client, sourceI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, signal } = options || {};
-  let path = '/api/v2/knowledge/sources/{sourceId}/synchronizations/{synchronizationId}/deletions';
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
-  path = path.replace('{' + 'synchronizationId' + '}', encodeURIComponent(String(synchronizationId)));
+  let _path = '/api/v2/knowledge/sources/{sourceId}/synchronizations/{synchronizationId}/deletions';
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  _path = _path.replace('{' + 'synchronizationId' + '}', encodeURIComponent(String(synchronizationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1969,18 +1969,18 @@ export async function getKnowledgeSourceSynchronizationUpload(client, sourceId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/sources/{sourceId}/synchronizations/{synchronizationId}/uploads/{fileId}';
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
-  path = path.replace('{' + 'synchronizationId' + '}', encodeURIComponent(String(synchronizationId)));
-  path = path.replace('{' + 'fileId' + '}', encodeURIComponent(String(fileId)));
+  let _path = '/api/v2/knowledge/sources/{sourceId}/synchronizations/{synchronizationId}/uploads/{fileId}';
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  _path = _path.replace('{' + 'synchronizationId' + '}', encodeURIComponent(String(synchronizationId)));
+  _path = _path.replace('{' + 'fileId' + '}', encodeURIComponent(String(fileId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1997,26 +1997,26 @@ export async function getKnowledgeSourceSynchronizationUploads(client, sourceId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, signal } = options || {};
-  let path = '/api/v2/knowledge/sources/{sourceId}/synchronizations/{synchronizationId}/uploads';
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
-  path = path.replace('{' + 'synchronizationId' + '}', encodeURIComponent(String(synchronizationId)));
+  let _path = '/api/v2/knowledge/sources/{sourceId}/synchronizations/{synchronizationId}/uploads';
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  _path = _path.replace('{' + 'synchronizationId' + '}', encodeURIComponent(String(synchronizationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2032,25 +2032,25 @@ export async function getKnowledgeSourceSynchronizations(client, sourceId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, signal } = options || {};
-  let path = '/api/v2/knowledge/sources/{sourceId}/synchronizations';
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  let _path = '/api/v2/knowledge/sources/{sourceId}/synchronizations';
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2065,20 +2065,20 @@ export async function getKnowledgeSources(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/knowledge/sources';
+  const _path = '/api/v2/knowledge/sources';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2093,24 +2093,24 @@ export async function getKnowledgeSourcesSynchronizations(client, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, signal } = options || {};
-  const path = '/api/v2/knowledge/sources/synchronizations';
+  const _path = '/api/v2/knowledge/sources/synchronizations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2125,27 +2125,27 @@ export async function getKnowledgeSourcesTags(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, tagName, sourceIds, signal } = options || {};
-  const path = '/api/v2/knowledge/sources/tags';
+  const _path = '/api/v2/knowledge/sources/tags';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (tagName !== undefined && tagName !== null) {
-    query.set('tagName', String(tagName));
+    _query.set('tagName', String(tagName));
   }
   if (sourceIds !== undefined && sourceIds !== null) {
-    query.set('sourceIds', String(sourceIds));
+    _query.set('sourceIds', String(sourceIds));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2184,24 +2184,24 @@ export async function getKnowledgeSourcesTagsGrouped(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, tagName, signal } = options || {};
-  const path = '/api/v2/knowledge/sources/tags/grouped';
+  const _path = '/api/v2/knowledge/sources/tags/grouped';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (tagName !== undefined && tagName !== null) {
-    query.set('tagName', String(tagName));
+    _query.set('tagName', String(tagName));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2242,16 +2242,16 @@ export async function patchKnowledgeConnection(client, connectionId, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/connections/{connectionId}';
-  path = path.replace('{' + 'connectionId' + '}', encodeURIComponent(String(connectionId)));
+  let _path = '/api/v2/knowledge/connections/{connectionId}';
+  _path = _path.replace('{' + 'connectionId' + '}', encodeURIComponent(String(connectionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2270,17 +2270,17 @@ export async function patchKnowledgeGuestSessionDocumentsSearchSearchId(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/guest/sessions/{sessionId}/documents/search/{searchId}';
-  path = path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
-  path = path.replace('{' + 'searchId' + '}', encodeURIComponent(String(searchId)));
+  let _path = '/api/v2/knowledge/guest/sessions/{sessionId}/documents/search/{searchId}';
+  _path = _path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
+  _path = _path.replace('{' + 'searchId' + '}', encodeURIComponent(String(searchId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2298,16 +2298,16 @@ export async function patchKnowledgeKnowledgebase(client, knowledgeBaseId, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2326,17 +2326,17 @@ export async function patchKnowledgeKnowledgebaseCategory(client, knowledgeBaseI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/categories/{categoryId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'categoryId' + '}', encodeURIComponent(String(categoryId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/categories/{categoryId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'categoryId' + '}', encodeURIComponent(String(categoryId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2355,17 +2355,17 @@ export async function patchKnowledgeKnowledgebaseChunksSearchSearchId(client, kn
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/chunks/search/{searchId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'searchId' + '}', encodeURIComponent(String(searchId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/chunks/search/{searchId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'searchId' + '}', encodeURIComponent(String(searchId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2384,17 +2384,17 @@ export async function patchKnowledgeKnowledgebaseDocument(client, knowledgeBaseI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2414,18 +2414,18 @@ export async function patchKnowledgeKnowledgebaseDocumentFeedbackFeedbackId(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/feedback/{feedbackId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
-  path = path.replace('{' + 'feedbackId' + '}', encodeURIComponent(String(feedbackId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/feedback/{feedbackId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  _path = _path.replace('{' + 'feedbackId' + '}', encodeURIComponent(String(feedbackId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2445,18 +2445,18 @@ export async function patchKnowledgeKnowledgebaseDocumentVariation(client, docum
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/variations/{documentVariationId}';
-  path = path.replace('{' + 'documentVariationId' + '}', encodeURIComponent(String(documentVariationId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/variations/{documentVariationId}';
+  _path = _path.replace('{' + 'documentVariationId' + '}', encodeURIComponent(String(documentVariationId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2475,17 +2475,17 @@ export async function patchKnowledgeKnowledgebaseDocumentsSearchSearchId(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/search/{searchId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'searchId' + '}', encodeURIComponent(String(searchId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/search/{searchId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'searchId' + '}', encodeURIComponent(String(searchId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2504,17 +2504,17 @@ export async function patchKnowledgeKnowledgebaseImportJob(client, knowledgeBase
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/import/jobs/{importJobId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'importJobId' + '}', encodeURIComponent(String(importJobId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/import/jobs/{importJobId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'importJobId' + '}', encodeURIComponent(String(importJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2533,17 +2533,17 @@ export async function patchKnowledgeKnowledgebaseLabel(client, knowledgeBaseId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/labels/{labelId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'labelId' + '}', encodeURIComponent(String(labelId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/labels/{labelId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'labelId' + '}', encodeURIComponent(String(labelId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2562,17 +2562,17 @@ export async function patchKnowledgeKnowledgebaseParseJob(client, knowledgeBaseI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/parse/jobs/{parseJobId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'parseJobId' + '}', encodeURIComponent(String(parseJobId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/parse/jobs/{parseJobId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'parseJobId' + '}', encodeURIComponent(String(parseJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2591,17 +2591,17 @@ export async function patchKnowledgeKnowledgebaseSynchronizeJob(client, knowledg
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/synchronize/jobs/{syncJobId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'syncJobId' + '}', encodeURIComponent(String(syncJobId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/synchronize/jobs/{syncJobId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'syncJobId' + '}', encodeURIComponent(String(syncJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2621,18 +2621,18 @@ export async function patchKnowledgeKnowledgebaseUnansweredGroupPhrasegroup(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/unanswered/groups/{groupId}/phrasegroups/{phraseGroupId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
-  path = path.replace('{' + 'phraseGroupId' + '}', encodeURIComponent(String(phraseGroupId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/unanswered/groups/{groupId}/phrasegroups/{phraseGroupId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
+  _path = _path.replace('{' + 'phraseGroupId' + '}', encodeURIComponent(String(phraseGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2650,16 +2650,16 @@ export async function patchKnowledgeSetting(client, knowledgeSettingId, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/settings/{knowledgeSettingId}';
-  path = path.replace('{' + 'knowledgeSettingId' + '}', encodeURIComponent(String(knowledgeSettingId)));
+  let _path = '/api/v2/knowledge/settings/{knowledgeSettingId}';
+  _path = _path.replace('{' + 'knowledgeSettingId' + '}', encodeURIComponent(String(knowledgeSettingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2678,17 +2678,17 @@ export async function patchKnowledgeSourceSynchronization(client, sourceId, sync
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/sources/{sourceId}/synchronizations/{synchronizationId}';
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
-  path = path.replace('{' + 'synchronizationId' + '}', encodeURIComponent(String(synchronizationId)));
+  let _path = '/api/v2/knowledge/sources/{sourceId}/synchronizations/{synchronizationId}';
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  _path = _path.replace('{' + 'synchronizationId' + '}', encodeURIComponent(String(synchronizationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2705,15 +2705,15 @@ export async function postKnowledgeConnections(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/knowledge/connections';
+  const _path = '/api/v2/knowledge/connections';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2730,15 +2730,15 @@ export async function postKnowledgeDocumentuploads(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/knowledge/documentuploads';
+  const _path = '/api/v2/knowledge/documentuploads';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2757,17 +2757,17 @@ export async function postKnowledgeGuestSessionDocumentCopies(client, sessionId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/guest/sessions/{sessionId}/documents/{documentId}/copies';
-  path = path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  let _path = '/api/v2/knowledge/guest/sessions/{sessionId}/documents/{documentId}/copies';
+  _path = _path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2786,17 +2786,17 @@ export async function postKnowledgeGuestSessionDocumentFeedback(client, sessionI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/guest/sessions/{sessionId}/documents/{documentId}/feedback';
-  path = path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  let _path = '/api/v2/knowledge/guest/sessions/{sessionId}/documents/{documentId}/feedback';
+  _path = _path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2815,17 +2815,17 @@ export async function postKnowledgeGuestSessionDocumentViews(client, sessionId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/guest/sessions/{sessionId}/documents/{documentId}/views';
-  path = path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  let _path = '/api/v2/knowledge/guest/sessions/{sessionId}/documents/{documentId}/views';
+  _path = _path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2843,16 +2843,16 @@ export async function postKnowledgeGuestSessionDocumentsAnswers(client, sessionI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/guest/sessions/{sessionId}/documents/answers';
-  path = path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
+  let _path = '/api/v2/knowledge/guest/sessions/{sessionId}/documents/answers';
+  _path = _path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2870,16 +2870,16 @@ export async function postKnowledgeGuestSessionDocumentsPresentations(client, se
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/guest/sessions/{sessionId}/documents/presentations';
-  path = path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
+  let _path = '/api/v2/knowledge/guest/sessions/{sessionId}/documents/presentations';
+  _path = _path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2897,21 +2897,21 @@ export async function postKnowledgeGuestSessionDocumentsSearch(client, sessionId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/knowledge/guest/sessions/{sessionId}/documents/search';
-  path = path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
+  let _path = '/api/v2/knowledge/guest/sessions/{sessionId}/documents/search';
+  _path = _path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2929,16 +2929,16 @@ export async function postKnowledgeGuestSessionDocumentsSearchSuggestions(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/guest/sessions/{sessionId}/documents/search/suggestions';
-  path = path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
+  let _path = '/api/v2/knowledge/guest/sessions/{sessionId}/documents/search/suggestions';
+  _path = _path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2955,15 +2955,15 @@ export async function postKnowledgeGuestSessions(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/knowledge/guest/sessions';
+  const _path = '/api/v2/knowledge/guest/sessions';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2981,16 +2981,16 @@ export async function postKnowledgeKnowledgebaseCategories(client, knowledgeBase
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/categories';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/categories';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3008,16 +3008,16 @@ export async function postKnowledgeKnowledgebaseChunksSearch(client, knowledgeBa
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/chunks/search';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/chunks/search';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3036,17 +3036,17 @@ export async function postKnowledgeKnowledgebaseDocumentCopies(client, knowledge
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/copies';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/copies';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3065,17 +3065,17 @@ export async function postKnowledgeKnowledgebaseDocumentFeedback(client, knowled
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/feedback';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/feedback';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3094,17 +3094,17 @@ export async function postKnowledgeKnowledgebaseDocumentVariations(client, knowl
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/variations';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/variations';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3123,17 +3123,17 @@ export async function postKnowledgeKnowledgebaseDocumentVersions(client, knowled
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/versions';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/versions';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3152,17 +3152,17 @@ export async function postKnowledgeKnowledgebaseDocumentViews(client, knowledgeB
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/views';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/{documentId}/views';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3180,16 +3180,16 @@ export async function postKnowledgeKnowledgebaseDocuments(client, knowledgeBaseI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3207,16 +3207,16 @@ export async function postKnowledgeKnowledgebaseDocumentsAnswers(client, knowled
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/answers';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/answers';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3234,16 +3234,16 @@ export async function postKnowledgeKnowledgebaseDocumentsBulkRemove(client, know
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/bulk/remove';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/bulk/remove';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3261,16 +3261,16 @@ export async function postKnowledgeKnowledgebaseDocumentsBulkUpdate(client, know
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/bulk/update';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/bulk/update';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3288,16 +3288,16 @@ export async function postKnowledgeKnowledgebaseDocumentsPresentations(client, k
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/presentations';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/presentations';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3315,21 +3315,21 @@ export async function postKnowledgeKnowledgebaseDocumentsQuery(client, knowledge
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/query';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/query';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3347,21 +3347,21 @@ export async function postKnowledgeKnowledgebaseDocumentsSearch(client, knowledg
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/search';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/search';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3379,16 +3379,16 @@ export async function postKnowledgeKnowledgebaseDocumentsSearchSuggestions(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/search/suggestions';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/search/suggestions';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3406,16 +3406,16 @@ export async function postKnowledgeKnowledgebaseDocumentsVersionsBulkAdd(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/versions/bulk/add';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/documents/versions/bulk/add';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3433,16 +3433,16 @@ export async function postKnowledgeKnowledgebaseExportJobs(client, knowledgeBase
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/export/jobs';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/export/jobs';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3460,16 +3460,16 @@ export async function postKnowledgeKnowledgebaseImportJobs(client, knowledgeBase
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/import/jobs';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/import/jobs';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3487,16 +3487,16 @@ export async function postKnowledgeKnowledgebaseLabels(client, knowledgeBaseId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/labels';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/labels';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3515,17 +3515,17 @@ export async function postKnowledgeKnowledgebaseParseJobImport(client, knowledge
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/parse/jobs/{parseJobId}/import';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'parseJobId' + '}', encodeURIComponent(String(parseJobId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/parse/jobs/{parseJobId}/import';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'parseJobId' + '}', encodeURIComponent(String(parseJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3543,16 +3543,16 @@ export async function postKnowledgeKnowledgebaseParseJobs(client, knowledgeBaseI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/parse/jobs';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/parse/jobs';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3570,16 +3570,16 @@ export async function postKnowledgeKnowledgebaseSourcesSalesforce(client, knowle
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources/salesforce';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources/salesforce';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3598,17 +3598,17 @@ export async function postKnowledgeKnowledgebaseSourcesSalesforceSourceIdSync(cl
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources/salesforce/{sourceId}/sync';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources/salesforce/{sourceId}/sync';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3626,16 +3626,16 @@ export async function postKnowledgeKnowledgebaseSourcesServicenow(client, knowle
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources/servicenow';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources/servicenow';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3654,17 +3654,17 @@ export async function postKnowledgeKnowledgebaseSourcesServicenowSourceIdSync(cl
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources/servicenow/{sourceId}/sync';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources/servicenow/{sourceId}/sync';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3682,16 +3682,16 @@ export async function postKnowledgeKnowledgebaseSynchronizeJobs(client, knowledg
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/synchronize/jobs';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/synchronize/jobs';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3709,16 +3709,16 @@ export async function postKnowledgeKnowledgebaseUploadsUrlsJobs(client, knowledg
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/uploads/urls/jobs';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/uploads/urls/jobs';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3735,15 +3735,15 @@ export async function postKnowledgeKnowledgebases(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/knowledge/knowledgebases';
+  const _path = '/api/v2/knowledge/knowledgebases';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3760,15 +3760,15 @@ export async function postKnowledgeSearch(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/knowledge/search';
+  const _path = '/api/v2/knowledge/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3785,15 +3785,15 @@ export async function postKnowledgeSearchPreview(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/knowledge/search/preview';
+  const _path = '/api/v2/knowledge/search/preview';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3810,15 +3810,15 @@ export async function postKnowledgeSettings(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/knowledge/settings';
+  const _path = '/api/v2/knowledge/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3837,17 +3837,17 @@ export async function postKnowledgeSourceSynchronizationDeletions(client, source
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/sources/{sourceId}/synchronizations/{synchronizationId}/deletions';
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
-  path = path.replace('{' + 'synchronizationId' + '}', encodeURIComponent(String(synchronizationId)));
+  let _path = '/api/v2/knowledge/sources/{sourceId}/synchronizations/{synchronizationId}/deletions';
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  _path = _path.replace('{' + 'synchronizationId' + '}', encodeURIComponent(String(synchronizationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3866,17 +3866,17 @@ export async function postKnowledgeSourceSynchronizationUploads(client, sourceId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/sources/{sourceId}/synchronizations/{synchronizationId}/uploads';
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
-  path = path.replace('{' + 'synchronizationId' + '}', encodeURIComponent(String(synchronizationId)));
+  let _path = '/api/v2/knowledge/sources/{sourceId}/synchronizations/{synchronizationId}/uploads';
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  _path = _path.replace('{' + 'synchronizationId' + '}', encodeURIComponent(String(synchronizationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3894,16 +3894,16 @@ export async function postKnowledgeSourceSynchronizations(client, sourceId, body
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/sources/{sourceId}/synchronizations';
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  let _path = '/api/v2/knowledge/sources/{sourceId}/synchronizations';
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3920,15 +3920,15 @@ export async function postKnowledgeSources(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/knowledge/sources';
+  const _path = '/api/v2/knowledge/sources';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3945,15 +3945,15 @@ export async function postKnowledgeSourcesFilesCounts(client, body, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/knowledge/sources/files/counts';
+  const _path = '/api/v2/knowledge/sources/files/counts';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3972,17 +3972,17 @@ export async function putKnowledgeKnowledgebaseSourcesSalesforceSourceId(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources/salesforce/{sourceId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources/salesforce/{sourceId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4001,17 +4001,17 @@ export async function putKnowledgeKnowledgebaseSourcesServicenowSourceId(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources/servicenow/{sourceId}';
-  path = path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  let _path = '/api/v2/knowledge/knowledgebases/{knowledgeBaseId}/sources/servicenow/{sourceId}';
+  _path = _path.replace('{' + 'knowledgeBaseId' + '}', encodeURIComponent(String(knowledgeBaseId)));
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4029,16 +4029,16 @@ export async function putKnowledgeSource(client, sourceId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/knowledge/sources/{sourceId}';
-  path = path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
+  let _path = '/api/v2/knowledge/sources/{sourceId}';
+  _path = _path.replace('{' + 'sourceId' + '}', encodeURIComponent(String(sourceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

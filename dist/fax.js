@@ -11,16 +11,16 @@ export async function deleteFaxDocument(client, documentId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/fax/documents/{documentId}';
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  let _path = '/api/v2/fax/documents/{documentId}';
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,16 +36,16 @@ export async function getFaxDocument(client, documentId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/fax/documents/{documentId}';
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  let _path = '/api/v2/fax/documents/{documentId}';
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -61,16 +61,16 @@ export async function getFaxDocumentContent(client, documentId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/fax/documents/{documentId}/content';
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  let _path = '/api/v2/fax/documents/{documentId}/content';
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -85,21 +85,21 @@ export async function getFaxDocuments(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/fax/documents';
+  const _path = '/api/v2/fax/documents';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -141,16 +141,16 @@ export async function getFaxFaxIdStatus(client, faxId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/fax/{faxId}/status';
-  path = path.replace('{' + 'faxId' + '}', encodeURIComponent(String(faxId)));
+  let _path = '/api/v2/fax/{faxId}/status';
+  _path = _path.replace('{' + 'faxId' + '}', encodeURIComponent(String(faxId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -165,15 +165,15 @@ export async function getFaxSettings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/fax/settings';
+  const _path = '/api/v2/fax/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -188,15 +188,15 @@ export async function getFaxSummary(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/fax/summary';
+  const _path = '/api/v2/fax/summary';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -213,16 +213,16 @@ export async function putFaxDocument(client, documentId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/fax/documents/{documentId}';
-  path = path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
+  let _path = '/api/v2/fax/documents/{documentId}';
+  _path = _path.replace('{' + 'documentId' + '}', encodeURIComponent(String(documentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -239,15 +239,15 @@ export async function putFaxSettings(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/fax/settings';
+  const _path = '/api/v2/fax/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

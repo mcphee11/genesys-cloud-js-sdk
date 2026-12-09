@@ -11,16 +11,16 @@ export async function deleteOauthClient(client, clientId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/oauth/clients/{clientId}';
-  path = path.replace('{' + 'clientId' + '}', encodeURIComponent(String(clientId)));
+  let _path = '/api/v2/oauth/clients/{clientId}';
+  _path = _path.replace('{' + 'clientId' + '}', encodeURIComponent(String(clientId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,19 +36,19 @@ export async function getOauthAuthorization(client, clientId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { acceptLanguage, signal } = options || {};
-  let path = '/api/v2/oauth/authorizations/{clientId}';
-  path = path.replace('{' + 'clientId' + '}', encodeURIComponent(String(clientId)));
+  let _path = '/api/v2/oauth/authorizations/{clientId}';
+  _path = _path.replace('{' + 'clientId' + '}', encodeURIComponent(String(clientId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
   if (acceptLanguage !== undefined && acceptLanguage !== null) {
-    headers['Accept-Language'] = String(acceptLanguage);
+    _headers['Accept-Language'] = String(acceptLanguage);
   }
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -63,18 +63,18 @@ export async function getOauthAuthorizations(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { acceptLanguage, signal } = options || {};
-  const path = '/api/v2/oauth/authorizations';
+  const _path = '/api/v2/oauth/authorizations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
   if (acceptLanguage !== undefined && acceptLanguage !== null) {
-    headers['Accept-Language'] = String(acceptLanguage);
+    _headers['Accept-Language'] = String(acceptLanguage);
   }
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -90,16 +90,16 @@ export async function getOauthClient(client, clientId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/oauth/clients/{clientId}';
-  path = path.replace('{' + 'clientId' + '}', encodeURIComponent(String(clientId)));
+  let _path = '/api/v2/oauth/clients/{clientId}';
+  _path = _path.replace('{' + 'clientId' + '}', encodeURIComponent(String(clientId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -119,17 +119,17 @@ export async function getOauthClientUsageQueryResult(client, executionId, client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/oauth/clients/{clientId}/usage/query/results/{executionId}';
-  path = path.replace('{' + 'executionId' + '}', encodeURIComponent(String(executionId)));
-  path = path.replace('{' + 'clientId' + '}', encodeURIComponent(String(clientId)));
+  let _path = '/api/v2/oauth/clients/{clientId}/usage/query/results/{executionId}';
+  _path = _path.replace('{' + 'executionId' + '}', encodeURIComponent(String(executionId)));
+  _path = _path.replace('{' + 'clientId' + '}', encodeURIComponent(String(clientId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -148,19 +148,19 @@ export async function getOauthClientUsageSummary(client, clientId, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { days, signal } = options || {};
-  let path = '/api/v2/oauth/clients/{clientId}/usage/summary';
-  path = path.replace('{' + 'clientId' + '}', encodeURIComponent(String(clientId)));
+  let _path = '/api/v2/oauth/clients/{clientId}/usage/summary';
+  _path = _path.replace('{' + 'clientId' + '}', encodeURIComponent(String(clientId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (days !== undefined && days !== null) {
-    query.set('days', String(days));
+    _query.set('days', String(days));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -175,15 +175,15 @@ export async function getOauthClients(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/oauth/clients';
+  const _path = '/api/v2/oauth/clients';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -199,19 +199,19 @@ export async function getOauthScope(client, scopeId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { acceptLanguage, signal } = options || {};
-  let path = '/api/v2/oauth/scopes/{scopeId}';
-  path = path.replace('{' + 'scopeId' + '}', encodeURIComponent(String(scopeId)));
+  let _path = '/api/v2/oauth/scopes/{scopeId}';
+  _path = _path.replace('{' + 'scopeId' + '}', encodeURIComponent(String(scopeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
   if (acceptLanguage !== undefined && acceptLanguage !== null) {
-    headers['Accept-Language'] = String(acceptLanguage);
+    _headers['Accept-Language'] = String(acceptLanguage);
   }
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -226,18 +226,18 @@ export async function getOauthScopes(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { acceptLanguage, signal } = options || {};
-  const path = '/api/v2/oauth/scopes';
+  const _path = '/api/v2/oauth/scopes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
   if (acceptLanguage !== undefined && acceptLanguage !== null) {
-    headers['Accept-Language'] = String(acceptLanguage);
+    _headers['Accept-Language'] = String(acceptLanguage);
   }
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -255,16 +255,16 @@ export async function postOauthClientSecret(client, clientId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/oauth/clients/{clientId}/secret';
-  path = path.replace('{' + 'clientId' + '}', encodeURIComponent(String(clientId)));
+  let _path = '/api/v2/oauth/clients/{clientId}/secret';
+  _path = _path.replace('{' + 'clientId' + '}', encodeURIComponent(String(clientId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -284,16 +284,16 @@ export async function postOauthClientUsageQuery(client, clientId, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/oauth/clients/{clientId}/usage/query';
-  path = path.replace('{' + 'clientId' + '}', encodeURIComponent(String(clientId)));
+  let _path = '/api/v2/oauth/clients/{clientId}/usage/query';
+  _path = _path.replace('{' + 'clientId' + '}', encodeURIComponent(String(clientId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -316,15 +316,15 @@ export async function postOauthClients(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/oauth/clients';
+  const _path = '/api/v2/oauth/clients';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -342,16 +342,16 @@ export async function putOauthClient(client, clientId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/oauth/clients/{clientId}';
-  path = path.replace('{' + 'clientId' + '}', encodeURIComponent(String(clientId)));
+  let _path = '/api/v2/oauth/clients/{clientId}';
+  _path = _path.replace('{' + 'clientId' + '}', encodeURIComponent(String(clientId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

@@ -11,16 +11,16 @@ export async function deleteSocialmediaEscalationrule(client, escalationRuleId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/socialmedia/escalationrules/{escalationRuleId}';
-  path = path.replace('{' + 'escalationRuleId' + '}', encodeURIComponent(String(escalationRuleId)));
+  let _path = '/api/v2/socialmedia/escalationrules/{escalationRuleId}';
+  _path = _path.replace('{' + 'escalationRuleId' + '}', encodeURIComponent(String(escalationRuleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,19 +36,19 @@ export async function deleteSocialmediaTopic(client, topicId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { hardDelete, signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (hardDelete !== undefined && hardDelete !== null) {
-    query.set('hardDelete', String(hardDelete));
+    _query.set('hardDelete', String(hardDelete));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -65,20 +65,20 @@ export async function deleteSocialmediaTopicDataingestionrulesFacebookFacebookIn
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { hardDelete, signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/facebook/{facebookIngestionRuleId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'facebookIngestionRuleId' + '}', encodeURIComponent(String(facebookIngestionRuleId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/facebook/{facebookIngestionRuleId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'facebookIngestionRuleId' + '}', encodeURIComponent(String(facebookIngestionRuleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (hardDelete !== undefined && hardDelete !== null) {
-    query.set('hardDelete', String(hardDelete));
+    _query.set('hardDelete', String(hardDelete));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -95,20 +95,20 @@ export async function deleteSocialmediaTopicDataingestionrulesInstagramInstagram
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { hardDelete, signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/instagram/{instagramIngestionRuleId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'instagramIngestionRuleId' + '}', encodeURIComponent(String(instagramIngestionRuleId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/instagram/{instagramIngestionRuleId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'instagramIngestionRuleId' + '}', encodeURIComponent(String(instagramIngestionRuleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (hardDelete !== undefined && hardDelete !== null) {
-    query.set('hardDelete', String(hardDelete));
+    _query.set('hardDelete', String(hardDelete));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -125,20 +125,20 @@ export async function deleteSocialmediaTopicDataingestionrulesOpenOpenId(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { hardDelete, signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/open/{openId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'openId' + '}', encodeURIComponent(String(openId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/open/{openId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'openId' + '}', encodeURIComponent(String(openId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (hardDelete !== undefined && hardDelete !== null) {
-    query.set('hardDelete', String(hardDelete));
+    _query.set('hardDelete', String(hardDelete));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -155,20 +155,20 @@ export async function deleteSocialmediaTopicDataingestionrulesTwitterTwitterInge
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { hardDelete, signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/twitter/{twitterIngestionRuleId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'twitterIngestionRuleId' + '}', encodeURIComponent(String(twitterIngestionRuleId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/twitter/{twitterIngestionRuleId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'twitterIngestionRuleId' + '}', encodeURIComponent(String(twitterIngestionRuleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (hardDelete !== undefined && hardDelete !== null) {
-    query.set('hardDelete', String(hardDelete));
+    _query.set('hardDelete', String(hardDelete));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -184,16 +184,16 @@ export async function getSocialmediaAnalyticsAggregatesJob(client, jobId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/socialmedia/analytics/aggregates/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/socialmedia/analytics/aggregates/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -209,19 +209,19 @@ export async function getSocialmediaAnalyticsAggregatesJobResults(client, jobId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/socialmedia/analytics/aggregates/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/socialmedia/analytics/aggregates/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -237,16 +237,16 @@ export async function getSocialmediaAnalyticsMessagesJob(client, jobId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/socialmedia/analytics/messages/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/socialmedia/analytics/messages/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -262,19 +262,19 @@ export async function getSocialmediaAnalyticsMessagesJobResults(client, jobId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, signal } = options || {};
-  let path = '/api/v2/socialmedia/analytics/messages/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/socialmedia/analytics/messages/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -290,19 +290,19 @@ export async function getSocialmediaEscalationrule(client, escalationRuleId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/socialmedia/escalationrules/{escalationRuleId}';
-  path = path.replace('{' + 'escalationRuleId' + '}', encodeURIComponent(String(escalationRuleId)));
+  let _path = '/api/v2/socialmedia/escalationrules/{escalationRuleId}';
+  _path = _path.replace('{' + 'escalationRuleId' + '}', encodeURIComponent(String(escalationRuleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -318,24 +318,24 @@ export async function getSocialmediaEscalationrules(client, divisionId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  const path = '/api/v2/socialmedia/escalationrules';
+  const _path = '/api/v2/socialmedia/escalationrules';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (divisionId !== undefined && divisionId !== null) {
-    query.set('divisionId', String(divisionId));
+    _query.set('divisionId', String(divisionId));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -376,19 +376,19 @@ export async function getSocialmediaTopic(client, topicId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeDeleted, signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeDeleted !== undefined && includeDeleted !== null) {
-    query.set('includeDeleted', String(includeDeleted));
+    _query.set('includeDeleted', String(includeDeleted));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -404,25 +404,25 @@ export async function getSocialmediaTopicDataingestionrules(client, topicId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, includeDeleted, signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (includeDeleted !== undefined && includeDeleted !== null) {
-    query.set('includeDeleted', String(includeDeleted));
+    _query.set('includeDeleted', String(includeDeleted));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -464,20 +464,20 @@ export async function getSocialmediaTopicDataingestionrulesFacebookFacebookInges
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeDeleted, signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/facebook/{facebookIngestionRuleId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'facebookIngestionRuleId' + '}', encodeURIComponent(String(facebookIngestionRuleId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/facebook/{facebookIngestionRuleId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'facebookIngestionRuleId' + '}', encodeURIComponent(String(facebookIngestionRuleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeDeleted !== undefined && includeDeleted !== null) {
-    query.set('includeDeleted', String(includeDeleted));
+    _query.set('includeDeleted', String(includeDeleted));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -495,21 +495,21 @@ export async function getSocialmediaTopicDataingestionrulesFacebookFacebookInges
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeDeleted, signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/facebook/{facebookIngestionRuleId}/versions/{dataIngestionRuleVersion}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'facebookIngestionRuleId' + '}', encodeURIComponent(String(facebookIngestionRuleId)));
-  path = path.replace('{' + 'dataIngestionRuleVersion' + '}', encodeURIComponent(String(dataIngestionRuleVersion)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/facebook/{facebookIngestionRuleId}/versions/{dataIngestionRuleVersion}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'facebookIngestionRuleId' + '}', encodeURIComponent(String(facebookIngestionRuleId)));
+  _path = _path.replace('{' + 'dataIngestionRuleVersion' + '}', encodeURIComponent(String(dataIngestionRuleVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeDeleted !== undefined && includeDeleted !== null) {
-    query.set('includeDeleted', String(includeDeleted));
+    _query.set('includeDeleted', String(includeDeleted));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -526,26 +526,26 @@ export async function getSocialmediaTopicDataingestionrulesFacebookFacebookInges
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, includeDeleted, signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/facebook/{facebookIngestionRuleId}/versions';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'facebookIngestionRuleId' + '}', encodeURIComponent(String(facebookIngestionRuleId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/facebook/{facebookIngestionRuleId}/versions';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'facebookIngestionRuleId' + '}', encodeURIComponent(String(facebookIngestionRuleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (includeDeleted !== undefined && includeDeleted !== null) {
-    query.set('includeDeleted', String(includeDeleted));
+    _query.set('includeDeleted', String(includeDeleted));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -588,20 +588,20 @@ export async function getSocialmediaTopicDataingestionrulesInstagramInstagramIng
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeDeleted, signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/instagram/{instagramIngestionRuleId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'instagramIngestionRuleId' + '}', encodeURIComponent(String(instagramIngestionRuleId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/instagram/{instagramIngestionRuleId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'instagramIngestionRuleId' + '}', encodeURIComponent(String(instagramIngestionRuleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeDeleted !== undefined && includeDeleted !== null) {
-    query.set('includeDeleted', String(includeDeleted));
+    _query.set('includeDeleted', String(includeDeleted));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -619,21 +619,21 @@ export async function getSocialmediaTopicDataingestionrulesInstagramInstagramIng
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeDeleted, signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/instagram/{instagramIngestionRuleId}/versions/{dataIngestionRuleVersion}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'instagramIngestionRuleId' + '}', encodeURIComponent(String(instagramIngestionRuleId)));
-  path = path.replace('{' + 'dataIngestionRuleVersion' + '}', encodeURIComponent(String(dataIngestionRuleVersion)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/instagram/{instagramIngestionRuleId}/versions/{dataIngestionRuleVersion}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'instagramIngestionRuleId' + '}', encodeURIComponent(String(instagramIngestionRuleId)));
+  _path = _path.replace('{' + 'dataIngestionRuleVersion' + '}', encodeURIComponent(String(dataIngestionRuleVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeDeleted !== undefined && includeDeleted !== null) {
-    query.set('includeDeleted', String(includeDeleted));
+    _query.set('includeDeleted', String(includeDeleted));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -650,26 +650,26 @@ export async function getSocialmediaTopicDataingestionrulesInstagramInstagramIng
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, includeDeleted, signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/instagram/{instagramIngestionRuleId}/versions';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'instagramIngestionRuleId' + '}', encodeURIComponent(String(instagramIngestionRuleId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/instagram/{instagramIngestionRuleId}/versions';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'instagramIngestionRuleId' + '}', encodeURIComponent(String(instagramIngestionRuleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (includeDeleted !== undefined && includeDeleted !== null) {
-    query.set('includeDeleted', String(includeDeleted));
+    _query.set('includeDeleted', String(includeDeleted));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -712,20 +712,20 @@ export async function getSocialmediaTopicDataingestionrulesOpenOpenId(client, to
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeDeleted, signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/open/{openId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'openId' + '}', encodeURIComponent(String(openId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/open/{openId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'openId' + '}', encodeURIComponent(String(openId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeDeleted !== undefined && includeDeleted !== null) {
-    query.set('includeDeleted', String(includeDeleted));
+    _query.set('includeDeleted', String(includeDeleted));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -743,21 +743,21 @@ export async function getSocialmediaTopicDataingestionrulesOpenOpenIdVersion(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeDeleted, signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/open/{openId}/versions/{dataIngestionRuleVersion}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'openId' + '}', encodeURIComponent(String(openId)));
-  path = path.replace('{' + 'dataIngestionRuleVersion' + '}', encodeURIComponent(String(dataIngestionRuleVersion)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/open/{openId}/versions/{dataIngestionRuleVersion}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'openId' + '}', encodeURIComponent(String(openId)));
+  _path = _path.replace('{' + 'dataIngestionRuleVersion' + '}', encodeURIComponent(String(dataIngestionRuleVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeDeleted !== undefined && includeDeleted !== null) {
-    query.set('includeDeleted', String(includeDeleted));
+    _query.set('includeDeleted', String(includeDeleted));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -774,26 +774,26 @@ export async function getSocialmediaTopicDataingestionrulesOpenOpenIdVersions(cl
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, includeDeleted, signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/open/{openId}/versions';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'openId' + '}', encodeURIComponent(String(openId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/open/{openId}/versions';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'openId' + '}', encodeURIComponent(String(openId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (includeDeleted !== undefined && includeDeleted !== null) {
-    query.set('includeDeleted', String(includeDeleted));
+    _query.set('includeDeleted', String(includeDeleted));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -836,20 +836,20 @@ export async function getSocialmediaTopicDataingestionrulesTwitterTwitterIngesti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeDeleted, signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/twitter/{twitterIngestionRuleId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'twitterIngestionRuleId' + '}', encodeURIComponent(String(twitterIngestionRuleId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/twitter/{twitterIngestionRuleId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'twitterIngestionRuleId' + '}', encodeURIComponent(String(twitterIngestionRuleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeDeleted !== undefined && includeDeleted !== null) {
-    query.set('includeDeleted', String(includeDeleted));
+    _query.set('includeDeleted', String(includeDeleted));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -867,21 +867,21 @@ export async function getSocialmediaTopicDataingestionrulesTwitterTwitterIngesti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeDeleted, signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/twitter/{twitterIngestionRuleId}/versions/{dataIngestionRuleVersion}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'twitterIngestionRuleId' + '}', encodeURIComponent(String(twitterIngestionRuleId)));
-  path = path.replace('{' + 'dataIngestionRuleVersion' + '}', encodeURIComponent(String(dataIngestionRuleVersion)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/twitter/{twitterIngestionRuleId}/versions/{dataIngestionRuleVersion}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'twitterIngestionRuleId' + '}', encodeURIComponent(String(twitterIngestionRuleId)));
+  _path = _path.replace('{' + 'dataIngestionRuleVersion' + '}', encodeURIComponent(String(dataIngestionRuleVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeDeleted !== undefined && includeDeleted !== null) {
-    query.set('includeDeleted', String(includeDeleted));
+    _query.set('includeDeleted', String(includeDeleted));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -898,26 +898,26 @@ export async function getSocialmediaTopicDataingestionrulesTwitterTwitterIngesti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, includeDeleted, signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/twitter/{twitterIngestionRuleId}/versions';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'twitterIngestionRuleId' + '}', encodeURIComponent(String(twitterIngestionRuleId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/twitter/{twitterIngestionRuleId}/versions';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'twitterIngestionRuleId' + '}', encodeURIComponent(String(twitterIngestionRuleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (includeDeleted !== undefined && includeDeleted !== null) {
-    query.set('includeDeleted', String(includeDeleted));
+    _query.set('includeDeleted', String(includeDeleted));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -958,37 +958,37 @@ export async function getSocialmediaTopics(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, divisionIds, includeDeleted, name, ids, signal } = options || {};
-  const path = '/api/v2/socialmedia/topics';
+  const _path = '/api/v2/socialmedia/topics';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (Array.isArray(divisionIds)) {
     for (const item of divisionIds) {
-      if (item !== undefined && item !== null) query.append('divisionIds', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionIds', String(item));
     }
   }
   if (includeDeleted !== undefined && includeDeleted !== null) {
-    query.set('includeDeleted', String(includeDeleted));
+    _query.set('includeDeleted', String(includeDeleted));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(ids)) {
     for (const item of ids) {
-      if (item !== undefined && item !== null) query.append('ids', String(item));
+      if (item !== undefined && item !== null) _query.append('ids', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1029,16 +1029,16 @@ export async function patchSocialmediaTopic(client, topicId, body, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1057,17 +1057,17 @@ export async function patchSocialmediaTopicDataingestionrulesFacebookFacebookIng
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/facebook/{facebookIngestionRuleId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'facebookIngestionRuleId' + '}', encodeURIComponent(String(facebookIngestionRuleId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/facebook/{facebookIngestionRuleId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'facebookIngestionRuleId' + '}', encodeURIComponent(String(facebookIngestionRuleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1086,17 +1086,17 @@ export async function patchSocialmediaTopicDataingestionrulesInstagramInstagramI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/instagram/{instagramIngestionRuleId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'instagramIngestionRuleId' + '}', encodeURIComponent(String(instagramIngestionRuleId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/instagram/{instagramIngestionRuleId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'instagramIngestionRuleId' + '}', encodeURIComponent(String(instagramIngestionRuleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1115,17 +1115,17 @@ export async function patchSocialmediaTopicDataingestionrulesOpenOpenId(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/open/{openId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'openId' + '}', encodeURIComponent(String(openId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/open/{openId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'openId' + '}', encodeURIComponent(String(openId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1144,17 +1144,17 @@ export async function patchSocialmediaTopicDataingestionrulesTwitterTwitterInges
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/twitter/{twitterIngestionRuleId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'twitterIngestionRuleId' + '}', encodeURIComponent(String(twitterIngestionRuleId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/twitter/{twitterIngestionRuleId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'twitterIngestionRuleId' + '}', encodeURIComponent(String(twitterIngestionRuleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1171,15 +1171,15 @@ export async function postSocialmediaAnalyticsAggregatesJobs(client, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/socialmedia/analytics/aggregates/jobs';
+  const _path = '/api/v2/socialmedia/analytics/aggregates/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1196,15 +1196,15 @@ export async function postSocialmediaAnalyticsMessagesJobs(client, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/socialmedia/analytics/messages/jobs';
+  const _path = '/api/v2/socialmedia/analytics/messages/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1221,15 +1221,15 @@ export async function postSocialmediaEscalationrules(client, body, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/socialmedia/escalationrules';
+  const _path = '/api/v2/socialmedia/escalationrules';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1247,18 +1247,18 @@ export async function postSocialmediaEscalationsMessages(client, divisionId, bod
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/socialmedia/escalations/messages';
+  const _path = '/api/v2/socialmedia/escalations/messages';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (divisionId !== undefined && divisionId !== null) {
-    query.set('divisionId', String(divisionId));
+    _query.set('divisionId', String(divisionId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1276,16 +1276,16 @@ export async function postSocialmediaTopicDataingestionrulesFacebook(client, top
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/facebook';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/facebook';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1303,16 +1303,16 @@ export async function postSocialmediaTopicDataingestionrulesInstagram(client, to
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/instagram';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/instagram';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1330,16 +1330,16 @@ export async function postSocialmediaTopicDataingestionrulesOpen(client, topicId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/open';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/open';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1360,17 +1360,17 @@ export async function postSocialmediaTopicDataingestionrulesOpenRuleIdMessagesBu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/open/{ruleId}/messages/bulk';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/open/{ruleId}/messages/bulk';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1391,17 +1391,17 @@ export async function postSocialmediaTopicDataingestionrulesOpenRuleIdReactionsB
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/open/{ruleId}/reactions/bulk';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/open/{ruleId}/reactions/bulk';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1419,16 +1419,16 @@ export async function postSocialmediaTopicDataingestionrulesTwitter(client, topi
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/twitter';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/twitter';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1445,15 +1445,15 @@ export async function postSocialmediaTopics(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/socialmedia/topics';
+  const _path = '/api/v2/socialmedia/topics';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1470,15 +1470,15 @@ export async function postSocialmediaTwitterHistoricalTweets(client, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/socialmedia/twitter/historical/tweets';
+  const _path = '/api/v2/socialmedia/twitter/historical/tweets';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1496,16 +1496,16 @@ export async function putSocialmediaEscalationrule(client, escalationRuleId, bod
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/socialmedia/escalationrules/{escalationRuleId}';
-  path = path.replace('{' + 'escalationRuleId' + '}', encodeURIComponent(String(escalationRuleId)));
+  let _path = '/api/v2/socialmedia/escalationrules/{escalationRuleId}';
+  _path = _path.replace('{' + 'escalationRuleId' + '}', encodeURIComponent(String(escalationRuleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1524,17 +1524,17 @@ export async function putSocialmediaTopicDataingestionrulesFacebookFacebookInges
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/facebook/{facebookIngestionRuleId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'facebookIngestionRuleId' + '}', encodeURIComponent(String(facebookIngestionRuleId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/facebook/{facebookIngestionRuleId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'facebookIngestionRuleId' + '}', encodeURIComponent(String(facebookIngestionRuleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1553,17 +1553,17 @@ export async function putSocialmediaTopicDataingestionrulesInstagramInstagramIng
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/instagram/{instagramIngestionRuleId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'instagramIngestionRuleId' + '}', encodeURIComponent(String(instagramIngestionRuleId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/instagram/{instagramIngestionRuleId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'instagramIngestionRuleId' + '}', encodeURIComponent(String(instagramIngestionRuleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1582,17 +1582,17 @@ export async function putSocialmediaTopicDataingestionrulesOpenOpenId(client, to
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/open/{openId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'openId' + '}', encodeURIComponent(String(openId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/open/{openId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'openId' + '}', encodeURIComponent(String(openId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1611,17 +1611,17 @@ export async function putSocialmediaTopicDataingestionrulesTwitterTwitterIngesti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/twitter/{twitterIngestionRuleId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
-  path = path.replace('{' + 'twitterIngestionRuleId' + '}', encodeURIComponent(String(twitterIngestionRuleId)));
+  let _path = '/api/v2/socialmedia/topics/{topicId}/dataingestionrules/twitter/{twitterIngestionRuleId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  _path = _path.replace('{' + 'twitterIngestionRuleId' + '}', encodeURIComponent(String(twitterIngestionRuleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

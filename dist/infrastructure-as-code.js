@@ -13,19 +13,19 @@ export async function getInfrastructureascodeAccelerator(client, acceleratorId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { preferredLanguage, signal } = options || {};
-  let path = '/api/v2/infrastructureascode/accelerators/{acceleratorId}';
-  path = path.replace('{' + 'acceleratorId' + '}', encodeURIComponent(String(acceleratorId)));
+  let _path = '/api/v2/infrastructureascode/accelerators/{acceleratorId}';
+  _path = _path.replace('{' + 'acceleratorId' + '}', encodeURIComponent(String(acceleratorId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (preferredLanguage !== undefined && preferredLanguage !== null) {
-    query.set('preferredLanguage', String(preferredLanguage));
+    _query.set('preferredLanguage', String(preferredLanguage));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -42,45 +42,45 @@ export async function getInfrastructureascodeAccelerators(client, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, sortOrder, name, description, origin, type, classification, tags, signal } = options || {};
-  const path = '/api/v2/infrastructureascode/accelerators';
+  const _path = '/api/v2/infrastructureascode/accelerators';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (description !== undefined && description !== null) {
-    query.set('description', String(description));
+    _query.set('description', String(description));
   }
   if (origin !== undefined && origin !== null) {
-    query.set('origin', String(origin));
+    _query.set('origin', String(origin));
   }
   if (type !== undefined && type !== null) {
-    query.set('type', String(type));
+    _query.set('type', String(type));
   }
   if (classification !== undefined && classification !== null) {
-    query.set('classification', String(classification));
+    _query.set('classification', String(classification));
   }
   if (tags !== undefined && tags !== null) {
-    query.set('tags', String(tags));
+    _query.set('tags', String(tags));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -122,19 +122,19 @@ export async function getInfrastructureascodeJob(client, jobId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { details, signal } = options || {};
-  let path = '/api/v2/infrastructureascode/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/infrastructureascode/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (details !== undefined && details !== null) {
-    query.set('details', String(details));
+    _query.set('details', String(details));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -151,36 +151,36 @@ export async function getInfrastructureascodeJobs(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { maxResults, includeErrors, sortBy, sortOrder, acceleratorId, submittedBy, status, signal } = options || {};
-  const path = '/api/v2/infrastructureascode/jobs';
+  const _path = '/api/v2/infrastructureascode/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (maxResults !== undefined && maxResults !== null) {
-    query.set('maxResults', String(maxResults));
+    _query.set('maxResults', String(maxResults));
   }
   if (includeErrors !== undefined && includeErrors !== null) {
-    query.set('includeErrors', String(includeErrors));
+    _query.set('includeErrors', String(includeErrors));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (acceleratorId !== undefined && acceleratorId !== null) {
-    query.set('acceleratorId', String(acceleratorId));
+    _query.set('acceleratorId', String(acceleratorId));
   }
   if (submittedBy !== undefined && submittedBy !== null) {
-    query.set('submittedBy', String(submittedBy));
+    _query.set('submittedBy', String(submittedBy));
   }
   if (status !== undefined && status !== null) {
-    query.set('status', String(status));
+    _query.set('status', String(status));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -198,15 +198,15 @@ export async function postInfrastructureascodeJobs(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/infrastructureascode/jobs';
+  const _path = '/api/v2/infrastructureascode/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

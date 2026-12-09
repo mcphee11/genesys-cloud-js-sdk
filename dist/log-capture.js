@@ -11,16 +11,16 @@ export async function deleteDiagnosticsLogcaptureBrowserUser(client, userId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/diagnostics/logcapture/browser/users/{userId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/diagnostics/logcapture/browser/users/{userId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,16 +36,16 @@ export async function getDiagnosticsLogcaptureBrowserEntriesDownloadJob(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/diagnostics/logcapture/browser/entries/download/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/diagnostics/logcapture/browser/entries/download/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -61,16 +61,16 @@ export async function getDiagnosticsLogcaptureBrowserUser(client, userId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/diagnostics/logcapture/browser/users/{userId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/diagnostics/logcapture/browser/users/{userId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -85,18 +85,18 @@ export async function getDiagnosticsLogcaptureBrowserUsers(client, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeExpired, signal } = options || {};
-  const path = '/api/v2/diagnostics/logcapture/browser/users';
+  const _path = '/api/v2/diagnostics/logcapture/browser/users';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeExpired !== undefined && includeExpired !== null) {
-    query.set('includeExpired', String(includeExpired));
+    _query.set('includeExpired', String(includeExpired));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -112,15 +112,15 @@ export async function postDiagnosticsLogcaptureBrowserEntriesDownloadJobs(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/diagnostics/logcapture/browser/entries/download/jobs';
+  const _path = '/api/v2/diagnostics/logcapture/browser/entries/download/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -137,21 +137,21 @@ export async function postDiagnosticsLogcaptureBrowserEntriesQuery(client, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, signal } = options || {};
-  const path = '/api/v2/diagnostics/logcapture/browser/entries/query';
+  const _path = '/api/v2/diagnostics/logcapture/browser/entries/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -169,16 +169,16 @@ export async function postDiagnosticsLogcaptureBrowserUser(client, userId, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/diagnostics/logcapture/browser/users/{userId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/diagnostics/logcapture/browser/users/{userId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

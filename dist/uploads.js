@@ -12,16 +12,16 @@ export async function postIntegrationsActionDraftFunctionUpload(client, actionId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/integrations/actions/{actionId}/draft/function/upload';
-  path = path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
+  let _path = '/api/v2/integrations/actions/{actionId}/draft/function/upload';
+  _path = _path.replace('{' + 'actionId' + '}', encodeURIComponent(String(actionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -39,16 +39,16 @@ export async function postLanguageunderstandingMinerUploads(client, minerId, bod
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/languageunderstanding/miners/{minerId}/uploads';
-  path = path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
+  let _path = '/api/v2/languageunderstanding/miners/{minerId}/uploads';
+  _path = _path.replace('{' + 'minerId' + '}', encodeURIComponent(String(minerId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -65,15 +65,15 @@ export async function postUploadsLearningCoverart(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/uploads/learning/coverart';
+  const _path = '/api/v2/uploads/learning/coverart';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -90,15 +90,15 @@ export async function postUploadsPublicassetsImages(client, body, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/uploads/publicassets/images';
+  const _path = '/api/v2/uploads/publicassets/images';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -115,15 +115,15 @@ export async function postUploadsRecordings(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/uploads/recordings';
+  const _path = '/api/v2/uploads/recordings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -140,15 +140,15 @@ export async function postUploadsWorkforcemanagementHistoricaldataCsv(client, bo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/uploads/workforcemanagement/historicaldata/csv';
+  const _path = '/api/v2/uploads/workforcemanagement/historicaldata/csv';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

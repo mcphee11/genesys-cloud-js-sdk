@@ -11,16 +11,16 @@ export async function deleteUserrecording(client, recordingId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/userrecordings/{recordingId}';
-  path = path.replace('{' + 'recordingId' + '}', encodeURIComponent(String(recordingId)));
+  let _path = '/api/v2/userrecordings/{recordingId}';
+  _path = _path.replace('{' + 'recordingId' + '}', encodeURIComponent(String(recordingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,21 +36,21 @@ export async function getUserrecording(client, recordingId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/userrecordings/{recordingId}';
-  path = path.replace('{' + 'recordingId' + '}', encodeURIComponent(String(recordingId)));
+  let _path = '/api/v2/userrecordings/{recordingId}';
+  _path = _path.replace('{' + 'recordingId' + '}', encodeURIComponent(String(recordingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -66,19 +66,19 @@ export async function getUserrecordingTranscoding(client, recordingId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { formatId, signal } = options || {};
-  let path = '/api/v2/userrecordings/{recordingId}/transcoding';
-  path = path.replace('{' + 'recordingId' + '}', encodeURIComponent(String(recordingId)));
+  let _path = '/api/v2/userrecordings/{recordingId}/transcoding';
+  _path = _path.replace('{' + 'recordingId' + '}', encodeURIComponent(String(recordingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (formatId !== undefined && formatId !== null) {
-    query.set('formatId', String(formatId));
+    _query.set('formatId', String(formatId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -93,26 +93,26 @@ export async function getUserrecordings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, expand, signal } = options || {};
-  const path = '/api/v2/userrecordings';
+  const _path = '/api/v2/userrecordings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -151,15 +151,15 @@ export async function getUserrecordingsSummary(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/userrecordings/summary';
+  const _path = '/api/v2/userrecordings/summary';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -176,21 +176,21 @@ export async function putUserrecording(client, recordingId, body, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/userrecordings/{recordingId}';
-  path = path.replace('{' + 'recordingId' + '}', encodeURIComponent(String(recordingId)));
+  let _path = '/api/v2/userrecordings/{recordingId}';
+  _path = _path.replace('{' + 'recordingId' + '}', encodeURIComponent(String(recordingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

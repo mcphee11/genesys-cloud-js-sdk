@@ -11,16 +11,16 @@ export async function deleteAlertingAlert(client, alertId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/alerting/alerts/{alertId}';
-  path = path.replace('{' + 'alertId' + '}', encodeURIComponent(String(alertId)));
+  let _path = '/api/v2/alerting/alerts/{alertId}';
+  _path = _path.replace('{' + 'alertId' + '}', encodeURIComponent(String(alertId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -35,15 +35,15 @@ export async function deleteAlertingAlertsAll(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/alerting/alerts/all';
+  const _path = '/api/v2/alerting/alerts/all';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -59,16 +59,16 @@ export async function deleteAlertingRule(client, ruleId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/alerting/rules/{ruleId}';
-  path = path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
+  let _path = '/api/v2/alerting/rules/{ruleId}';
+  _path = _path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -84,16 +84,16 @@ export async function getAlertingAlert(client, alertId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/alerting/alerts/{alertId}';
-  path = path.replace('{' + 'alertId' + '}', encodeURIComponent(String(alertId)));
+  let _path = '/api/v2/alerting/alerts/{alertId}';
+  _path = _path.replace('{' + 'alertId' + '}', encodeURIComponent(String(alertId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -109,16 +109,16 @@ export async function getAlertingRule(client, ruleId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/alerting/rules/{ruleId}';
-  path = path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
+  let _path = '/api/v2/alerting/rules/{ruleId}';
+  _path = _path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -137,16 +137,16 @@ export async function patchAlertingAlert(client, alertId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/alerting/alerts/{alertId}';
-  path = path.replace('{' + 'alertId' + '}', encodeURIComponent(String(alertId)));
+  let _path = '/api/v2/alerting/alerts/{alertId}';
+  _path = _path.replace('{' + 'alertId' + '}', encodeURIComponent(String(alertId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -163,15 +163,15 @@ export async function patchAlertingAlertsAll(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/alerting/alerts/all';
+  const _path = '/api/v2/alerting/alerts/all';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -188,15 +188,15 @@ export async function patchAlertingAlertsBulk(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/alerting/alerts/bulk';
+  const _path = '/api/v2/alerting/alerts/bulk';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -213,15 +213,15 @@ export async function patchAlertingRulesBulk(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/alerting/rules/bulk';
+  const _path = '/api/v2/alerting/rules/bulk';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -238,15 +238,15 @@ export async function postAlertingAlertsQuery(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/alerting/alerts/query';
+  const _path = '/api/v2/alerting/alerts/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -263,15 +263,15 @@ export async function postAlertingRules(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/alerting/rules';
+  const _path = '/api/v2/alerting/rules';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -288,15 +288,15 @@ export async function postAlertingRulesBulkRemove(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/alerting/rules/bulk/remove';
+  const _path = '/api/v2/alerting/rules/bulk/remove';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -313,15 +313,15 @@ export async function postAlertingRulesQuery(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/alerting/rules/query';
+  const _path = '/api/v2/alerting/rules/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -339,16 +339,16 @@ export async function putAlertingAlert(client, alertId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/alerting/alerts/{alertId}';
-  path = path.replace('{' + 'alertId' + '}', encodeURIComponent(String(alertId)));
+  let _path = '/api/v2/alerting/alerts/{alertId}';
+  _path = _path.replace('{' + 'alertId' + '}', encodeURIComponent(String(alertId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -366,16 +366,16 @@ export async function putAlertingRule(client, ruleId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/alerting/rules/{ruleId}';
-  path = path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
+  let _path = '/api/v2/alerting/rules/{ruleId}';
+  _path = _path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

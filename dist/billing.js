@@ -14,21 +14,21 @@ export async function getBillingReportsBillableusage(client, startDate, endDate,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/billing/reports/billableusage';
+  const _path = '/api/v2/billing/reports/billableusage';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (startDate !== undefined && startDate !== null) {
-    query.set('startDate', String(startDate));
+    _query.set('startDate', String(startDate));
   }
   if (endDate !== undefined && endDate !== null) {
-    query.set('endDate', String(endDate));
+    _query.set('endDate', String(endDate));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -46,19 +46,19 @@ export async function getBillingTrusteebillingoverviewTrustorOrgId(client, trust
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { billingPeriodIndex, signal } = options || {};
-  let path = '/api/v2/billing/trusteebillingoverview/{trustorOrgId}';
-  path = path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
+  let _path = '/api/v2/billing/trusteebillingoverview/{trustorOrgId}';
+  _path = _path.replace('{' + 'trustorOrgId' + '}', encodeURIComponent(String(trustorOrgId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (billingPeriodIndex !== undefined && billingPeriodIndex !== null) {
-    query.set('billingPeriodIndex', String(billingPeriodIndex));
+    _query.set('billingPeriodIndex', String(billingPeriodIndex));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -75,16 +75,16 @@ export async function postBillingVendorusageOrganization(client, organizationId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/billing/vendorusage/organizations/{organizationId}';
-  path = path.replace('{' + 'organizationId' + '}', encodeURIComponent(String(organizationId)));
+  let _path = '/api/v2/billing/vendorusage/organizations/{organizationId}';
+  _path = _path.replace('{' + 'organizationId' + '}', encodeURIComponent(String(organizationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

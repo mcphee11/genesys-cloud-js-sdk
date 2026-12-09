@@ -11,16 +11,16 @@ export async function deleteUsersAgentuiAgentsAutoanswerAgentIdSettings(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/users/agentui/agents/autoanswer/{agentId}/settings';
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  let _path = '/api/v2/users/agentui/agents/autoanswer/{agentId}/settings';
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,16 +36,16 @@ export async function getUsersAgentuiAgentsAutoanswerAgentIdSettings(client, age
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/users/agentui/agents/autoanswer/{agentId}/settings';
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  let _path = '/api/v2/users/agentui/agents/autoanswer/{agentId}/settings';
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -62,16 +62,16 @@ export async function patchUsersAgentuiAgentsAutoanswerAgentIdSettings(client, a
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/users/agentui/agents/autoanswer/{agentId}/settings';
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  let _path = '/api/v2/users/agentui/agents/autoanswer/{agentId}/settings';
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -89,16 +89,16 @@ export async function putUsersAgentuiAgentsAutoanswerAgentIdSettings(client, age
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/users/agentui/agents/autoanswer/{agentId}/settings';
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  let _path = '/api/v2/users/agentui/agents/autoanswer/{agentId}/settings';
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

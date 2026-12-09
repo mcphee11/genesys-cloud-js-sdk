@@ -11,19 +11,19 @@ export async function deleteScimUser(client, userId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { ifMatch, signal } = options || {};
-  let path = '/api/v2/scim/users/{userId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/scim/users/{userId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
   if (ifMatch !== undefined && ifMatch !== null) {
-    headers['If-Match'] = String(ifMatch);
+    _headers['If-Match'] = String(ifMatch);
   }
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -39,19 +39,19 @@ export async function deleteScimV2User(client, userId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { ifMatch, signal } = options || {};
-  let path = '/api/v2/scim/v2/users/{userId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/scim/v2/users/{userId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
   if (ifMatch !== undefined && ifMatch !== null) {
-    headers['If-Match'] = String(ifMatch);
+    _headers['If-Match'] = String(ifMatch);
   }
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -67,29 +67,29 @@ export async function getScimGroup(client, groupId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { attributes, excludedAttributes, ifNoneMatch, signal } = options || {};
-  let path = '/api/v2/scim/groups/{groupId}';
-  path = path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
+  let _path = '/api/v2/scim/groups/{groupId}';
+  _path = _path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(attributes)) {
     for (const item of attributes) {
-      if (item !== undefined && item !== null) query.append('attributes', String(item));
+      if (item !== undefined && item !== null) _query.append('attributes', String(item));
     }
   }
   if (Array.isArray(excludedAttributes)) {
     for (const item of excludedAttributes) {
-      if (item !== undefined && item !== null) query.append('excludedAttributes', String(item));
+      if (item !== undefined && item !== null) _query.append('excludedAttributes', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
   if (ifNoneMatch !== undefined && ifNoneMatch !== null) {
-    headers['If-None-Match'] = String(ifNoneMatch);
+    _headers['If-None-Match'] = String(ifNoneMatch);
   }
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -104,34 +104,34 @@ export async function getScimGroups(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { startIndex, count, attributes, excludedAttributes, filter, signal } = options || {};
-  const path = '/api/v2/scim/groups';
+  const _path = '/api/v2/scim/groups';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (startIndex !== undefined && startIndex !== null) {
-    query.set('startIndex', String(startIndex));
+    _query.set('startIndex', String(startIndex));
   }
   if (count !== undefined && count !== null) {
-    query.set('count', String(count));
+    _query.set('count', String(count));
   }
   if (Array.isArray(attributes)) {
     for (const item of attributes) {
-      if (item !== undefined && item !== null) query.append('attributes', String(item));
+      if (item !== undefined && item !== null) _query.append('attributes', String(item));
     }
   }
   if (Array.isArray(excludedAttributes)) {
     for (const item of excludedAttributes) {
-      if (item !== undefined && item !== null) query.append('excludedAttributes', String(item));
+      if (item !== undefined && item !== null) _query.append('excludedAttributes', String(item));
     }
   }
   if (filter !== undefined && filter !== null) {
-    query.set('filter', String(filter));
+    _query.set('filter', String(filter));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -147,16 +147,16 @@ export async function getScimResourcetype(client, resourceType, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/scim/resourcetypes/{resourceType}';
-  path = path.replace('{' + 'resourceType' + '}', encodeURIComponent(String(resourceType)));
+  let _path = '/api/v2/scim/resourcetypes/{resourceType}';
+  _path = _path.replace('{' + 'resourceType' + '}', encodeURIComponent(String(resourceType)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -171,15 +171,15 @@ export async function getScimResourcetypes(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/scim/resourcetypes';
+  const _path = '/api/v2/scim/resourcetypes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -195,16 +195,16 @@ export async function getScimSchema(client, schemaId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/scim/schemas/{schemaId}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/scim/schemas/{schemaId}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -219,18 +219,18 @@ export async function getScimSchemas(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { filter, signal } = options || {};
-  const path = '/api/v2/scim/schemas';
+  const _path = '/api/v2/scim/schemas';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (filter !== undefined && filter !== null) {
-    query.set('filter', String(filter));
+    _query.set('filter', String(filter));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -245,18 +245,18 @@ export async function getScimServiceproviderconfig(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { ifNoneMatch, signal } = options || {};
-  const path = '/api/v2/scim/serviceproviderconfig';
+  const _path = '/api/v2/scim/serviceproviderconfig';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
   if (ifNoneMatch !== undefined && ifNoneMatch !== null) {
-    headers['If-None-Match'] = String(ifNoneMatch);
+    _headers['If-None-Match'] = String(ifNoneMatch);
   }
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -272,29 +272,29 @@ export async function getScimUser(client, userId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { attributes, excludedAttributes, ifNoneMatch, signal } = options || {};
-  let path = '/api/v2/scim/users/{userId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/scim/users/{userId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(attributes)) {
     for (const item of attributes) {
-      if (item !== undefined && item !== null) query.append('attributes', String(item));
+      if (item !== undefined && item !== null) _query.append('attributes', String(item));
     }
   }
   if (Array.isArray(excludedAttributes)) {
     for (const item of excludedAttributes) {
-      if (item !== undefined && item !== null) query.append('excludedAttributes', String(item));
+      if (item !== undefined && item !== null) _query.append('excludedAttributes', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
   if (ifNoneMatch !== undefined && ifNoneMatch !== null) {
-    headers['If-None-Match'] = String(ifNoneMatch);
+    _headers['If-None-Match'] = String(ifNoneMatch);
   }
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -311,34 +311,34 @@ export async function getScimUsers(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { startIndex, count, attributes, excludedAttributes, filter, signal } = options || {};
-  const path = '/api/v2/scim/users';
+  const _path = '/api/v2/scim/users';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (startIndex !== undefined && startIndex !== null) {
-    query.set('startIndex', String(startIndex));
+    _query.set('startIndex', String(startIndex));
   }
   if (count !== undefined && count !== null) {
-    query.set('count', String(count));
+    _query.set('count', String(count));
   }
   if (Array.isArray(attributes)) {
     for (const item of attributes) {
-      if (item !== undefined && item !== null) query.append('attributes', String(item));
+      if (item !== undefined && item !== null) _query.append('attributes', String(item));
     }
   }
   if (Array.isArray(excludedAttributes)) {
     for (const item of excludedAttributes) {
-      if (item !== undefined && item !== null) query.append('excludedAttributes', String(item));
+      if (item !== undefined && item !== null) _query.append('excludedAttributes', String(item));
     }
   }
   if (filter !== undefined && filter !== null) {
-    query.set('filter', String(filter));
+    _query.set('filter', String(filter));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -354,29 +354,29 @@ export async function getScimV2Group(client, groupId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { attributes, excludedAttributes, ifNoneMatch, signal } = options || {};
-  let path = '/api/v2/scim/v2/groups/{groupId}';
-  path = path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
+  let _path = '/api/v2/scim/v2/groups/{groupId}';
+  _path = _path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(attributes)) {
     for (const item of attributes) {
-      if (item !== undefined && item !== null) query.append('attributes', String(item));
+      if (item !== undefined && item !== null) _query.append('attributes', String(item));
     }
   }
   if (Array.isArray(excludedAttributes)) {
     for (const item of excludedAttributes) {
-      if (item !== undefined && item !== null) query.append('excludedAttributes', String(item));
+      if (item !== undefined && item !== null) _query.append('excludedAttributes', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
   if (ifNoneMatch !== undefined && ifNoneMatch !== null) {
-    headers['If-None-Match'] = String(ifNoneMatch);
+    _headers['If-None-Match'] = String(ifNoneMatch);
   }
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -392,34 +392,34 @@ export async function getScimV2Groups(client, filter, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { startIndex, count, attributes, excludedAttributes, signal } = options || {};
-  const path = '/api/v2/scim/v2/groups';
+  const _path = '/api/v2/scim/v2/groups';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (filter !== undefined && filter !== null) {
-    query.set('filter', String(filter));
+    _query.set('filter', String(filter));
   }
   if (startIndex !== undefined && startIndex !== null) {
-    query.set('startIndex', String(startIndex));
+    _query.set('startIndex', String(startIndex));
   }
   if (count !== undefined && count !== null) {
-    query.set('count', String(count));
+    _query.set('count', String(count));
   }
   if (Array.isArray(attributes)) {
     for (const item of attributes) {
-      if (item !== undefined && item !== null) query.append('attributes', String(item));
+      if (item !== undefined && item !== null) _query.append('attributes', String(item));
     }
   }
   if (Array.isArray(excludedAttributes)) {
     for (const item of excludedAttributes) {
-      if (item !== undefined && item !== null) query.append('excludedAttributes', String(item));
+      if (item !== undefined && item !== null) _query.append('excludedAttributes', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -435,16 +435,16 @@ export async function getScimV2Resourcetype(client, resourceType, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/scim/v2/resourcetypes/{resourceType}';
-  path = path.replace('{' + 'resourceType' + '}', encodeURIComponent(String(resourceType)));
+  let _path = '/api/v2/scim/v2/resourcetypes/{resourceType}';
+  _path = _path.replace('{' + 'resourceType' + '}', encodeURIComponent(String(resourceType)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -459,15 +459,15 @@ export async function getScimV2Resourcetypes(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/scim/v2/resourcetypes';
+  const _path = '/api/v2/scim/v2/resourcetypes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -483,16 +483,16 @@ export async function getScimV2Schema(client, schemaId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/scim/v2/schemas/{schemaId}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/scim/v2/schemas/{schemaId}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -507,18 +507,18 @@ export async function getScimV2Schemas(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { filter, signal } = options || {};
-  const path = '/api/v2/scim/v2/schemas';
+  const _path = '/api/v2/scim/v2/schemas';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (filter !== undefined && filter !== null) {
-    query.set('filter', String(filter));
+    _query.set('filter', String(filter));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -533,18 +533,18 @@ export async function getScimV2Serviceproviderconfig(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { ifNoneMatch, signal } = options || {};
-  const path = '/api/v2/scim/v2/serviceproviderconfig';
+  const _path = '/api/v2/scim/v2/serviceproviderconfig';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
   if (ifNoneMatch !== undefined && ifNoneMatch !== null) {
-    headers['If-None-Match'] = String(ifNoneMatch);
+    _headers['If-None-Match'] = String(ifNoneMatch);
   }
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -560,29 +560,29 @@ export async function getScimV2User(client, userId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { attributes, excludedAttributes, ifNoneMatch, signal } = options || {};
-  let path = '/api/v2/scim/v2/users/{userId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/scim/v2/users/{userId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(attributes)) {
     for (const item of attributes) {
-      if (item !== undefined && item !== null) query.append('attributes', String(item));
+      if (item !== undefined && item !== null) _query.append('attributes', String(item));
     }
   }
   if (Array.isArray(excludedAttributes)) {
     for (const item of excludedAttributes) {
-      if (item !== undefined && item !== null) query.append('excludedAttributes', String(item));
+      if (item !== undefined && item !== null) _query.append('excludedAttributes', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
   if (ifNoneMatch !== undefined && ifNoneMatch !== null) {
-    headers['If-None-Match'] = String(ifNoneMatch);
+    _headers['If-None-Match'] = String(ifNoneMatch);
   }
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -599,34 +599,34 @@ export async function getScimV2Users(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { startIndex, count, attributes, excludedAttributes, filter, signal } = options || {};
-  const path = '/api/v2/scim/v2/users';
+  const _path = '/api/v2/scim/v2/users';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (startIndex !== undefined && startIndex !== null) {
-    query.set('startIndex', String(startIndex));
+    _query.set('startIndex', String(startIndex));
   }
   if (count !== undefined && count !== null) {
-    query.set('count', String(count));
+    _query.set('count', String(count));
   }
   if (Array.isArray(attributes)) {
     for (const item of attributes) {
-      if (item !== undefined && item !== null) query.append('attributes', String(item));
+      if (item !== undefined && item !== null) _query.append('attributes', String(item));
     }
   }
   if (Array.isArray(excludedAttributes)) {
     for (const item of excludedAttributes) {
-      if (item !== undefined && item !== null) query.append('excludedAttributes', String(item));
+      if (item !== undefined && item !== null) _query.append('excludedAttributes', String(item));
     }
   }
   if (filter !== undefined && filter !== null) {
-    query.set('filter', String(filter));
+    _query.set('filter', String(filter));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -643,29 +643,29 @@ export async function patchScimGroup(client, groupId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { ifMatch, attributes, excludedAttributes, signal } = options || {};
-  let path = '/api/v2/scim/groups/{groupId}';
-  path = path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
+  let _path = '/api/v2/scim/groups/{groupId}';
+  _path = _path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(attributes)) {
     for (const item of attributes) {
-      if (item !== undefined && item !== null) query.append('attributes', String(item));
+      if (item !== undefined && item !== null) _query.append('attributes', String(item));
     }
   }
   if (Array.isArray(excludedAttributes)) {
     for (const item of excludedAttributes) {
-      if (item !== undefined && item !== null) query.append('excludedAttributes', String(item));
+      if (item !== undefined && item !== null) _query.append('excludedAttributes', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
   if (ifMatch !== undefined && ifMatch !== null) {
-    headers['If-Match'] = String(ifMatch);
+    _headers['If-Match'] = String(ifMatch);
   }
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -683,19 +683,19 @@ export async function patchScimUser(client, userId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { ifMatch, signal } = options || {};
-  let path = '/api/v2/scim/users/{userId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/scim/users/{userId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
   if (ifMatch !== undefined && ifMatch !== null) {
-    headers['If-Match'] = String(ifMatch);
+    _headers['If-Match'] = String(ifMatch);
   }
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -713,29 +713,29 @@ export async function patchScimV2Group(client, groupId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { ifMatch, attributes, excludedAttributes, signal } = options || {};
-  let path = '/api/v2/scim/v2/groups/{groupId}';
-  path = path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
+  let _path = '/api/v2/scim/v2/groups/{groupId}';
+  _path = _path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(attributes)) {
     for (const item of attributes) {
-      if (item !== undefined && item !== null) query.append('attributes', String(item));
+      if (item !== undefined && item !== null) _query.append('attributes', String(item));
     }
   }
   if (Array.isArray(excludedAttributes)) {
     for (const item of excludedAttributes) {
-      if (item !== undefined && item !== null) query.append('excludedAttributes', String(item));
+      if (item !== undefined && item !== null) _query.append('excludedAttributes', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
   if (ifMatch !== undefined && ifMatch !== null) {
-    headers['If-Match'] = String(ifMatch);
+    _headers['If-Match'] = String(ifMatch);
   }
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -753,19 +753,19 @@ export async function patchScimV2User(client, userId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { ifMatch, signal } = options || {};
-  let path = '/api/v2/scim/v2/users/{userId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/scim/v2/users/{userId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
   if (ifMatch !== undefined && ifMatch !== null) {
-    headers['If-Match'] = String(ifMatch);
+    _headers['If-Match'] = String(ifMatch);
   }
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -782,15 +782,15 @@ export async function postScimUsers(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/scim/users';
+  const _path = '/api/v2/scim/users';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -807,15 +807,15 @@ export async function postScimV2Users(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/scim/v2/users';
+  const _path = '/api/v2/scim/v2/users';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -833,19 +833,19 @@ export async function putScimGroup(client, groupId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { ifMatch, signal } = options || {};
-  let path = '/api/v2/scim/groups/{groupId}';
-  path = path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
+  let _path = '/api/v2/scim/groups/{groupId}';
+  _path = _path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
   if (ifMatch !== undefined && ifMatch !== null) {
-    headers['If-Match'] = String(ifMatch);
+    _headers['If-Match'] = String(ifMatch);
   }
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -863,19 +863,19 @@ export async function putScimUser(client, userId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { ifMatch, signal } = options || {};
-  let path = '/api/v2/scim/users/{userId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/scim/users/{userId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
   if (ifMatch !== undefined && ifMatch !== null) {
-    headers['If-Match'] = String(ifMatch);
+    _headers['If-Match'] = String(ifMatch);
   }
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -893,19 +893,19 @@ export async function putScimV2Group(client, groupId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { ifMatch, signal } = options || {};
-  let path = '/api/v2/scim/v2/groups/{groupId}';
-  path = path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
+  let _path = '/api/v2/scim/v2/groups/{groupId}';
+  _path = _path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
   if (ifMatch !== undefined && ifMatch !== null) {
-    headers['If-Match'] = String(ifMatch);
+    _headers['If-Match'] = String(ifMatch);
   }
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -923,19 +923,19 @@ export async function putScimV2User(client, userId, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { ifMatch, signal } = options || {};
-  let path = '/api/v2/scim/v2/users/{userId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/scim/v2/users/{userId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
   if (ifMatch !== undefined && ifMatch !== null) {
-    headers['If-Match'] = String(ifMatch);
+    _headers['If-Match'] = String(ifMatch);
   }
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

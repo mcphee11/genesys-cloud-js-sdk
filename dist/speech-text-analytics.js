@@ -11,16 +11,16 @@ export async function deleteSpeechandtextanalyticsCategory(client, categoryId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/categories/{categoryId}';
-  path = path.replace('{' + 'categoryId' + '}', encodeURIComponent(String(categoryId)));
+  let _path = '/api/v2/speechandtextanalytics/categories/{categoryId}';
+  _path = _path.replace('{' + 'categoryId' + '}', encodeURIComponent(String(categoryId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,16 +36,16 @@ export async function deleteSpeechandtextanalyticsDictionaryfeedbackDictionaryFe
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/dictionaryfeedback/{dictionaryFeedbackId}';
-  path = path.replace('{' + 'dictionaryFeedbackId' + '}', encodeURIComponent(String(dictionaryFeedbackId)));
+  let _path = '/api/v2/speechandtextanalytics/dictionaryfeedback/{dictionaryFeedbackId}';
+  _path = _path.replace('{' + 'dictionaryFeedbackId' + '}', encodeURIComponent(String(dictionaryFeedbackId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -61,19 +61,19 @@ export async function deleteSpeechandtextanalyticsProgram(client, programId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceDelete, signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/programs/{programId}';
-  path = path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
+  let _path = '/api/v2/speechandtextanalytics/programs/{programId}';
+  _path = _path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceDelete !== undefined && forceDelete !== null) {
-    query.set('forceDelete', String(forceDelete));
+    _query.set('forceDelete', String(forceDelete));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -89,16 +89,16 @@ export async function deleteSpeechandtextanalyticsReprocessingJob(client, jobId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/reprocessing/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/speechandtextanalytics/reprocessing/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -113,15 +113,15 @@ export async function deleteSpeechandtextanalyticsSentimentfeedback(client, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/sentimentfeedback';
+  const _path = '/api/v2/speechandtextanalytics/sentimentfeedback';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -137,16 +137,16 @@ export async function deleteSpeechandtextanalyticsSentimentfeedbackSentimentFeed
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/sentimentfeedback/{sentimentFeedbackId}';
-  path = path.replace('{' + 'sentimentFeedbackId' + '}', encodeURIComponent(String(sentimentFeedbackId)));
+  let _path = '/api/v2/speechandtextanalytics/sentimentfeedback/{sentimentFeedbackId}';
+  _path = _path.replace('{' + 'sentimentFeedbackId' + '}', encodeURIComponent(String(sentimentFeedbackId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -162,16 +162,16 @@ export async function deleteSpeechandtextanalyticsTopic(client, topicId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/topics/{topicId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  let _path = '/api/v2/speechandtextanalytics/topics/{topicId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -186,35 +186,35 @@ export async function getSpeechandtextanalyticsCategories(client, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, name, sortOrder, sortBy, ids, signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/categories';
+  const _path = '/api/v2/speechandtextanalytics/categories';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (Array.isArray(ids)) {
     for (const item of ids) {
-      if (item !== undefined && item !== null) query.append('ids', String(item));
+      if (item !== undefined && item !== null) _query.append('ids', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -254,16 +254,16 @@ export async function getSpeechandtextanalyticsCategory(client, categoryId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/categories/{categoryId}';
-  path = path.replace('{' + 'categoryId' + '}', encodeURIComponent(String(categoryId)));
+  let _path = '/api/v2/speechandtextanalytics/categories/{categoryId}';
+  _path = _path.replace('{' + 'categoryId' + '}', encodeURIComponent(String(categoryId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -279,16 +279,16 @@ export async function getSpeechandtextanalyticsConversation(client, conversation
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/conversations/{conversationId}';
-  path = path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
+  let _path = '/api/v2/speechandtextanalytics/conversations/{conversationId}';
+  _path = _path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -304,22 +304,22 @@ export async function getSpeechandtextanalyticsConversationCategories(client, co
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/conversations/{conversationId}/categories';
-  path = path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
+  let _path = '/api/v2/speechandtextanalytics/conversations/{conversationId}/categories';
+  _path = _path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -361,17 +361,17 @@ export async function getSpeechandtextanalyticsConversationCommunicationTranscri
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/conversations/{conversationId}/communications/{communicationId}/transcriptoutline';
-  path = path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
-  path = path.replace('{' + 'communicationId' + '}', encodeURIComponent(String(communicationId)));
+  let _path = '/api/v2/speechandtextanalytics/conversations/{conversationId}/communications/{communicationId}/transcriptoutline';
+  _path = _path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
+  _path = _path.replace('{' + 'communicationId' + '}', encodeURIComponent(String(communicationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -388,17 +388,17 @@ export async function getSpeechandtextanalyticsConversationCommunicationTranscri
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/conversations/{conversationId}/communications/{communicationId}/transcripturl';
-  path = path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
-  path = path.replace('{' + 'communicationId' + '}', encodeURIComponent(String(communicationId)));
+  let _path = '/api/v2/speechandtextanalytics/conversations/{conversationId}/communications/{communicationId}/transcripturl';
+  _path = _path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
+  _path = _path.replace('{' + 'communicationId' + '}', encodeURIComponent(String(communicationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -415,17 +415,17 @@ export async function getSpeechandtextanalyticsConversationCommunicationTranscri
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/conversations/{conversationId}/communications/{communicationId}/transcripturls';
-  path = path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
-  path = path.replace('{' + 'communicationId' + '}', encodeURIComponent(String(communicationId)));
+  let _path = '/api/v2/speechandtextanalytics/conversations/{conversationId}/communications/{communicationId}/transcripturls';
+  _path = _path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
+  _path = _path.replace('{' + 'communicationId' + '}', encodeURIComponent(String(communicationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -441,16 +441,16 @@ export async function getSpeechandtextanalyticsConversationSentiments(client, co
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/conversations/{conversationId}/sentiments';
-  path = path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
+  let _path = '/api/v2/speechandtextanalytics/conversations/{conversationId}/sentiments';
+  _path = _path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -466,16 +466,16 @@ export async function getSpeechandtextanalyticsConversationSummaries(client, con
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/conversations/{conversationId}/summaries';
-  path = path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
+  let _path = '/api/v2/speechandtextanalytics/conversations/{conversationId}/summaries';
+  _path = _path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -490,27 +490,27 @@ export async function getSpeechandtextanalyticsDictionaryfeedback(client, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { dialect, transcriptionEngine, nextPage, pageSize, signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/dictionaryfeedback';
+  const _path = '/api/v2/speechandtextanalytics/dictionaryfeedback';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (dialect !== undefined && dialect !== null) {
-    query.set('dialect', String(dialect));
+    _query.set('dialect', String(dialect));
   }
   if (transcriptionEngine !== undefined && transcriptionEngine !== null) {
-    query.set('transcriptionEngine', String(transcriptionEngine));
+    _query.set('transcriptionEngine', String(transcriptionEngine));
   }
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -526,16 +526,16 @@ export async function getSpeechandtextanalyticsDictionaryfeedbackDictionaryFeedb
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/dictionaryfeedback/{dictionaryFeedbackId}';
-  path = path.replace('{' + 'dictionaryFeedbackId' + '}', encodeURIComponent(String(dictionaryFeedbackId)));
+  let _path = '/api/v2/speechandtextanalytics/dictionaryfeedback/{dictionaryFeedbackId}';
+  _path = _path.replace('{' + 'dictionaryFeedbackId' + '}', encodeURIComponent(String(dictionaryFeedbackId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -551,16 +551,16 @@ export async function getSpeechandtextanalyticsProgram(client, programId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/programs/{programId}';
-  path = path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
+  let _path = '/api/v2/speechandtextanalytics/programs/{programId}';
+  _path = _path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -576,16 +576,16 @@ export async function getSpeechandtextanalyticsProgramMappings(client, programId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/programs/{programId}/mappings';
-  path = path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
+  let _path = '/api/v2/speechandtextanalytics/programs/{programId}/mappings';
+  _path = _path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -601,16 +601,16 @@ export async function getSpeechandtextanalyticsProgramSettingsInsights(client, p
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/programs/{programId}/settings/insights';
-  path = path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
+  let _path = '/api/v2/speechandtextanalytics/programs/{programId}/settings/insights';
+  _path = _path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -626,16 +626,16 @@ export async function getSpeechandtextanalyticsProgramSettingsProcessing(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/programs/{programId}/settings/processing';
-  path = path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
+  let _path = '/api/v2/speechandtextanalytics/programs/{programId}/settings/processing';
+  _path = _path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -651,16 +651,16 @@ export async function getSpeechandtextanalyticsProgramTranscriptionengines(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/programs/{programId}/transcriptionengines';
-  path = path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
+  let _path = '/api/v2/speechandtextanalytics/programs/{programId}/transcriptionengines';
+  _path = _path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -675,38 +675,38 @@ export async function getSpeechandtextanalyticsPrograms(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { nextPage, pageSize, state, name, ids, sortBy, sortOrder, signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/programs';
+  const _path = '/api/v2/speechandtextanalytics/programs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (state !== undefined && state !== null) {
-    query.set('state', String(state));
+    _query.set('state', String(state));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(ids)) {
     for (const item of ids) {
-      if (item !== undefined && item !== null) query.append('ids', String(item));
+      if (item !== undefined && item !== null) _query.append('ids', String(item));
     }
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -722,16 +722,16 @@ export async function getSpeechandtextanalyticsProgramsGeneralJob(client, jobId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/programs/general/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/speechandtextanalytics/programs/general/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -746,21 +746,21 @@ export async function getSpeechandtextanalyticsProgramsMappings(client, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { nextPage, pageSize, signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/programs/mappings';
+  const _path = '/api/v2/speechandtextanalytics/programs/mappings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -776,16 +776,16 @@ export async function getSpeechandtextanalyticsProgramsPublishjob(client, jobId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/programs/publishjobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/speechandtextanalytics/programs/publishjobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -800,26 +800,26 @@ export async function getSpeechandtextanalyticsProgramsSettingsInsights(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, programIds, signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/programs/settings/insights';
+  const _path = '/api/v2/speechandtextanalytics/programs/settings/insights';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (Array.isArray(programIds)) {
     for (const item of programIds) {
-      if (item !== undefined && item !== null) query.append('programIds', String(item));
+      if (item !== undefined && item !== null) _query.append('programIds', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -858,26 +858,26 @@ export async function getSpeechandtextanalyticsProgramsSettingsProcessing(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, programIds, signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/programs/settings/processing';
+  const _path = '/api/v2/speechandtextanalytics/programs/settings/processing';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (Array.isArray(programIds)) {
     for (const item of programIds) {
-      if (item !== undefined && item !== null) query.append('programIds', String(item));
+      if (item !== undefined && item !== null) _query.append('programIds', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -917,16 +917,16 @@ export async function getSpeechandtextanalyticsProgramsTopiclinksJob(client, job
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/programs/topiclinks/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/speechandtextanalytics/programs/topiclinks/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -941,15 +941,15 @@ export async function getSpeechandtextanalyticsProgramsTranscriptionenginesDiale
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/programs/transcriptionengines/dialects';
+  const _path = '/api/v2/speechandtextanalytics/programs/transcriptionengines/dialects';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -964,21 +964,21 @@ export async function getSpeechandtextanalyticsProgramsUnpublished(client, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { nextPage, pageSize, signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/programs/unpublished';
+  const _path = '/api/v2/speechandtextanalytics/programs/unpublished';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -994,16 +994,16 @@ export async function getSpeechandtextanalyticsReprocessingJob(client, jobId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/reprocessing/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/speechandtextanalytics/reprocessing/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1019,16 +1019,16 @@ export async function getSpeechandtextanalyticsReprocessingJobInteractions(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/reprocessing/jobs/{jobId}/interactions';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/speechandtextanalytics/reprocessing/jobs/{jobId}/interactions';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1043,27 +1043,27 @@ export async function getSpeechandtextanalyticsReprocessingJobs(client, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortOrder, name, signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/reprocessing/jobs';
+  const _path = '/api/v2/speechandtextanalytics/reprocessing/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1102,15 +1102,15 @@ export async function getSpeechandtextanalyticsSentimentDialects(client, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/sentiment/dialects';
+  const _path = '/api/v2/speechandtextanalytics/sentiment/dialects';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1125,18 +1125,18 @@ export async function getSpeechandtextanalyticsSentimentfeedback(client, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { dialect, signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/sentimentfeedback';
+  const _path = '/api/v2/speechandtextanalytics/sentimentfeedback';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (dialect !== undefined && dialect !== null) {
-    query.set('dialect', String(dialect));
+    _query.set('dialect', String(dialect));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1151,15 +1151,15 @@ export async function getSpeechandtextanalyticsSettings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/settings';
+  const _path = '/api/v2/speechandtextanalytics/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1175,16 +1175,16 @@ export async function getSpeechandtextanalyticsTopic(client, topicId, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/topics/{topicId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  let _path = '/api/v2/speechandtextanalytics/topics/{topicId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1199,46 +1199,46 @@ export async function getSpeechandtextanalyticsTopics(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { nextPage, pageSize, pageNumber, state, name, ids, dialects, sortBy, sortOrder, signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/topics';
+  const _path = '/api/v2/speechandtextanalytics/topics';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (nextPage !== undefined && nextPage !== null) {
-    query.set('nextPage', String(nextPage));
+    _query.set('nextPage', String(nextPage));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (state !== undefined && state !== null) {
-    query.set('state', String(state));
+    _query.set('state', String(state));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(ids)) {
     for (const item of ids) {
-      if (item !== undefined && item !== null) query.append('ids', String(item));
+      if (item !== undefined && item !== null) _query.append('ids', String(item));
     }
   }
   if (Array.isArray(dialects)) {
     for (const item of dialects) {
-      if (item !== undefined && item !== null) query.append('dialects', String(item));
+      if (item !== undefined && item !== null) _query.append('dialects', String(item));
     }
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1277,15 +1277,15 @@ export async function getSpeechandtextanalyticsTopicsDialects(client, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/topics/dialects';
+  const _path = '/api/v2/speechandtextanalytics/topics/dialects';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1300,18 +1300,18 @@ export async function getSpeechandtextanalyticsTopicsGeneral(client, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { dialect, signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/topics/general';
+  const _path = '/api/v2/speechandtextanalytics/topics/general';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (dialect !== undefined && dialect !== null) {
-    query.set('dialect', String(dialect));
+    _query.set('dialect', String(dialect));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1326,18 +1326,18 @@ export async function getSpeechandtextanalyticsTopicsGeneralStatus(client, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { dialect, signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/topics/general/status';
+  const _path = '/api/v2/speechandtextanalytics/topics/general/status';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (dialect !== undefined && dialect !== null) {
-    query.set('dialect', String(dialect));
+    _query.set('dialect', String(dialect));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1353,16 +1353,16 @@ export async function getSpeechandtextanalyticsTopicsGeneratedphrasesJob(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/topics/generatedphrases/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/speechandtextanalytics/topics/generatedphrases/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1378,16 +1378,16 @@ export async function getSpeechandtextanalyticsTopicsPublishjob(client, jobId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/topics/publishjobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/speechandtextanalytics/topics/publishjobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1403,16 +1403,16 @@ export async function getSpeechandtextanalyticsTopicsTestphraseJob(client, jobId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/topics/testphrase/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/speechandtextanalytics/topics/testphrase/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1429,23 +1429,23 @@ export async function getSpeechandtextanalyticsTranslationsLanguageConversation(
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { communicationId, recordingId, signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/translations/languages/{languageId}/conversations/{conversationId}';
-  path = path.replace('{' + 'languageId' + '}', encodeURIComponent(String(languageId)));
-  path = path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
+  let _path = '/api/v2/speechandtextanalytics/translations/languages/{languageId}/conversations/{conversationId}';
+  _path = _path.replace('{' + 'languageId' + '}', encodeURIComponent(String(languageId)));
+  _path = _path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (communicationId !== undefined && communicationId !== null) {
-    query.set('communicationId', String(communicationId));
+    _query.set('communicationId', String(communicationId));
   }
   if (recordingId !== undefined && recordingId !== null) {
-    query.set('recordingId', String(recordingId));
+    _query.set('recordingId', String(recordingId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1460,15 +1460,15 @@ export async function getSpeechandtextanalyticsTranslationsLanguages(client, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/translations/languages';
+  const _path = '/api/v2/speechandtextanalytics/translations/languages';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1485,16 +1485,16 @@ export async function patchSpeechandtextanalyticsProgramSettingsProcessing(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/programs/{programId}/settings/processing';
-  path = path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
+  let _path = '/api/v2/speechandtextanalytics/programs/{programId}/settings/processing';
+  _path = _path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1511,15 +1511,15 @@ export async function patchSpeechandtextanalyticsSettings(client, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/settings';
+  const _path = '/api/v2/speechandtextanalytics/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1536,15 +1536,15 @@ export async function postSpeechandtextanalyticsCategories(client, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/categories';
+  const _path = '/api/v2/speechandtextanalytics/categories';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1561,15 +1561,15 @@ export async function postSpeechandtextanalyticsDictionaryfeedback(client, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/dictionaryfeedback';
+  const _path = '/api/v2/speechandtextanalytics/dictionaryfeedback';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1586,15 +1586,15 @@ export async function postSpeechandtextanalyticsPrograms(client, body, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/programs';
+  const _path = '/api/v2/speechandtextanalytics/programs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1611,15 +1611,15 @@ export async function postSpeechandtextanalyticsProgramsGeneralJobs(client, body
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/programs/general/jobs';
+  const _path = '/api/v2/speechandtextanalytics/programs/general/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1636,15 +1636,15 @@ export async function postSpeechandtextanalyticsProgramsPublishjobs(client, body
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/programs/publishjobs';
+  const _path = '/api/v2/speechandtextanalytics/programs/publishjobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1661,15 +1661,15 @@ export async function postSpeechandtextanalyticsReprocessingJobs(client, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/reprocessing/jobs';
+  const _path = '/api/v2/speechandtextanalytics/reprocessing/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1686,15 +1686,15 @@ export async function postSpeechandtextanalyticsSentimentfeedback(client, body, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/sentimentfeedback';
+  const _path = '/api/v2/speechandtextanalytics/sentimentfeedback';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1711,15 +1711,15 @@ export async function postSpeechandtextanalyticsTopics(client, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/topics';
+  const _path = '/api/v2/speechandtextanalytics/topics';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1736,15 +1736,15 @@ export async function postSpeechandtextanalyticsTopicsGeneratedphrasesJobs(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/topics/generatedphrases/jobs';
+  const _path = '/api/v2/speechandtextanalytics/topics/generatedphrases/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1761,15 +1761,15 @@ export async function postSpeechandtextanalyticsTopicsPublishjobs(client, body, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/topics/publishjobs';
+  const _path = '/api/v2/speechandtextanalytics/topics/publishjobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1786,15 +1786,15 @@ export async function postSpeechandtextanalyticsTopicsTestphraseJobs(client, bod
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/topics/testphrase/jobs';
+  const _path = '/api/v2/speechandtextanalytics/topics/testphrase/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1812,16 +1812,16 @@ export async function putSpeechandtextanalyticsCategory(client, categoryId, body
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/categories/{categoryId}';
-  path = path.replace('{' + 'categoryId' + '}', encodeURIComponent(String(categoryId)));
+  let _path = '/api/v2/speechandtextanalytics/categories/{categoryId}';
+  _path = _path.replace('{' + 'categoryId' + '}', encodeURIComponent(String(categoryId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1839,16 +1839,16 @@ export async function putSpeechandtextanalyticsDictionaryfeedbackDictionaryFeedb
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/dictionaryfeedback/{dictionaryFeedbackId}';
-  path = path.replace('{' + 'dictionaryFeedbackId' + '}', encodeURIComponent(String(dictionaryFeedbackId)));
+  let _path = '/api/v2/speechandtextanalytics/dictionaryfeedback/{dictionaryFeedbackId}';
+  _path = _path.replace('{' + 'dictionaryFeedbackId' + '}', encodeURIComponent(String(dictionaryFeedbackId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1866,16 +1866,16 @@ export async function putSpeechandtextanalyticsProgram(client, programId, body, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/programs/{programId}';
-  path = path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
+  let _path = '/api/v2/speechandtextanalytics/programs/{programId}';
+  _path = _path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1893,16 +1893,16 @@ export async function putSpeechandtextanalyticsProgramMappings(client, programId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/programs/{programId}/mappings';
-  path = path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
+  let _path = '/api/v2/speechandtextanalytics/programs/{programId}/mappings';
+  _path = _path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1920,16 +1920,16 @@ export async function putSpeechandtextanalyticsProgramSettingsInsights(client, p
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/programs/{programId}/settings/insights';
-  path = path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
+  let _path = '/api/v2/speechandtextanalytics/programs/{programId}/settings/insights';
+  _path = _path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1947,16 +1947,16 @@ export async function putSpeechandtextanalyticsProgramTranscriptionengines(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/programs/{programId}/transcriptionengines';
-  path = path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
+  let _path = '/api/v2/speechandtextanalytics/programs/{programId}/transcriptionengines';
+  _path = _path.replace('{' + 'programId' + '}', encodeURIComponent(String(programId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1973,15 +1973,15 @@ export async function putSpeechandtextanalyticsSettings(client, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/settings';
+  const _path = '/api/v2/speechandtextanalytics/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1999,16 +1999,16 @@ export async function putSpeechandtextanalyticsTopic(client, topicId, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/speechandtextanalytics/topics/{topicId}';
-  path = path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
+  let _path = '/api/v2/speechandtextanalytics/topics/{topicId}';
+  _path = _path.replace('{' + 'topicId' + '}', encodeURIComponent(String(topicId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

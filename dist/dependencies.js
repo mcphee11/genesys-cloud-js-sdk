@@ -12,32 +12,32 @@ export async function getDependenciesTypeEntityTypeIdEntityIdConnectionsRequired
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, beforeSourceType, beforeSourceId, afterSourceType, afterSourceId, signal } = options || {};
-  let path = '/api/v2/dependencies/type/{entityType}/id/{entityId}/connections/requiredby';
-  path = path.replace('{' + 'entityType' + '}', encodeURIComponent(String(entityType)));
-  path = path.replace('{' + 'entityId' + '}', encodeURIComponent(String(entityId)));
+  let _path = '/api/v2/dependencies/type/{entityType}/id/{entityId}/connections/requiredby';
+  _path = _path.replace('{' + 'entityType' + '}', encodeURIComponent(String(entityType)));
+  _path = _path.replace('{' + 'entityId' + '}', encodeURIComponent(String(entityId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (beforeSourceType !== undefined && beforeSourceType !== null) {
-    query.set('beforeSourceType', String(beforeSourceType));
+    _query.set('beforeSourceType', String(beforeSourceType));
   }
   if (beforeSourceId !== undefined && beforeSourceId !== null) {
-    query.set('beforeSourceId', String(beforeSourceId));
+    _query.set('beforeSourceId', String(beforeSourceId));
   }
   if (afterSourceType !== undefined && afterSourceType !== null) {
-    query.set('afterSourceType', String(afterSourceType));
+    _query.set('afterSourceType', String(afterSourceType));
   }
   if (afterSourceId !== undefined && afterSourceId !== null) {
-    query.set('afterSourceId', String(afterSourceId));
+    _query.set('afterSourceId', String(afterSourceId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -54,17 +54,17 @@ export async function getDependenciesTypeEntityTypeIdEntityIdConnectionsRequired
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/dependencies/type/{entityType}/id/{entityId}/connections/requiredbycounts';
-  path = path.replace('{' + 'entityType' + '}', encodeURIComponent(String(entityType)));
-  path = path.replace('{' + 'entityId' + '}', encodeURIComponent(String(entityId)));
+  let _path = '/api/v2/dependencies/type/{entityType}/id/{entityId}/connections/requiredbycounts';
+  _path = _path.replace('{' + 'entityType' + '}', encodeURIComponent(String(entityType)));
+  _path = _path.replace('{' + 'entityId' + '}', encodeURIComponent(String(entityId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -81,32 +81,32 @@ export async function getDependenciesTypeEntityTypeIdEntityIdConnectionsRequires
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, beforeSourceType, beforeSourceId, afterSourceType, afterSourceId, signal } = options || {};
-  let path = '/api/v2/dependencies/type/{entityType}/id/{entityId}/connections/requires';
-  path = path.replace('{' + 'entityType' + '}', encodeURIComponent(String(entityType)));
-  path = path.replace('{' + 'entityId' + '}', encodeURIComponent(String(entityId)));
+  let _path = '/api/v2/dependencies/type/{entityType}/id/{entityId}/connections/requires';
+  _path = _path.replace('{' + 'entityType' + '}', encodeURIComponent(String(entityType)));
+  _path = _path.replace('{' + 'entityId' + '}', encodeURIComponent(String(entityId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (beforeSourceType !== undefined && beforeSourceType !== null) {
-    query.set('beforeSourceType', String(beforeSourceType));
+    _query.set('beforeSourceType', String(beforeSourceType));
   }
   if (beforeSourceId !== undefined && beforeSourceId !== null) {
-    query.set('beforeSourceId', String(beforeSourceId));
+    _query.set('beforeSourceId', String(beforeSourceId));
   }
   if (afterSourceType !== undefined && afterSourceType !== null) {
-    query.set('afterSourceType', String(afterSourceType));
+    _query.set('afterSourceType', String(afterSourceType));
   }
   if (afterSourceId !== undefined && afterSourceId !== null) {
-    query.set('afterSourceId', String(afterSourceId));
+    _query.set('afterSourceId', String(afterSourceId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }

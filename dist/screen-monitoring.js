@@ -13,18 +13,18 @@ export async function deleteConversationParticipantScreenmonitorsSession(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/conversations/{conversationId}/participants/{participantId}/screenmonitors/sessions/{screenMonitoringId}';
-  path = path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
-  path = path.replace('{' + 'participantId' + '}', encodeURIComponent(String(participantId)));
-  path = path.replace('{' + 'screenMonitoringId' + '}', encodeURIComponent(String(screenMonitoringId)));
+  let _path = '/api/v2/conversations/{conversationId}/participants/{participantId}/screenmonitors/sessions/{screenMonitoringId}';
+  _path = _path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
+  _path = _path.replace('{' + 'participantId' + '}', encodeURIComponent(String(participantId)));
+  _path = _path.replace('{' + 'screenMonitoringId' + '}', encodeURIComponent(String(screenMonitoringId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -41,17 +41,17 @@ export async function deleteUserScreenmonitorsSession(client, userId, screenMoni
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/users/{userId}/screenmonitors/sessions/{screenMonitoringId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
-  path = path.replace('{' + 'screenMonitoringId' + '}', encodeURIComponent(String(screenMonitoringId)));
+  let _path = '/api/v2/users/{userId}/screenmonitors/sessions/{screenMonitoringId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  _path = _path.replace('{' + 'screenMonitoringId' + '}', encodeURIComponent(String(screenMonitoringId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -69,18 +69,18 @@ export async function getConversationParticipantScreenmonitorsSession(client, co
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/conversations/{conversationId}/participants/{participantId}/screenmonitors/sessions/{screenMonitoringId}';
-  path = path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
-  path = path.replace('{' + 'participantId' + '}', encodeURIComponent(String(participantId)));
-  path = path.replace('{' + 'screenMonitoringId' + '}', encodeURIComponent(String(screenMonitoringId)));
+  let _path = '/api/v2/conversations/{conversationId}/participants/{participantId}/screenmonitors/sessions/{screenMonitoringId}';
+  _path = _path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
+  _path = _path.replace('{' + 'participantId' + '}', encodeURIComponent(String(participantId)));
+  _path = _path.replace('{' + 'screenMonitoringId' + '}', encodeURIComponent(String(screenMonitoringId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -95,15 +95,15 @@ export async function getScreenmonitorsSessionsDetails(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/screenmonitors/sessions/details';
+  const _path = '/api/v2/screenmonitors/sessions/details';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -118,15 +118,15 @@ export async function getScreenmonitorsSettings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/screenmonitors/settings';
+  const _path = '/api/v2/screenmonitors/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -142,16 +142,16 @@ export async function getScreenmonitorsUserSessions(client, userId, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/screenmonitors/users/{userId}/sessions';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/screenmonitors/users/{userId}/sessions';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -168,17 +168,17 @@ export async function getUserScreenmonitorsSession(client, userId, screenMonitor
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/users/{userId}/screenmonitors/sessions/{screenMonitoringId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
-  path = path.replace('{' + 'screenMonitoringId' + '}', encodeURIComponent(String(screenMonitoringId)));
+  let _path = '/api/v2/users/{userId}/screenmonitors/sessions/{screenMonitoringId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  _path = _path.replace('{' + 'screenMonitoringId' + '}', encodeURIComponent(String(screenMonitoringId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -195,17 +195,17 @@ export async function postConversationParticipantScreenmonitorsSessions(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/conversations/{conversationId}/participants/{participantId}/screenmonitors/sessions';
-  path = path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
-  path = path.replace('{' + 'participantId' + '}', encodeURIComponent(String(participantId)));
+  let _path = '/api/v2/conversations/{conversationId}/participants/{participantId}/screenmonitors/sessions';
+  _path = _path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
+  _path = _path.replace('{' + 'participantId' + '}', encodeURIComponent(String(participantId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -221,15 +221,15 @@ export async function postScreenmonitorsSessionsUsersDetails(client, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/screenmonitors/sessions/users/details';
+  const _path = '/api/v2/screenmonitors/sessions/users/details';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -246,16 +246,16 @@ export async function postUserScreenmonitorsSessions(client, userId, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/users/{userId}/screenmonitors/sessions';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/users/{userId}/screenmonitors/sessions';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -271,15 +271,15 @@ export async function putScreenmonitorsSettings(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/screenmonitors/settings';
+  const _path = '/api/v2/screenmonitors/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

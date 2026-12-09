@@ -11,16 +11,16 @@ export async function getDataextensionsCoretype(client, coretypeName, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/dataextensions/coretypes/{coretypeName}';
-  path = path.replace('{' + 'coretypeName' + '}', encodeURIComponent(String(coretypeName)));
+  let _path = '/api/v2/dataextensions/coretypes/{coretypeName}';
+  _path = _path.replace('{' + 'coretypeName' + '}', encodeURIComponent(String(coretypeName)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -35,15 +35,15 @@ export async function getDataextensionsCoretypes(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/dataextensions/coretypes';
+  const _path = '/api/v2/dataextensions/coretypes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -58,15 +58,15 @@ export async function getDataextensionsLimits(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/dataextensions/limits';
+  const _path = '/api/v2/dataextensions/limits';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }

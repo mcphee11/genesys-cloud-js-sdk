@@ -12,16 +12,16 @@ export async function deleteMessagingSetting(client, messageSettingId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/messaging/settings/{messageSettingId}';
-  path = path.replace('{' + 'messageSettingId' + '}', encodeURIComponent(String(messageSettingId)));
+  let _path = '/api/v2/messaging/settings/{messageSettingId}';
+  _path = _path.replace('{' + 'messageSettingId' + '}', encodeURIComponent(String(messageSettingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -39,15 +39,15 @@ export async function deleteMessagingSettingsDefault(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/messaging/settings/default';
+  const _path = '/api/v2/messaging/settings/default';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -66,16 +66,16 @@ export async function deleteMessagingSupportedcontentSupportedContentId(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/messaging/supportedcontent/{supportedContentId}';
-  path = path.replace('{' + 'supportedContentId' + '}', encodeURIComponent(String(supportedContentId)));
+  let _path = '/api/v2/messaging/supportedcontent/{supportedContentId}';
+  _path = _path.replace('{' + 'supportedContentId' + '}', encodeURIComponent(String(supportedContentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -92,16 +92,16 @@ export async function getMessagingSetting(client, messageSettingId, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/messaging/settings/{messageSettingId}';
-  path = path.replace('{' + 'messageSettingId' + '}', encodeURIComponent(String(messageSettingId)));
+  let _path = '/api/v2/messaging/settings/{messageSettingId}';
+  _path = _path.replace('{' + 'messageSettingId' + '}', encodeURIComponent(String(messageSettingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -117,21 +117,21 @@ export async function getMessagingSettings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/messaging/settings';
+  const _path = '/api/v2/messaging/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -173,15 +173,15 @@ export async function getMessagingSettingsDefault(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/messaging/settings/default';
+  const _path = '/api/v2/messaging/settings/default';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -199,21 +199,21 @@ export async function getMessagingSupportedcontent(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/messaging/supportedcontent';
+  const _path = '/api/v2/messaging/supportedcontent';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -256,16 +256,16 @@ export async function getMessagingSupportedcontentSupportedContentId(client, sup
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/messaging/supportedcontent/{supportedContentId}';
-  path = path.replace('{' + 'supportedContentId' + '}', encodeURIComponent(String(supportedContentId)));
+  let _path = '/api/v2/messaging/supportedcontent/{supportedContentId}';
+  _path = _path.replace('{' + 'supportedContentId' + '}', encodeURIComponent(String(supportedContentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -283,16 +283,16 @@ export async function patchMessagingSetting(client, messageSettingId, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/messaging/settings/{messageSettingId}';
-  path = path.replace('{' + 'messageSettingId' + '}', encodeURIComponent(String(messageSettingId)));
+  let _path = '/api/v2/messaging/settings/{messageSettingId}';
+  _path = _path.replace('{' + 'messageSettingId' + '}', encodeURIComponent(String(messageSettingId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -313,16 +313,16 @@ export async function patchMessagingSupportedcontentSupportedContentId(client, s
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/messaging/supportedcontent/{supportedContentId}';
-  path = path.replace('{' + 'supportedContentId' + '}', encodeURIComponent(String(supportedContentId)));
+  let _path = '/api/v2/messaging/supportedcontent/{supportedContentId}';
+  _path = _path.replace('{' + 'supportedContentId' + '}', encodeURIComponent(String(supportedContentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -340,15 +340,15 @@ export async function postMessagingSettings(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/messaging/settings';
+  const _path = '/api/v2/messaging/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -368,15 +368,15 @@ export async function postMessagingSupportedcontent(client, body, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/messaging/supportedcontent';
+  const _path = '/api/v2/messaging/supportedcontent';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -396,15 +396,15 @@ export async function putMessagingSettingsDefault(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/messaging/settings/default';
+  const _path = '/api/v2/messaging/settings/default';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

@@ -11,16 +11,16 @@ export async function deleteWorkforcemanagementAdherenceAdjustment(client, adjus
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/adherence/adjustments/{adjustmentId}';
-  path = path.replace('{' + 'adjustmentId' + '}', encodeURIComponent(String(adjustmentId)));
+  let _path = '/api/v2/workforcemanagement/adherence/adjustments/{adjustmentId}';
+  _path = _path.replace('{' + 'adjustmentId' + '}', encodeURIComponent(String(adjustmentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -37,17 +37,17 @@ export async function deleteWorkforcemanagementAgentAdherenceAdjustment(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/agents/{agentId}/adherence/adjustments/{adjustmentId}';
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
-  path = path.replace('{' + 'adjustmentId' + '}', encodeURIComponent(String(adjustmentId)));
+  let _path = '/api/v2/workforcemanagement/agents/{agentId}/adherence/adjustments/{adjustmentId}';
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  _path = _path.replace('{' + 'adjustmentId' + '}', encodeURIComponent(String(adjustmentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -65,16 +65,16 @@ export async function deleteWorkforcemanagementBusinessunit(client, businessUnit
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -91,17 +91,17 @@ export async function deleteWorkforcemanagementBusinessunitActivitycode(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activitycodes/{activityCodeId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'activityCodeId' + '}', encodeURIComponent(String(activityCodeId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activitycodes/{activityCodeId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'activityCodeId' + '}', encodeURIComponent(String(activityCodeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -118,21 +118,21 @@ export async function deleteWorkforcemanagementBusinessunitAdherenceAdjustmentsB
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/bulk';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/bulk';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(adjustmentIds)) {
     for (const item of adjustmentIds) {
-      if (item !== undefined && item !== null) query.append('adjustmentIds', String(item));
+      if (item !== undefined && item !== null) _query.append('adjustmentIds', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -149,17 +149,17 @@ export async function deleteWorkforcemanagementBusinessunitAdherenceAdjustmentsR
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/reasoncodes/{reasonCodeId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'reasonCodeId' + '}', encodeURIComponent(String(reasonCodeId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/reasoncodes/{reasonCodeId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'reasonCodeId' + '}', encodeURIComponent(String(reasonCodeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -176,21 +176,21 @@ export async function deleteWorkforcemanagementBusinessunitAdherenceAdjustmentsR
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/reasoncodes/bulk';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/reasoncodes/bulk';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(ids)) {
     for (const item of ids) {
-      if (item !== undefined && item !== null) query.append('ids', String(item));
+      if (item !== undefined && item !== null) _query.append('ids', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -207,20 +207,20 @@ export async function deleteWorkforcemanagementBusinessunitCapacityplanStaffingg
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { beforeDateId, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/{capacityPlanId}/staffinggroupallocationshistory';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'capacityPlanId' + '}', encodeURIComponent(String(capacityPlanId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/{capacityPlanId}/staffinggroupallocationshistory';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'capacityPlanId' + '}', encodeURIComponent(String(capacityPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (beforeDateId !== undefined && beforeDateId !== null) {
-    query.set('beforeDateId', String(beforeDateId));
+    _query.set('beforeDateId', String(beforeDateId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -237,17 +237,17 @@ export async function deleteWorkforcemanagementBusinessunitPlanninggroup(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/planninggroups/{planningGroupId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'planningGroupId' + '}', encodeURIComponent(String(planningGroupId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/planninggroups/{planningGroupId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'planningGroupId' + '}', encodeURIComponent(String(planningGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -264,17 +264,17 @@ export async function deleteWorkforcemanagementBusinessunitSchedulebid(client, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -292,18 +292,18 @@ export async function deleteWorkforcemanagementBusinessunitSchedulebidGroup(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}/groups/{bidGroupId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
-  path = path.replace('{' + 'bidGroupId' + '}', encodeURIComponent(String(bidGroupId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}/groups/{bidGroupId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  _path = _path.replace('{' + 'bidGroupId' + '}', encodeURIComponent(String(bidGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -320,17 +320,17 @@ export async function deleteWorkforcemanagementBusinessunitSchedulingRun(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/scheduling/runs/{runId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'runId' + '}', encodeURIComponent(String(runId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/scheduling/runs/{runId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'runId' + '}', encodeURIComponent(String(runId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -347,17 +347,17 @@ export async function deleteWorkforcemanagementBusinessunitServicegoaltemplate(c
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/servicegoaltemplates/{serviceGoalTemplateId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'serviceGoalTemplateId' + '}', encodeURIComponent(String(serviceGoalTemplateId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/servicegoaltemplates/{serviceGoalTemplateId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'serviceGoalTemplateId' + '}', encodeURIComponent(String(serviceGoalTemplateId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -374,17 +374,17 @@ export async function deleteWorkforcemanagementBusinessunitStaffinggroup(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/staffinggroups/{staffingGroupId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'staffingGroupId' + '}', encodeURIComponent(String(staffingGroupId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/staffinggroups/{staffingGroupId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'staffingGroupId' + '}', encodeURIComponent(String(staffingGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -401,17 +401,17 @@ export async function deleteWorkforcemanagementBusinessunitTimeofflimit(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits/{timeOffLimitId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits/{timeOffLimitId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -428,17 +428,17 @@ export async function deleteWorkforcemanagementBusinessunitTimeoffplan(client, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeoffplans/{timeOffPlanId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'timeOffPlanId' + '}', encodeURIComponent(String(timeOffPlanId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeoffplans/{timeOffPlanId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'timeOffPlanId' + '}', encodeURIComponent(String(timeOffPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -456,18 +456,18 @@ export async function deleteWorkforcemanagementBusinessunitWeekSchedule(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
-  path = path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  _path = _path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -487,18 +487,18 @@ export async function deleteWorkforcemanagementBusinessunitWeekShorttermforecast
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/{forecastId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
-  path = path.replace('{' + 'forecastId' + '}', encodeURIComponent(String(forecastId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/{forecastId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
+  _path = _path.replace('{' + 'forecastId' + '}', encodeURIComponent(String(forecastId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -515,17 +515,17 @@ export async function deleteWorkforcemanagementBusinessunitWorkplanbid(client, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -543,18 +543,18 @@ export async function deleteWorkforcemanagementBusinessunitWorkplanbidGroup(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}/groups/{bidGroupId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
-  path = path.replace('{' + 'bidGroupId' + '}', encodeURIComponent(String(bidGroupId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}/groups/{bidGroupId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  _path = _path.replace('{' + 'bidGroupId' + '}', encodeURIComponent(String(bidGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -569,15 +569,15 @@ export async function deleteWorkforcemanagementCalendarUrlIcs(client, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/calendar/url/ics';
+  const _path = '/api/v2/workforcemanagement/calendar/url/ics';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -593,16 +593,16 @@ export async function deleteWorkforcemanagementManagementunit(client, management
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -620,17 +620,17 @@ export async function deleteWorkforcemanagementManagementunitTimeofflimit(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeofflimits/{timeOffLimitId}';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeofflimits/{timeOffLimitId}';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -648,17 +648,17 @@ export async function deleteWorkforcemanagementManagementunitTimeoffplan(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffplans/{timeOffPlanId}';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'timeOffPlanId' + '}', encodeURIComponent(String(timeOffPlanId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffplans/{timeOffPlanId}';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'timeOffPlanId' + '}', encodeURIComponent(String(timeOffPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -675,17 +675,17 @@ export async function deleteWorkforcemanagementManagementunitWorkplan(client, ma
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplans/{workPlanId}';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'workPlanId' + '}', encodeURIComponent(String(workPlanId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplans/{workPlanId}';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'workPlanId' + '}', encodeURIComponent(String(workPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -702,17 +702,17 @@ export async function deleteWorkforcemanagementManagementunitWorkplanrotation(cl
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplanrotations/{workPlanRotationId}';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'workPlanRotationId' + '}', encodeURIComponent(String(workPlanRotationId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplanrotations/{workPlanRotationId}';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'workPlanRotationId' + '}', encodeURIComponent(String(workPlanRotationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -728,20 +728,20 @@ export async function getWorkforcemanagementAdherence(client, userId, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/adherence';
+  const _path = '/api/v2/workforcemanagement/adherence';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(userId)) {
     for (const item of userId) {
-      if (item !== undefined && item !== null) query.append('userId', String(item));
+      if (item !== undefined && item !== null) _query.append('userId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -757,16 +757,16 @@ export async function getWorkforcemanagementAdherenceAdjustment(client, adjustme
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/adherence/adjustments/{adjustmentId}';
-  path = path.replace('{' + 'adjustmentId' + '}', encodeURIComponent(String(adjustmentId)));
+  let _path = '/api/v2/workforcemanagement/adherence/adjustments/{adjustmentId}';
+  _path = _path.replace('{' + 'adjustmentId' + '}', encodeURIComponent(String(adjustmentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -782,16 +782,16 @@ export async function getWorkforcemanagementAdherenceExplanation(client, explana
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/adherence/explanations/{explanationId}';
-  path = path.replace('{' + 'explanationId' + '}', encodeURIComponent(String(explanationId)));
+  let _path = '/api/v2/workforcemanagement/adherence/explanations/{explanationId}';
+  _path = _path.replace('{' + 'explanationId' + '}', encodeURIComponent(String(explanationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -809,16 +809,16 @@ export async function getWorkforcemanagementAdherenceExplanationsJob(client, job
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/adherence/explanations/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/adherence/explanations/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -836,16 +836,16 @@ export async function getWorkforcemanagementAdherenceHistoricalBulkJob(client, j
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/adherence/historical/bulk/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/adherence/historical/bulk/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -863,16 +863,16 @@ export async function getWorkforcemanagementAdherenceHistoricalJob(client, jobId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/adherence/historical/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/adherence/historical/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -889,17 +889,17 @@ export async function getWorkforcemanagementAgentAdherenceAdjustment(client, age
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/agents/{agentId}/adherence/adjustments/{adjustmentId}';
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
-  path = path.replace('{' + 'adjustmentId' + '}', encodeURIComponent(String(adjustmentId)));
+  let _path = '/api/v2/workforcemanagement/agents/{agentId}/adherence/adjustments/{adjustmentId}';
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  _path = _path.replace('{' + 'adjustmentId' + '}', encodeURIComponent(String(adjustmentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -916,17 +916,17 @@ export async function getWorkforcemanagementAgentAdherenceExplanation(client, ag
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/agents/{agentId}/adherence/explanations/{explanationId}';
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
-  path = path.replace('{' + 'explanationId' + '}', encodeURIComponent(String(explanationId)));
+  let _path = '/api/v2/workforcemanagement/agents/{agentId}/adherence/explanations/{explanationId}';
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  _path = _path.replace('{' + 'explanationId' + '}', encodeURIComponent(String(explanationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -942,16 +942,16 @@ export async function getWorkforcemanagementAgentManagementunit(client, agentId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/agents/{agentId}/managementunit';
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  let _path = '/api/v2/workforcemanagement/agents/{agentId}/managementunit';
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -969,16 +969,16 @@ export async function getWorkforcemanagementAgentsMeAdherenceHistoricalJob(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/agents/me/adherence/historical/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/agents/me/adherence/historical/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -993,15 +993,15 @@ export async function getWorkforcemanagementAgentsMeManagementunit(client, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/agents/me/managementunit';
+  const _path = '/api/v2/workforcemanagement/agents/me/managementunit';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1019,16 +1019,16 @@ export async function getWorkforcemanagementAlternativeshiftsOffersJob(client, j
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/alternativeshifts/offers/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/alternativeshifts/offers/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1046,16 +1046,16 @@ export async function getWorkforcemanagementAlternativeshiftsOffersSearchJob(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/alternativeshifts/offers/search/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/alternativeshifts/offers/search/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1070,15 +1070,15 @@ export async function getWorkforcemanagementAlternativeshiftsSettings(client, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/alternativeshifts/settings';
+  const _path = '/api/v2/workforcemanagement/alternativeshifts/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1094,16 +1094,16 @@ export async function getWorkforcemanagementAlternativeshiftsTrade(client, trade
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/alternativeshifts/trades/{tradeId}';
-  path = path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
+  let _path = '/api/v2/workforcemanagement/alternativeshifts/trades/{tradeId}';
+  _path = _path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1118,18 +1118,18 @@ export async function getWorkforcemanagementAlternativeshiftsTrades(client, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, signal } = options || {};
-  const path = '/api/v2/workforcemanagement/alternativeshifts/trades';
+  const _path = '/api/v2/workforcemanagement/alternativeshifts/trades';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1147,16 +1147,16 @@ export async function getWorkforcemanagementAlternativeshiftsTradesJob(client, j
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/alternativeshifts/trades/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/alternativeshifts/trades/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1174,16 +1174,16 @@ export async function getWorkforcemanagementAlternativeshiftsTradesStateJob(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/alternativeshifts/trades/state/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/alternativeshifts/trades/state/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1201,24 +1201,24 @@ export async function getWorkforcemanagementBusinessunit(client, businessUnitId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, includeSchedulingDefaultMessageSeverities, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (includeSchedulingDefaultMessageSeverities !== undefined && includeSchedulingDefaultMessageSeverities !== null) {
-    query.set('includeSchedulingDefaultMessageSeverities', String(includeSchedulingDefaultMessageSeverities));
+    _query.set('includeSchedulingDefaultMessageSeverities', String(includeSchedulingDefaultMessageSeverities));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1235,17 +1235,17 @@ export async function getWorkforcemanagementBusinessunitActivitycode(client, bus
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activitycodes/{activityCodeId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'activityCodeId' + '}', encodeURIComponent(String(activityCodeId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activitycodes/{activityCodeId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'activityCodeId' + '}', encodeURIComponent(String(activityCodeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1261,19 +1261,19 @@ export async function getWorkforcemanagementBusinessunitActivitycodes(client, bu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activitycodes';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activitycodes';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1290,17 +1290,17 @@ export async function getWorkforcemanagementBusinessunitActivityplan(client, bus
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1318,18 +1318,18 @@ export async function getWorkforcemanagementBusinessunitActivityplanDeletionsJob
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/deletions/jobs/{jobId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/deletions/jobs/{jobId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1346,17 +1346,17 @@ export async function getWorkforcemanagementBusinessunitActivityplanJobs(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/jobs';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/jobs';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1374,18 +1374,18 @@ export async function getWorkforcemanagementBusinessunitActivityplanOccurrence(c
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/occurrences/{occurrenceId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
-  path = path.replace('{' + 'occurrenceId' + '}', encodeURIComponent(String(occurrenceId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/occurrences/{occurrenceId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
+  _path = _path.replace('{' + 'occurrenceId' + '}', encodeURIComponent(String(occurrenceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1404,19 +1404,19 @@ export async function getWorkforcemanagementBusinessunitActivityplanOccurrenceDe
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/occurrences/{occurrenceId}/deletions/jobs/{jobId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
-  path = path.replace('{' + 'occurrenceId' + '}', encodeURIComponent(String(occurrenceId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/occurrences/{occurrenceId}/deletions/jobs/{jobId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
+  _path = _path.replace('{' + 'occurrenceId' + '}', encodeURIComponent(String(occurrenceId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1436,20 +1436,20 @@ export async function getWorkforcemanagementBusinessunitActivityplanOccurrenceSe
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/occurrences/{occurrenceId}/sessions/{sessionId}/users/deletions/jobs/{jobId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
-  path = path.replace('{' + 'occurrenceId' + '}', encodeURIComponent(String(occurrenceId)));
-  path = path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/occurrences/{occurrenceId}/sessions/{sessionId}/users/deletions/jobs/{jobId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
+  _path = _path.replace('{' + 'occurrenceId' + '}', encodeURIComponent(String(occurrenceId)));
+  _path = _path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1468,19 +1468,19 @@ export async function getWorkforcemanagementBusinessunitActivityplanOccurrenceSe
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/occurrences/{occurrenceId}/sessions/deletions/jobs/{jobId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
-  path = path.replace('{' + 'occurrenceId' + '}', encodeURIComponent(String(occurrenceId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/occurrences/{occurrenceId}/sessions/deletions/jobs/{jobId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
+  _path = _path.replace('{' + 'occurrenceId' + '}', encodeURIComponent(String(occurrenceId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1497,17 +1497,17 @@ export async function getWorkforcemanagementBusinessunitActivityplanOccurrences(
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/occurrences';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/occurrences';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1525,18 +1525,18 @@ export async function getWorkforcemanagementBusinessunitActivityplanOccurrencesD
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/occurrences/deletions/jobs/{jobId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/occurrences/deletions/jobs/{jobId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1554,18 +1554,18 @@ export async function getWorkforcemanagementBusinessunitActivityplanRunsJob(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/runs/jobs/{jobId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/runs/jobs/{jobId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1581,19 +1581,19 @@ export async function getWorkforcemanagementBusinessunitActivityplans(client, bu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { state, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (state !== undefined && state !== null) {
-    query.set('state', String(state));
+    _query.set('state', String(state));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1609,16 +1609,16 @@ export async function getWorkforcemanagementBusinessunitActivityplansJobs(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/jobs';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/jobs';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1635,21 +1635,21 @@ export async function getWorkforcemanagementBusinessunitAdherenceAdjustmentsBulk
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/bulk';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/bulk';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(adjustmentIds)) {
     for (const item of adjustmentIds) {
-      if (item !== undefined && item !== null) query.append('adjustmentIds', String(item));
+      if (item !== undefined && item !== null) _query.append('adjustmentIds', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1668,17 +1668,17 @@ export async function getWorkforcemanagementBusinessunitAdherenceAdjustmentsQuer
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/query/jobs/{jobId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/query/jobs/{jobId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1694,16 +1694,16 @@ export async function getWorkforcemanagementBusinessunitAdherenceAdjustmentsQuer
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/query/jobs';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/query/jobs';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1720,17 +1720,17 @@ export async function getWorkforcemanagementBusinessunitAdherenceAdjustmentsReas
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/reasoncodes/{reasonCodeId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'reasonCodeId' + '}', encodeURIComponent(String(reasonCodeId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/reasoncodes/{reasonCodeId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'reasonCodeId' + '}', encodeURIComponent(String(reasonCodeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1746,16 +1746,16 @@ export async function getWorkforcemanagementBusinessunitAdherenceAdjustmentsReas
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/reasoncodes';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/reasoncodes';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1772,21 +1772,21 @@ export async function getWorkforcemanagementBusinessunitAdherenceAdjustmentsReas
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/reasoncodes/bulk';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/reasoncodes/bulk';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(ids)) {
     for (const item of ids) {
-      if (item !== undefined && item !== null) query.append('ids', String(item));
+      if (item !== undefined && item !== null) _query.append('ids', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1802,16 +1802,16 @@ export async function getWorkforcemanagementBusinessunitAdherenceAdjustmentsSett
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/settings';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/settings';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1827,16 +1827,16 @@ export async function getWorkforcemanagementBusinessunitAlternativeshiftsSetting
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/alternativeshifts/settings';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/alternativeshifts/settings';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1853,17 +1853,17 @@ export async function getWorkforcemanagementBusinessunitAlternativeshiftsTrade(c
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/alternativeshifts/trades/{tradeId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/alternativeshifts/trades/{tradeId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1882,17 +1882,17 @@ export async function getWorkforcemanagementBusinessunitAlternativeshiftsTradesS
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/alternativeshifts/trades/search/jobs/{jobId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/alternativeshifts/trades/search/jobs/{jobId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1909,17 +1909,17 @@ export async function getWorkforcemanagementBusinessunitCapacityplan(client, bus
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/{capacityPlanId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'capacityPlanId' + '}', encodeURIComponent(String(capacityPlanId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/{capacityPlanId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'capacityPlanId' + '}', encodeURIComponent(String(capacityPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1936,20 +1936,20 @@ export async function getWorkforcemanagementBusinessunitCapacityplanForecast(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { granularity, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/{capacityPlanId}/forecast';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'capacityPlanId' + '}', encodeURIComponent(String(capacityPlanId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/{capacityPlanId}/forecast';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'capacityPlanId' + '}', encodeURIComponent(String(capacityPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (granularity !== undefined && granularity !== null) {
-    query.set('granularity', String(granularity));
+    _query.set('granularity', String(granularity));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1966,20 +1966,20 @@ export async function getWorkforcemanagementBusinessunitCapacityplanStaffinggrou
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { granularity, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/{capacityPlanId}/staffinggroupallocations';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'capacityPlanId' + '}', encodeURIComponent(String(capacityPlanId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/{capacityPlanId}/staffinggroupallocations';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'capacityPlanId' + '}', encodeURIComponent(String(capacityPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (granularity !== undefined && granularity !== null) {
-    query.set('granularity', String(granularity));
+    _query.set('granularity', String(granularity));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1996,17 +1996,17 @@ export async function getWorkforcemanagementBusinessunitCapacityplanStaffingrequ
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/{capacityPlanId}/staffingrequirements';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'capacityPlanId' + '}', encodeURIComponent(String(capacityPlanId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/{capacityPlanId}/staffingrequirements';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'capacityPlanId' + '}', encodeURIComponent(String(capacityPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2024,21 +2024,21 @@ export async function getWorkforcemanagementBusinessunitCapacityplanningLongterm
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { granularity, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplanning/longtermrequirements/automaticbestmethod/weeks/{weekDateId}/forecasts/{forecastId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
-  path = path.replace('{' + 'forecastId' + '}', encodeURIComponent(String(forecastId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplanning/longtermrequirements/automaticbestmethod/weeks/{weekDateId}/forecasts/{forecastId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
+  _path = _path.replace('{' + 'forecastId' + '}', encodeURIComponent(String(forecastId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (granularity !== undefined && granularity !== null) {
-    query.set('granularity', String(granularity));
+    _query.set('granularity', String(granularity));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2054,16 +2054,16 @@ export async function getWorkforcemanagementBusinessunitCapacityplans(client, bu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2080,17 +2080,17 @@ export async function getWorkforcemanagementBusinessunitDecisionmetricsJob(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/decisionmetrics/jobs/{jobId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/decisionmetrics/jobs/{jobId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2107,19 +2107,19 @@ export async function getWorkforcemanagementBusinessunitIntradayPlanninggroups(c
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/intraday/planninggroups';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/intraday/planninggroups';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (date !== undefined && date !== null) {
-    query.set('date', String(date));
+    _query.set('date', String(date));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2136,17 +2136,17 @@ export async function getWorkforcemanagementBusinessunitMainforecastContinuousfo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/mainforecast/continuousforecast/session/export/forecast/jobs/{jobId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/mainforecast/continuousforecast/session/export/forecast/jobs/{jobId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2163,17 +2163,17 @@ export async function getWorkforcemanagementBusinessunitMainforecastContinuousfo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/mainforecast/continuousforecast/session/export/historical/jobs/{jobId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/mainforecast/continuousforecast/session/export/historical/jobs/{jobId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2190,17 +2190,17 @@ export async function getWorkforcemanagementBusinessunitMainforecastContinuousfo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/mainforecast/continuousforecast/session/export/snapshot/jobs/{jobId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/mainforecast/continuousforecast/session/export/snapshot/jobs/{jobId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2216,22 +2216,22 @@ export async function getWorkforcemanagementBusinessunitManagementunits(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { feature, divisionId, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/managementunits';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/managementunits';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (feature !== undefined && feature !== null) {
-    query.set('feature', String(feature));
+    _query.set('feature', String(feature));
   }
   if (divisionId !== undefined && divisionId !== null) {
-    query.set('divisionId', String(divisionId));
+    _query.set('divisionId', String(divisionId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2247,16 +2247,16 @@ export async function getWorkforcemanagementBusinessunitMinimumstaffingSettings(
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/minimumstaffing/settings';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/minimumstaffing/settings';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2273,20 +2273,20 @@ export async function getWorkforcemanagementBusinessunitOpportunity(client, busi
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/opportunities/{opportunityId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'opportunityId' + '}', encodeURIComponent(String(opportunityId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/opportunities/{opportunityId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'opportunityId' + '}', encodeURIComponent(String(opportunityId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2303,17 +2303,17 @@ export async function getWorkforcemanagementBusinessunitPlanninggroup(client, bu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/planninggroups/{planningGroupId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'planningGroupId' + '}', encodeURIComponent(String(planningGroupId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/planninggroups/{planningGroupId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'planningGroupId' + '}', encodeURIComponent(String(planningGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2329,16 +2329,16 @@ export async function getWorkforcemanagementBusinessunitPlanninggroups(client, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/planninggroups';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/planninggroups';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2355,17 +2355,17 @@ export async function getWorkforcemanagementBusinessunitSchedulebid(client, busi
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2383,18 +2383,18 @@ export async function getWorkforcemanagementBusinessunitSchedulebidGroup(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}/groups/{bidGroupId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
-  path = path.replace('{' + 'bidGroupId' + '}', encodeURIComponent(String(bidGroupId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}/groups/{bidGroupId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  _path = _path.replace('{' + 'bidGroupId' + '}', encodeURIComponent(String(bidGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2412,26 +2412,26 @@ export async function getWorkforcemanagementBusinessunitSchedulebidGroupPreferen
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceDownloadService, expand, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}/groups/{bidGroupId}/preferences';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
-  path = path.replace('{' + 'bidGroupId' + '}', encodeURIComponent(String(bidGroupId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}/groups/{bidGroupId}/preferences';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  _path = _path.replace('{' + 'bidGroupId' + '}', encodeURIComponent(String(bidGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2448,17 +2448,17 @@ export async function getWorkforcemanagementBusinessunitSchedulebidGroupsSummary
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}/groups/summary';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}/groups/summary';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2474,16 +2474,16 @@ export async function getWorkforcemanagementBusinessunitSchedulebids(client, bus
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2499,16 +2499,16 @@ export async function getWorkforcemanagementBusinessunitSchedulerSettings(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/scheduler/settings';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/scheduler/settings';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2525,17 +2525,17 @@ export async function getWorkforcemanagementBusinessunitSchedulingRun(client, bu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/scheduling/runs/{runId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'runId' + '}', encodeURIComponent(String(runId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/scheduling/runs/{runId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'runId' + '}', encodeURIComponent(String(runId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2554,27 +2554,27 @@ export async function getWorkforcemanagementBusinessunitSchedulingRunResult(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/scheduling/runs/{runId}/result';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'runId' + '}', encodeURIComponent(String(runId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/scheduling/runs/{runId}/result';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'runId' + '}', encodeURIComponent(String(runId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(managementUnitIds)) {
     for (const item of managementUnitIds) {
-      if (item !== undefined && item !== null) query.append('managementUnitIds', String(item));
+      if (item !== undefined && item !== null) _query.append('managementUnitIds', String(item));
     }
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2590,16 +2590,16 @@ export async function getWorkforcemanagementBusinessunitSchedulingRuns(client, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/scheduling/runs';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/scheduling/runs';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2616,22 +2616,22 @@ export async function getWorkforcemanagementBusinessunitServicegoaltemplate(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/servicegoaltemplates/{serviceGoalTemplateId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'serviceGoalTemplateId' + '}', encodeURIComponent(String(serviceGoalTemplateId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/servicegoaltemplates/{serviceGoalTemplateId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'serviceGoalTemplateId' + '}', encodeURIComponent(String(serviceGoalTemplateId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2647,21 +2647,21 @@ export async function getWorkforcemanagementBusinessunitServicegoaltemplates(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/servicegoaltemplates';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/servicegoaltemplates';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2680,17 +2680,17 @@ export async function getWorkforcemanagementBusinessunitShifttradingTradesEvalua
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/shifttrading/trades/evaluate/jobs/{jobId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/shifttrading/trades/evaluate/jobs/{jobId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2709,17 +2709,17 @@ export async function getWorkforcemanagementBusinessunitShifttradingTradesQueryJ
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/shifttrading/trades/query/jobs/{jobId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/shifttrading/trades/query/jobs/{jobId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2738,17 +2738,17 @@ export async function getWorkforcemanagementBusinessunitShifttradingTradesStateB
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/shifttrading/trades/state/bulk/jobs/{jobId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/shifttrading/trades/state/bulk/jobs/{jobId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2767,17 +2767,17 @@ export async function getWorkforcemanagementBusinessunitShifttradingUnmatchedSea
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/shifttrading/unmatched/search/jobs/{jobId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/shifttrading/unmatched/search/jobs/{jobId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2796,17 +2796,17 @@ export async function getWorkforcemanagementBusinessunitShifttradingWeeksSummary
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/shifttrading/weeks/summary/jobs/{jobId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/shifttrading/weeks/summary/jobs/{jobId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2823,17 +2823,17 @@ export async function getWorkforcemanagementBusinessunitStaffinggroup(client, bu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/staffinggroups/{staffingGroupId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'staffingGroupId' + '}', encodeURIComponent(String(staffingGroupId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/staffinggroups/{staffingGroupId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'staffingGroupId' + '}', encodeURIComponent(String(staffingGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2849,22 +2849,22 @@ export async function getWorkforcemanagementBusinessunitStaffinggroups(client, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { managementUnitId, forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/staffinggroups';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/staffinggroups';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (managementUnitId !== undefined && managementUnitId !== null) {
-    query.set('managementUnitId', String(managementUnitId));
+    _query.set('managementUnitId', String(managementUnitId));
   }
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2883,17 +2883,17 @@ export async function getWorkforcemanagementBusinessunitTimeofflimit(client, bus
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits/{timeOffLimitId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits/{timeOffLimitId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2911,18 +2911,18 @@ export async function getWorkforcemanagementBusinessunitTimeofflimitGranularityc
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits/{timeOffLimitId}/granularityconversion/jobs/{jobId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits/{timeOffLimitId}/granularityconversion/jobs/{jobId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2939,20 +2939,20 @@ export async function getWorkforcemanagementBusinessunitTimeofflimitGranularityc
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { statuses, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits/{timeOffLimitId}/granularityconversion/jobs';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits/{timeOffLimitId}/granularityconversion/jobs';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (statuses !== undefined && statuses !== null) {
-    query.set('statuses', String(statuses));
+    _query.set('statuses', String(statuses));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2968,19 +2968,19 @@ export async function getWorkforcemanagementBusinessunitTimeofflimits(client, bu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { managementUnitId, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (managementUnitId !== undefined && managementUnitId !== null) {
-    query.set('managementUnitId', String(managementUnitId));
+    _query.set('managementUnitId', String(managementUnitId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2997,17 +2997,17 @@ export async function getWorkforcemanagementBusinessunitTimeoffplan(client, busi
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeoffplans/{timeOffPlanId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'timeOffPlanId' + '}', encodeURIComponent(String(timeOffPlanId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeoffplans/{timeOffPlanId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'timeOffPlanId' + '}', encodeURIComponent(String(timeOffPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3023,27 +3023,27 @@ export async function getWorkforcemanagementBusinessunitTimeoffplans(client, bus
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { managementUnitId, forceDownloadService, expand, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeoffplans';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeoffplans';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (managementUnitId !== undefined && managementUnitId !== null) {
-    query.set('managementUnitId', String(managementUnitId));
+    _query.set('managementUnitId', String(managementUnitId));
   }
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3059,21 +3059,21 @@ export async function getWorkforcemanagementBusinessunitUsers(client, businessUn
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { managementUnitIds, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/users';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/users';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(managementUnitIds)) {
     for (const item of managementUnitIds) {
-      if (item !== undefined && item !== null) query.append('managementUnitIds', String(item));
+      if (item !== undefined && item !== null) _query.append('managementUnitIds', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3091,21 +3091,21 @@ export async function getWorkforcemanagementBusinessunitWeekSchedule(client, bus
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
-  path = path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  _path = _path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3123,18 +3123,18 @@ export async function getWorkforcemanagementBusinessunitWeekScheduleGenerationre
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/generationresults';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
-  path = path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/generationresults';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  _path = _path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3152,21 +3152,21 @@ export async function getWorkforcemanagementBusinessunitWeekScheduleHeadcountfor
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceDownload, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/headcountforecast';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
-  path = path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/headcountforecast';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  _path = _path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceDownload !== undefined && forceDownload !== null) {
-    query.set('forceDownload', String(forceDownload));
+    _query.set('forceDownload', String(forceDownload));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3185,19 +3185,19 @@ export async function getWorkforcemanagementBusinessunitWeekScheduleHistoryAgent
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/history/agents/{agentId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
-  path = path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/history/agents/{agentId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  _path = _path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3215,18 +3215,18 @@ export async function getWorkforcemanagementBusinessunitWeekSchedulePerformancep
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/performancepredictions';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
-  path = path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/performancepredictions';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  _path = _path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3245,19 +3245,19 @@ export async function getWorkforcemanagementBusinessunitWeekSchedulePerformancep
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/performancepredictions/recalculations/{recalculationId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
-  path = path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
-  path = path.replace('{' + 'recalculationId' + '}', encodeURIComponent(String(recalculationId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/performancepredictions/recalculations/{recalculationId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  _path = _path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
+  _path = _path.replace('{' + 'recalculationId' + '}', encodeURIComponent(String(recalculationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3276,29 +3276,29 @@ export async function getWorkforcemanagementBusinessunitWeekSchedules(client, bu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { earliestWeekDate, latestWeekDate, includeOnlyPublished, expand, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (earliestWeekDate !== undefined && earliestWeekDate !== null) {
-    query.set('earliestWeekDate', String(earliestWeekDate));
+    _query.set('earliestWeekDate', String(earliestWeekDate));
   }
   if (latestWeekDate !== undefined && latestWeekDate !== null) {
-    query.set('latestWeekDate', String(latestWeekDate));
+    _query.set('latestWeekDate', String(latestWeekDate));
   }
   if (includeOnlyPublished !== undefined && includeOnlyPublished !== null) {
-    query.set('includeOnlyPublished', String(includeOnlyPublished));
+    _query.set('includeOnlyPublished', String(includeOnlyPublished));
   }
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3316,23 +3316,23 @@ export async function getWorkforcemanagementBusinessunitWeekShorttermforecast(cl
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/{forecastId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
-  path = path.replace('{' + 'forecastId' + '}', encodeURIComponent(String(forecastId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/{forecastId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
+  _path = _path.replace('{' + 'forecastId' + '}', encodeURIComponent(String(forecastId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3352,24 +3352,24 @@ export async function getWorkforcemanagementBusinessunitWeekShorttermforecastDat
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { weekNumber, forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/{forecastId}/data';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
-  path = path.replace('{' + 'forecastId' + '}', encodeURIComponent(String(forecastId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/{forecastId}/data';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
+  _path = _path.replace('{' + 'forecastId' + '}', encodeURIComponent(String(forecastId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (weekNumber !== undefined && weekNumber !== null) {
-    query.set('weekNumber', String(weekNumber));
+    _query.set('weekNumber', String(weekNumber));
   }
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3387,18 +3387,18 @@ export async function getWorkforcemanagementBusinessunitWeekShorttermforecastGen
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/{forecastId}/generationresults';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
-  path = path.replace('{' + 'forecastId' + '}', encodeURIComponent(String(forecastId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/{forecastId}/generationresults';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
+  _path = _path.replace('{' + 'forecastId' + '}', encodeURIComponent(String(forecastId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3418,21 +3418,21 @@ export async function getWorkforcemanagementBusinessunitWeekShorttermforecastLon
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/{forecastId}/longtermforecastdata';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
-  path = path.replace('{' + 'forecastId' + '}', encodeURIComponent(String(forecastId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/{forecastId}/longtermforecastdata';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
+  _path = _path.replace('{' + 'forecastId' + '}', encodeURIComponent(String(forecastId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3450,18 +3450,18 @@ export async function getWorkforcemanagementBusinessunitWeekShorttermforecastPla
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/{forecastId}/planninggroups';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
-  path = path.replace('{' + 'forecastId' + '}', encodeURIComponent(String(forecastId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/{forecastId}/planninggroups';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
+  _path = _path.replace('{' + 'forecastId' + '}', encodeURIComponent(String(forecastId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3479,28 +3479,28 @@ export async function getWorkforcemanagementBusinessunitWeekShorttermforecastSta
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { weekNumbers, expand, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/{forecastId}/staffingrequirement';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
-  path = path.replace('{' + 'forecastId' + '}', encodeURIComponent(String(forecastId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/{forecastId}/staffingrequirement';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
+  _path = _path.replace('{' + 'forecastId' + '}', encodeURIComponent(String(forecastId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(weekNumbers)) {
     for (const item of weekNumbers) {
-      if (item !== undefined && item !== null) query.append('weekNumbers', String(item));
+      if (item !== undefined && item !== null) _query.append('weekNumbers', String(item));
     }
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3519,17 +3519,17 @@ export async function getWorkforcemanagementBusinessunitWeekShorttermforecasts(c
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3546,17 +3546,17 @@ export async function getWorkforcemanagementBusinessunitWorkplanbid(client, busi
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3574,18 +3574,18 @@ export async function getWorkforcemanagementBusinessunitWorkplanbidGroup(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}/groups/{bidGroupId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
-  path = path.replace('{' + 'bidGroupId' + '}', encodeURIComponent(String(bidGroupId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}/groups/{bidGroupId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  _path = _path.replace('{' + 'bidGroupId' + '}', encodeURIComponent(String(bidGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3603,18 +3603,18 @@ export async function getWorkforcemanagementBusinessunitWorkplanbidGroupPreferen
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}/groups/{bidGroupId}/preferences';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
-  path = path.replace('{' + 'bidGroupId' + '}', encodeURIComponent(String(bidGroupId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}/groups/{bidGroupId}/preferences';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  _path = _path.replace('{' + 'bidGroupId' + '}', encodeURIComponent(String(bidGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3631,17 +3631,17 @@ export async function getWorkforcemanagementBusinessunitWorkplanbidGroupsSummary
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}/groups/summary';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}/groups/summary';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3657,16 +3657,16 @@ export async function getWorkforcemanagementBusinessunitWorkplanbids(client, bus
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3681,21 +3681,21 @@ export async function getWorkforcemanagementBusinessunits(client, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { feature, divisionId, signal } = options || {};
-  const path = '/api/v2/workforcemanagement/businessunits';
+  const _path = '/api/v2/workforcemanagement/businessunits';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (feature !== undefined && feature !== null) {
-    query.set('feature', String(feature));
+    _query.set('feature', String(feature));
   }
   if (divisionId !== undefined && divisionId !== null) {
-    query.set('divisionId', String(divisionId));
+    _query.set('divisionId', String(divisionId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3710,20 +3710,20 @@ export async function getWorkforcemanagementBusinessunitsDivisionviews(client, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { divisionId, signal } = options || {};
-  const path = '/api/v2/workforcemanagement/businessunits/divisionviews';
+  const _path = '/api/v2/workforcemanagement/businessunits/divisionviews';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3739,18 +3739,18 @@ export async function getWorkforcemanagementCalendarDataIcs(client, calendarId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/calendar/data/ics';
+  const _path = '/api/v2/workforcemanagement/calendar/data/ics';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (calendarId !== undefined && calendarId !== null) {
-    query.set('calendarId', String(calendarId));
+    _query.set('calendarId', String(calendarId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3765,15 +3765,15 @@ export async function getWorkforcemanagementCalendarUrlIcs(client, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/calendar/url/ics';
+  const _path = '/api/v2/workforcemanagement/calendar/url/ics';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3789,16 +3789,16 @@ export async function getWorkforcemanagementHistoricaldataBulkRemoveJob(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/historicaldata/bulk/remove/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/historicaldata/bulk/remove/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3813,15 +3813,15 @@ export async function getWorkforcemanagementHistoricaldataBulkRemoveJobs(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/historicaldata/bulk/remove/jobs';
+  const _path = '/api/v2/workforcemanagement/historicaldata/bulk/remove/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3836,15 +3836,15 @@ export async function getWorkforcemanagementHistoricaldataImportstatus(client, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/historicaldata/importstatus';
+  const _path = '/api/v2/workforcemanagement/historicaldata/importstatus';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3860,16 +3860,16 @@ export async function getWorkforcemanagementHistoricaldataImportstatusJobId(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/historicaldata/importstatus/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/historicaldata/importstatus/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3884,15 +3884,15 @@ export async function getWorkforcemanagementIntegrationsHris(client, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/integrations/hris';
+  const _path = '/api/v2/workforcemanagement/integrations/hris';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3908,16 +3908,16 @@ export async function getWorkforcemanagementIntegrationsHrisTimeofftypesJob(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/integrations/hris/timeofftypes/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/integrations/hris/timeofftypes/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3935,21 +3935,21 @@ export async function getWorkforcemanagementManagementunit(client, managementUni
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3966,16 +3966,16 @@ export async function getWorkforcemanagementManagementunitActivitycodes(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/activitycodes';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/activitycodes';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3991,19 +3991,19 @@ export async function getWorkforcemanagementManagementunitAdherence(client, mana
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/adherence';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/adherence';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4020,25 +4020,25 @@ export async function getWorkforcemanagementManagementunitAgent(client, manageme
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { excludeCapabilities, expand, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/agents/{agentId}';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/agents/{agentId}';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (excludeCapabilities !== undefined && excludeCapabilities !== null) {
-    query.set('excludeCapabilities', String(excludeCapabilities));
+    _query.set('excludeCapabilities', String(excludeCapabilities));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4058,17 +4058,17 @@ export async function getWorkforcemanagementManagementunitAgentShifttrades(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/agents/{agentId}/shifttrades';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/agents/{agentId}/shifttrades';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4084,16 +4084,16 @@ export async function getWorkforcemanagementManagementunitDecisionmetrics(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/decisionmetrics';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/decisionmetrics';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4109,16 +4109,16 @@ export async function getWorkforcemanagementManagementunitSelfscheduleSettings(c
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/selfschedule/settings';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/selfschedule/settings';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4137,16 +4137,16 @@ export async function getWorkforcemanagementManagementunitShifttradesMatched(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/shifttrades/matched';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/shifttrades/matched';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4162,16 +4162,16 @@ export async function getWorkforcemanagementManagementunitShifttradesUsers(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/shifttrades/users';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/shifttrades/users';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4191,17 +4191,17 @@ export async function getWorkforcemanagementManagementunitTimeofflimit(client, m
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeofflimits/{timeOffLimitId}';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeofflimits/{timeOffLimitId}';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4220,16 +4220,16 @@ export async function getWorkforcemanagementManagementunitTimeofflimits(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeofflimits';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeofflimits';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4247,17 +4247,17 @@ export async function getWorkforcemanagementManagementunitTimeoffplan(client, ma
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffplans/{timeOffPlanId}';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'timeOffPlanId' + '}', encodeURIComponent(String(timeOffPlanId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffplans/{timeOffPlanId}';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'timeOffPlanId' + '}', encodeURIComponent(String(timeOffPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4274,16 +4274,16 @@ export async function getWorkforcemanagementManagementunitTimeoffplans(client, m
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffplans';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffplans';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4301,18 +4301,18 @@ export async function getWorkforcemanagementManagementunitUserTimeoffrequest(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/users/{userId}/timeoffrequests/{timeOffRequestId}';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
-  path = path.replace('{' + 'timeOffRequestId' + '}', encodeURIComponent(String(timeOffRequestId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/users/{userId}/timeoffrequests/{timeOffRequestId}';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  _path = _path.replace('{' + 'timeOffRequestId' + '}', encodeURIComponent(String(timeOffRequestId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4330,18 +4330,18 @@ export async function getWorkforcemanagementManagementunitUserTimeoffrequestTime
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/users/{userId}/timeoffrequests/{timeOffRequestId}/timeofflimits';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
-  path = path.replace('{' + 'timeOffRequestId' + '}', encodeURIComponent(String(timeOffRequestId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/users/{userId}/timeoffrequests/{timeOffRequestId}/timeofflimits';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  _path = _path.replace('{' + 'timeOffRequestId' + '}', encodeURIComponent(String(timeOffRequestId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4358,17 +4358,17 @@ export async function getWorkforcemanagementManagementunitUserTimeoffrequests(cl
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/users/{userId}/timeoffrequests';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/users/{userId}/timeoffrequests';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4384,16 +4384,16 @@ export async function getWorkforcemanagementManagementunitUsers(client, manageme
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/users';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/users';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4412,24 +4412,24 @@ export async function getWorkforcemanagementManagementunitWeekSchedule(client, m
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/weeks/{weekId}/schedules/{scheduleId}';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
-  path = path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/weeks/{weekId}/schedules/{scheduleId}';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  _path = _path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4447,26 +4447,26 @@ export async function getWorkforcemanagementManagementunitWeekSchedules(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeOnlyPublished, earliestWeekDate, latestWeekDate, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/weeks/{weekId}/schedules';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/weeks/{weekId}/schedules';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeOnlyPublished !== undefined && includeOnlyPublished !== null) {
-    query.set('includeOnlyPublished', String(includeOnlyPublished));
+    _query.set('includeOnlyPublished', String(includeOnlyPublished));
   }
   if (earliestWeekDate !== undefined && earliestWeekDate !== null) {
-    query.set('earliestWeekDate', String(earliestWeekDate));
+    _query.set('earliestWeekDate', String(earliestWeekDate));
   }
   if (latestWeekDate !== undefined && latestWeekDate !== null) {
-    query.set('latestWeekDate', String(latestWeekDate));
+    _query.set('latestWeekDate', String(latestWeekDate));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4486,26 +4486,26 @@ export async function getWorkforcemanagementManagementunitWeekShifttrades(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { evaluateMatches, includeCrossWeekShifts, forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/weeks/{weekDateId}/shifttrades';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/weeks/{weekDateId}/shifttrades';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (evaluateMatches !== undefined && evaluateMatches !== null) {
-    query.set('evaluateMatches', String(evaluateMatches));
+    _query.set('evaluateMatches', String(evaluateMatches));
   }
   if (includeCrossWeekShifts !== undefined && includeCrossWeekShifts !== null) {
-    query.set('includeCrossWeekShifts', String(includeCrossWeekShifts));
+    _query.set('includeCrossWeekShifts', String(includeCrossWeekShifts));
   }
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4522,22 +4522,22 @@ export async function getWorkforcemanagementManagementunitWorkplan(client, manag
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeOnly, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplans/{workPlanId}';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'workPlanId' + '}', encodeURIComponent(String(workPlanId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplans/{workPlanId}';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'workPlanId' + '}', encodeURIComponent(String(workPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(includeOnly)) {
     for (const item of includeOnly) {
-      if (item !== undefined && item !== null) query.append('includeOnly', String(item));
+      if (item !== undefined && item !== null) _query.append('includeOnly', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4554,17 +4554,17 @@ export async function getWorkforcemanagementManagementunitWorkplanrotation(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplanrotations/{workPlanRotationId}';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'workPlanRotationId' + '}', encodeURIComponent(String(workPlanRotationId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplanrotations/{workPlanRotationId}';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'workPlanRotationId' + '}', encodeURIComponent(String(workPlanRotationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4580,21 +4580,21 @@ export async function getWorkforcemanagementManagementunitWorkplanrotations(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplanrotations';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplanrotations';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4612,29 +4612,29 @@ export async function getWorkforcemanagementManagementunitWorkplans(client, mana
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, exclude, forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplans';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplans';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (Array.isArray(exclude)) {
     for (const item of exclude) {
-      if (item !== undefined && item !== null) query.append('exclude', String(item));
+      if (item !== undefined && item !== null) _query.append('exclude', String(item));
     }
   }
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4649,30 +4649,30 @@ export async function getWorkforcemanagementManagementunits(client, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, expand, feature, divisionId, signal } = options || {};
-  const path = '/api/v2/workforcemanagement/managementunits';
+  const _path = '/api/v2/workforcemanagement/managementunits';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
   if (feature !== undefined && feature !== null) {
-    query.set('feature', String(feature));
+    _query.set('feature', String(feature));
   }
   if (divisionId !== undefined && divisionId !== null) {
-    query.set('divisionId', String(divisionId));
+    _query.set('divisionId', String(divisionId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4711,20 +4711,20 @@ export async function getWorkforcemanagementManagementunitsDivisionviews(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { divisionId, signal } = options || {};
-  const path = '/api/v2/workforcemanagement/managementunits/divisionviews';
+  const _path = '/api/v2/workforcemanagement/managementunits/divisionviews';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4741,15 +4741,15 @@ export async function getWorkforcemanagementNotifications(client, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/notifications';
+  const _path = '/api/v2/workforcemanagement/notifications';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4765,16 +4765,16 @@ export async function getWorkforcemanagementSchedulebidPreference(client, bidId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/schedulebids/{bidId}/preference';
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  let _path = '/api/v2/workforcemanagement/schedulebids/{bidId}/preference';
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4790,16 +4790,16 @@ export async function getWorkforcemanagementSchedulebidSchedulesets(client, bidI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/schedulebids/{bidId}/schedulesets';
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  let _path = '/api/v2/workforcemanagement/schedulebids/{bidId}/schedulesets';
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4814,15 +4814,15 @@ export async function getWorkforcemanagementSchedulebids(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/schedulebids';
+  const _path = '/api/v2/workforcemanagement/schedulebids';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4838,16 +4838,16 @@ export async function getWorkforcemanagementSchedulingjob(client, jobId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/schedulingjobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/schedulingjobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4863,16 +4863,16 @@ export async function getWorkforcemanagementSelfscheduleActivitymove(client, act
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/selfschedule/activitymoves/{activityMoveId}';
-  path = path.replace('{' + 'activityMoveId' + '}', encodeURIComponent(String(activityMoveId)));
+  let _path = '/api/v2/workforcemanagement/selfschedule/activitymoves/{activityMoveId}';
+  _path = _path.replace('{' + 'activityMoveId' + '}', encodeURIComponent(String(activityMoveId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4890,16 +4890,16 @@ export async function getWorkforcemanagementSelfscheduleJob(client, jobId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/selfschedule/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/selfschedule/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4917,16 +4917,16 @@ export async function getWorkforcemanagementSelfscheduleOffersJob(client, jobId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/selfschedule/offers/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/selfschedule/offers/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4941,15 +4941,15 @@ export async function getWorkforcemanagementSelfscheduleQuery(client, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/selfschedule/query';
+  const _path = '/api/v2/workforcemanagement/selfschedule/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4964,15 +4964,15 @@ export async function getWorkforcemanagementSelfscheduleSettings(client, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/selfschedule/settings';
+  const _path = '/api/v2/workforcemanagement/selfschedule/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4990,15 +4990,15 @@ export async function getWorkforcemanagementShifttrades(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/shifttrades';
+  const _path = '/api/v2/workforcemanagement/shifttrades';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -5017,17 +5017,17 @@ export async function getWorkforcemanagementShifttradingTradeJob(client, tradeId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/shifttrading/trades/{tradeId}/jobs/{jobId}';
-  path = path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/shifttrading/trades/{tradeId}/jobs/{jobId}';
+  _path = _path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -5046,17 +5046,17 @@ export async function getWorkforcemanagementShifttradingTradeMatchJob(client, tr
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/shifttrading/trades/{tradeId}/match/jobs/{jobId}';
-  path = path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/shifttrading/trades/{tradeId}/match/jobs/{jobId}';
+  _path = _path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -5075,17 +5075,17 @@ export async function getWorkforcemanagementShifttradingTradeStateJob(client, tr
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/shifttrading/trades/{tradeId}/state/jobs/{jobId}';
-  path = path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/shifttrading/trades/{tradeId}/state/jobs/{jobId}';
+  _path = _path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -5103,16 +5103,16 @@ export async function getWorkforcemanagementShifttradingTradesJob(client, jobId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/shifttrading/trades/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/shifttrading/trades/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -5130,16 +5130,16 @@ export async function getWorkforcemanagementShifttradingTradesMineQueryJob(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/shifttrading/trades/mine/query/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/shifttrading/trades/mine/query/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -5155,16 +5155,16 @@ export async function getWorkforcemanagementShrinkageJob(client, jobId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/shrinkage/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/shrinkage/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -5180,16 +5180,16 @@ export async function getWorkforcemanagementTeamAdherence(client, teamId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/teams/{teamId}/adherence';
-  path = path.replace('{' + 'teamId' + '}', encodeURIComponent(String(teamId)));
+  let _path = '/api/v2/workforcemanagement/teams/{teamId}/adherence';
+  _path = _path.replace('{' + 'teamId' + '}', encodeURIComponent(String(teamId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -5205,16 +5205,16 @@ export async function getWorkforcemanagementTimeoffbalanceJob(client, jobId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/timeoffbalance/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/timeoffbalance/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -5230,16 +5230,16 @@ export async function getWorkforcemanagementTimeoffrequest(client, timeOffReques
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/timeoffrequests/{timeOffRequestId}';
-  path = path.replace('{' + 'timeOffRequestId' + '}', encodeURIComponent(String(timeOffRequestId)));
+  let _path = '/api/v2/workforcemanagement/timeoffrequests/{timeOffRequestId}';
+  _path = _path.replace('{' + 'timeOffRequestId' + '}', encodeURIComponent(String(timeOffRequestId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -5255,16 +5255,16 @@ export async function getWorkforcemanagementTimeoffrequestWaitlistpositions(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/timeoffrequests/{timeOffRequestId}/waitlistpositions';
-  path = path.replace('{' + 'timeOffRequestId' + '}', encodeURIComponent(String(timeOffRequestId)));
+  let _path = '/api/v2/workforcemanagement/timeoffrequests/{timeOffRequestId}/waitlistpositions';
+  _path = _path.replace('{' + 'timeOffRequestId' + '}', encodeURIComponent(String(timeOffRequestId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -5279,15 +5279,15 @@ export async function getWorkforcemanagementTimeoffrequests(client, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/timeoffrequests';
+  const _path = '/api/v2/workforcemanagement/timeoffrequests';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -5305,16 +5305,16 @@ export async function getWorkforcemanagementTimeoffrequestsEvaluateJob(client, j
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/timeoffrequests/evaluate/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/timeoffrequests/evaluate/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -5329,15 +5329,15 @@ export async function getWorkforcemanagementUnavailabletimesSettings(client, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/unavailabletimes/settings';
+  const _path = '/api/v2/workforcemanagement/unavailabletimes/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -5353,16 +5353,16 @@ export async function getWorkforcemanagementUnavailabletimesValidationJob(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/unavailabletimes/validation/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/unavailabletimes/validation/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -5378,16 +5378,16 @@ export async function getWorkforcemanagementUserWorkplanbidranks(client, userId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/users/{userId}/workplanbidranks';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/workforcemanagement/users/{userId}/workplanbidranks';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -5403,16 +5403,16 @@ export async function getWorkforcemanagementWorkplanbidPreferences(client, bidId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/workplanbids/{bidId}/preferences';
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  let _path = '/api/v2/workforcemanagement/workplanbids/{bidId}/preferences';
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -5428,16 +5428,16 @@ export async function getWorkforcemanagementWorkplanbidWorkplans(client, bidId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/workplanbids/{bidId}/workplans';
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  let _path = '/api/v2/workforcemanagement/workplanbids/{bidId}/workplans';
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -5452,15 +5452,15 @@ export async function getWorkforcemanagementWorkplanbids(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/workplanbids';
+  const _path = '/api/v2/workforcemanagement/workplanbids';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -5477,16 +5477,16 @@ export async function patchWorkforcemanagementAdherenceAdjustment(client, adjust
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/adherence/adjustments/{adjustmentId}';
-  path = path.replace('{' + 'adjustmentId' + '}', encodeURIComponent(String(adjustmentId)));
+  let _path = '/api/v2/workforcemanagement/adherence/adjustments/{adjustmentId}';
+  _path = _path.replace('{' + 'adjustmentId' + '}', encodeURIComponent(String(adjustmentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5505,17 +5505,17 @@ export async function patchWorkforcemanagementAgentAdherenceAdjustment(client, a
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/agents/{agentId}/adherence/adjustments/{adjustmentId}';
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
-  path = path.replace('{' + 'adjustmentId' + '}', encodeURIComponent(String(adjustmentId)));
+  let _path = '/api/v2/workforcemanagement/agents/{agentId}/adherence/adjustments/{adjustmentId}';
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  _path = _path.replace('{' + 'adjustmentId' + '}', encodeURIComponent(String(adjustmentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5534,17 +5534,17 @@ export async function patchWorkforcemanagementAgentAdherenceExplanation(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/agents/{agentId}/adherence/explanations/{explanationId}';
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
-  path = path.replace('{' + 'explanationId' + '}', encodeURIComponent(String(explanationId)));
+  let _path = '/api/v2/workforcemanagement/agents/{agentId}/adherence/explanations/{explanationId}';
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  _path = _path.replace('{' + 'explanationId' + '}', encodeURIComponent(String(explanationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5564,16 +5564,16 @@ export async function patchWorkforcemanagementAgentUnavailabletimes(client, agen
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/agents/{agentId}/unavailabletimes';
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  let _path = '/api/v2/workforcemanagement/agents/{agentId}/unavailabletimes';
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5591,16 +5591,16 @@ export async function patchWorkforcemanagementAlternativeshiftsTrade(client, tra
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/alternativeshifts/trades/{tradeId}';
-  path = path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
+  let _path = '/api/v2/workforcemanagement/alternativeshifts/trades/{tradeId}';
+  _path = _path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5617,15 +5617,15 @@ export async function patchWorkforcemanagementAlternativeshiftsTradesStateJobs(c
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/alternativeshifts/trades/state/jobs';
+  const _path = '/api/v2/workforcemanagement/alternativeshifts/trades/state/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5643,19 +5643,19 @@ export async function patchWorkforcemanagementBusinessunit(client, businessUnitI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeSchedulingDefaultMessageSeverities, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeSchedulingDefaultMessageSeverities !== undefined && includeSchedulingDefaultMessageSeverities !== null) {
-    query.set('includeSchedulingDefaultMessageSeverities', String(includeSchedulingDefaultMessageSeverities));
+    _query.set('includeSchedulingDefaultMessageSeverities', String(includeSchedulingDefaultMessageSeverities));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5674,17 +5674,17 @@ export async function patchWorkforcemanagementBusinessunitActivitycode(client, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activitycodes/{activityCodeId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'activityCodeId' + '}', encodeURIComponent(String(activityCodeId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activitycodes/{activityCodeId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'activityCodeId' + '}', encodeURIComponent(String(activityCodeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5702,16 +5702,16 @@ export async function patchWorkforcemanagementBusinessunitActivitycodesBulk(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activitycodes/bulk';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activitycodes/bulk';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5732,17 +5732,17 @@ export async function patchWorkforcemanagementBusinessunitActivityplan(client, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5760,16 +5760,16 @@ export async function patchWorkforcemanagementBusinessunitAdherenceAdjustmentsBu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/bulk';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/bulk';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5788,17 +5788,17 @@ export async function patchWorkforcemanagementBusinessunitAdherenceAdjustmentsRe
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/reasoncodes/{reasonCodeId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'reasonCodeId' + '}', encodeURIComponent(String(reasonCodeId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/reasoncodes/{reasonCodeId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'reasonCodeId' + '}', encodeURIComponent(String(reasonCodeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5816,16 +5816,16 @@ export async function patchWorkforcemanagementBusinessunitAdherenceAdjustmentsRe
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/reasoncodes/bulk';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/reasoncodes/bulk';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5843,16 +5843,16 @@ export async function patchWorkforcemanagementBusinessunitAdherenceAdjustmentsSe
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/settings';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/settings';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5870,16 +5870,16 @@ export async function patchWorkforcemanagementBusinessunitAlternativeshiftsSetti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/alternativeshifts/settings';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/alternativeshifts/settings';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5898,17 +5898,17 @@ export async function patchWorkforcemanagementBusinessunitCapacityplan(client, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/{capacityPlanId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'capacityPlanId' + '}', encodeURIComponent(String(capacityPlanId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/{capacityPlanId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'capacityPlanId' + '}', encodeURIComponent(String(capacityPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5926,16 +5926,16 @@ export async function patchWorkforcemanagementBusinessunitMinimumstaffingSetting
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/minimumstaffing/settings';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/minimumstaffing/settings';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5956,17 +5956,17 @@ export async function patchWorkforcemanagementBusinessunitOpportunity(client, bu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/opportunities/{opportunityId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'opportunityId' + '}', encodeURIComponent(String(opportunityId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/opportunities/{opportunityId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'opportunityId' + '}', encodeURIComponent(String(opportunityId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -5987,17 +5987,17 @@ export async function patchWorkforcemanagementBusinessunitPlanninggroup(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/planninggroups/{planningGroupId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'planningGroupId' + '}', encodeURIComponent(String(planningGroupId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/planninggroups/{planningGroupId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'planningGroupId' + '}', encodeURIComponent(String(planningGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6016,17 +6016,17 @@ export async function patchWorkforcemanagementBusinessunitSchedulebid(client, bu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6046,18 +6046,18 @@ export async function patchWorkforcemanagementBusinessunitSchedulebidGroup(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}/groups/{bidGroupId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
-  path = path.replace('{' + 'bidGroupId' + '}', encodeURIComponent(String(bidGroupId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}/groups/{bidGroupId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  _path = _path.replace('{' + 'bidGroupId' + '}', encodeURIComponent(String(bidGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6077,18 +6077,18 @@ export async function patchWorkforcemanagementBusinessunitSchedulebidGroupPrefer
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}/groups/{bidGroupId}/preferences';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
-  path = path.replace('{' + 'bidGroupId' + '}', encodeURIComponent(String(bidGroupId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}/groups/{bidGroupId}/preferences';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  _path = _path.replace('{' + 'bidGroupId' + '}', encodeURIComponent(String(bidGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6106,16 +6106,16 @@ export async function patchWorkforcemanagementBusinessunitSchedulerSettings(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/scheduler/settings';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/scheduler/settings';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6134,17 +6134,17 @@ export async function patchWorkforcemanagementBusinessunitSchedulingRun(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/scheduling/runs/{runId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'runId' + '}', encodeURIComponent(String(runId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/scheduling/runs/{runId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'runId' + '}', encodeURIComponent(String(runId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6163,17 +6163,17 @@ export async function patchWorkforcemanagementBusinessunitServicegoaltemplate(cl
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/servicegoaltemplates/{serviceGoalTemplateId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'serviceGoalTemplateId' + '}', encodeURIComponent(String(serviceGoalTemplateId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/servicegoaltemplates/{serviceGoalTemplateId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'serviceGoalTemplateId' + '}', encodeURIComponent(String(serviceGoalTemplateId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6192,17 +6192,17 @@ export async function patchWorkforcemanagementBusinessunitStaffinggroup(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/staffinggroups/{staffingGroupId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'staffingGroupId' + '}', encodeURIComponent(String(staffingGroupId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/staffinggroups/{staffingGroupId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'staffingGroupId' + '}', encodeURIComponent(String(staffingGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6221,17 +6221,17 @@ export async function patchWorkforcemanagementBusinessunitTimeoffplan(client, bu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeoffplans/{timeOffPlanId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'timeOffPlanId' + '}', encodeURIComponent(String(timeOffPlanId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeoffplans/{timeOffPlanId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'timeOffPlanId' + '}', encodeURIComponent(String(timeOffPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6250,17 +6250,17 @@ export async function patchWorkforcemanagementBusinessunitWorkplanbid(client, bu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6280,18 +6280,18 @@ export async function patchWorkforcemanagementBusinessunitWorkplanbidGroup(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}/groups/{bidGroupId}';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
-  path = path.replace('{' + 'bidGroupId' + '}', encodeURIComponent(String(bidGroupId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}/groups/{bidGroupId}';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  _path = _path.replace('{' + 'bidGroupId' + '}', encodeURIComponent(String(bidGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6311,18 +6311,18 @@ export async function patchWorkforcemanagementBusinessunitWorkplanbidGroupPrefer
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}/groups/{bidGroupId}/preferences';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
-  path = path.replace('{' + 'bidGroupId' + '}', encodeURIComponent(String(bidGroupId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}/groups/{bidGroupId}/preferences';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  _path = _path.replace('{' + 'bidGroupId' + '}', encodeURIComponent(String(bidGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6340,16 +6340,16 @@ export async function patchWorkforcemanagementManagementunit(client, managementU
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6367,16 +6367,16 @@ export async function patchWorkforcemanagementManagementunitAgents(client, manag
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/agents';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/agents';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6394,16 +6394,16 @@ export async function patchWorkforcemanagementManagementunitAgentsWorkplansBulk(
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/agents/workplans/bulk';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/agents/workplans/bulk';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6421,16 +6421,16 @@ export async function patchWorkforcemanagementManagementunitSelfscheduleSettings
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/selfschedule/settings';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/selfschedule/settings';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6452,17 +6452,17 @@ export async function patchWorkforcemanagementManagementunitTimeofflimit(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeofflimits/{timeOffLimitId}';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeofflimits/{timeOffLimitId}';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6482,17 +6482,17 @@ export async function patchWorkforcemanagementManagementunitTimeoffplan(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffplans/{timeOffPlanId}';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'timeOffPlanId' + '}', encodeURIComponent(String(timeOffPlanId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffplans/{timeOffPlanId}';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'timeOffPlanId' + '}', encodeURIComponent(String(timeOffPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6512,18 +6512,18 @@ export async function patchWorkforcemanagementManagementunitTimeoffrequestUserIn
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffrequests/{timeOffRequestId}/users/{userId}/integrationstatus';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'timeOffRequestId' + '}', encodeURIComponent(String(timeOffRequestId)));
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffrequests/{timeOffRequestId}/users/{userId}/integrationstatus';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'timeOffRequestId' + '}', encodeURIComponent(String(timeOffRequestId)));
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6541,16 +6541,16 @@ export async function patchWorkforcemanagementManagementunitUnavailabletimesSett
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/unavailabletimes/settings';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/unavailabletimes/settings';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6570,18 +6570,18 @@ export async function patchWorkforcemanagementManagementunitUserTimeoffrequest(c
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/users/{userId}/timeoffrequests/{timeOffRequestId}';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
-  path = path.replace('{' + 'timeOffRequestId' + '}', encodeURIComponent(String(timeOffRequestId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/users/{userId}/timeoffrequests/{timeOffRequestId}';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  _path = _path.replace('{' + 'timeOffRequestId' + '}', encodeURIComponent(String(timeOffRequestId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6604,18 +6604,18 @@ export async function patchWorkforcemanagementManagementunitWeekShifttrade(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/weeks/{weekDateId}/shifttrades/{tradeId}';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
-  path = path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/weeks/{weekDateId}/shifttrades/{tradeId}';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
+  _path = _path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6634,20 +6634,20 @@ export async function patchWorkforcemanagementManagementunitWorkplan(client, man
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { validationMode, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplans/{workPlanId}';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'workPlanId' + '}', encodeURIComponent(String(workPlanId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplans/{workPlanId}';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'workPlanId' + '}', encodeURIComponent(String(workPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (validationMode !== undefined && validationMode !== null) {
-    query.set('validationMode', String(validationMode));
+    _query.set('validationMode', String(validationMode));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6666,17 +6666,17 @@ export async function patchWorkforcemanagementManagementunitWorkplanrotation(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplanrotations/{workPlanRotationId}';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'workPlanRotationId' + '}', encodeURIComponent(String(workPlanRotationId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplanrotations/{workPlanRotationId}';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'workPlanRotationId' + '}', encodeURIComponent(String(workPlanRotationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6694,16 +6694,16 @@ export async function patchWorkforcemanagementTimeoffrequest(client, timeOffRequ
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/timeoffrequests/{timeOffRequestId}';
-  path = path.replace('{' + 'timeOffRequestId' + '}', encodeURIComponent(String(timeOffRequestId)));
+  let _path = '/api/v2/workforcemanagement/timeoffrequests/{timeOffRequestId}';
+  _path = _path.replace('{' + 'timeOffRequestId' + '}', encodeURIComponent(String(timeOffRequestId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6723,16 +6723,16 @@ export async function patchWorkforcemanagementTimeoffrequestsEvaluateJobStatus(c
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/timeoffrequests/evaluate/jobs/{jobId}/status';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/workforcemanagement/timeoffrequests/evaluate/jobs/{jobId}/status';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6749,15 +6749,15 @@ export async function patchWorkforcemanagementUnavailabletimes(client, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/unavailabletimes';
+  const _path = '/api/v2/workforcemanagement/unavailabletimes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6775,16 +6775,16 @@ export async function patchWorkforcemanagementUserWorkplanbidranks(client, userI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/users/{userId}/workplanbidranks';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/workforcemanagement/users/{userId}/workplanbidranks';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6801,15 +6801,15 @@ export async function patchWorkforcemanagementUsersWorkplanbidranksBulk(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/users/workplanbidranks/bulk';
+  const _path = '/api/v2/workforcemanagement/users/workplanbidranks/bulk';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6827,16 +6827,16 @@ export async function patchWorkforcemanagementWorkplanbidPreferences(client, bid
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/workplanbids/{bidId}/preferences';
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  let _path = '/api/v2/workforcemanagement/workplanbids/{bidId}/preferences';
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6853,15 +6853,15 @@ export async function postWorkforcemanagementAdherenceAdjustments(client, body, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/adherence/adjustments';
+  const _path = '/api/v2/workforcemanagement/adherence/adjustments';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6878,24 +6878,24 @@ export async function postWorkforcemanagementAdherenceAdjustmentsQuery(client, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, signal } = options || {};
-  const path = '/api/v2/workforcemanagement/adherence/adjustments/query';
+  const _path = '/api/v2/workforcemanagement/adherence/adjustments/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6912,15 +6912,15 @@ export async function postWorkforcemanagementAdherenceExplanations(client, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/adherence/explanations';
+  const _path = '/api/v2/workforcemanagement/adherence/explanations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6937,21 +6937,21 @@ export async function postWorkforcemanagementAdherenceExplanationsQuery(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, forceDownloadService, signal } = options || {};
-  const path = '/api/v2/workforcemanagement/adherence/explanations/query';
+  const _path = '/api/v2/workforcemanagement/adherence/explanations/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6968,15 +6968,15 @@ export async function postWorkforcemanagementAdherenceHistoricalBulk(client, bod
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/adherence/historical/bulk';
+  const _path = '/api/v2/workforcemanagement/adherence/historical/bulk';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -6994,16 +6994,16 @@ export async function postWorkforcemanagementAgentAdherenceAdjustments(client, a
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/agents/{agentId}/adherence/adjustments';
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  let _path = '/api/v2/workforcemanagement/agents/{agentId}/adherence/adjustments';
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7021,25 +7021,25 @@ export async function postWorkforcemanagementAgentAdherenceAdjustmentsQuery(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/agents/{agentId}/adherence/adjustments/query';
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  let _path = '/api/v2/workforcemanagement/agents/{agentId}/adherence/adjustments/query';
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7057,16 +7057,16 @@ export async function postWorkforcemanagementAgentAdherenceExplanations(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/agents/{agentId}/adherence/explanations';
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  let _path = '/api/v2/workforcemanagement/agents/{agentId}/adherence/explanations';
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7084,22 +7084,22 @@ export async function postWorkforcemanagementAgentAdherenceExplanationsQuery(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/agents/{agentId}/adherence/explanations/query';
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  let _path = '/api/v2/workforcemanagement/agents/{agentId}/adherence/explanations/query';
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7117,16 +7117,16 @@ export async function postWorkforcemanagementAgentUnavailabletimesQuery(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/agents/{agentId}/unavailabletimes/query';
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  let _path = '/api/v2/workforcemanagement/agents/{agentId}/unavailabletimes/query';
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7143,15 +7143,15 @@ export async function postWorkforcemanagementAgents(client, body, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/agents';
+  const _path = '/api/v2/workforcemanagement/agents';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7168,15 +7168,15 @@ export async function postWorkforcemanagementAgentsIntegrationsHrisQuery(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/agents/integrations/hris/query';
+  const _path = '/api/v2/workforcemanagement/agents/integrations/hris/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7195,20 +7195,20 @@ export async function postWorkforcemanagementAgentsMeAdherenceHistoricalJobs(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/workforcemanagement/agents/me/adherence/historical/jobs';
+  const _path = '/api/v2/workforcemanagement/agents/me/adherence/historical/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7225,15 +7225,15 @@ export async function postWorkforcemanagementAgentsMePossibleworkshifts(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/agents/me/possibleworkshifts';
+  const _path = '/api/v2/workforcemanagement/agents/me/possibleworkshifts';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7252,15 +7252,15 @@ export async function postWorkforcemanagementAgentsOpportunitiesEnrollmentsBulkA
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/agents/opportunities/enrollments/bulk/add';
+  const _path = '/api/v2/workforcemanagement/agents/opportunities/enrollments/bulk/add';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7279,15 +7279,15 @@ export async function postWorkforcemanagementAgentsOpportunitiesEnrollmentsBulkS
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/agents/opportunities/enrollments/bulk/statuses/update';
+  const _path = '/api/v2/workforcemanagement/agents/opportunities/enrollments/bulk/statuses/update';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7306,21 +7306,21 @@ export async function postWorkforcemanagementAgentsOpportunitiesQuery(client, bo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, forceDownloadService, signal } = options || {};
-  const path = '/api/v2/workforcemanagement/agents/opportunities/query';
+  const _path = '/api/v2/workforcemanagement/agents/opportunities/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7337,21 +7337,21 @@ export async function postWorkforcemanagementAgentschedulesManagementunitsMine(c
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, forceDownloadService, signal } = options || {};
-  const path = '/api/v2/workforcemanagement/agentschedules/managementunits/mine';
+  const _path = '/api/v2/workforcemanagement/agentschedules/managementunits/mine';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7368,20 +7368,20 @@ export async function postWorkforcemanagementAgentschedulesMine(client, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/workforcemanagement/agentschedules/mine';
+  const _path = '/api/v2/workforcemanagement/agentschedules/mine';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7398,15 +7398,15 @@ export async function postWorkforcemanagementAlternativeshiftsOffersJobs(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/alternativeshifts/offers/jobs';
+  const _path = '/api/v2/workforcemanagement/alternativeshifts/offers/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7423,15 +7423,15 @@ export async function postWorkforcemanagementAlternativeshiftsOffersSearchJobs(c
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/alternativeshifts/offers/search/jobs';
+  const _path = '/api/v2/workforcemanagement/alternativeshifts/offers/search/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7448,15 +7448,15 @@ export async function postWorkforcemanagementAlternativeshiftsTrades(client, bod
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/alternativeshifts/trades';
+  const _path = '/api/v2/workforcemanagement/alternativeshifts/trades';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7474,16 +7474,16 @@ export async function postWorkforcemanagementBusinessunitActivitycodes(client, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activitycodes';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activitycodes';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7503,17 +7503,17 @@ export async function postWorkforcemanagementBusinessunitActivityplanDeletionsJo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/deletions/jobs';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/deletions/jobs';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -7533,18 +7533,18 @@ export async function postWorkforcemanagementBusinessunitActivityplanOccurrenceD
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/occurrences/{occurrenceId}/deletions/jobs';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
-  path = path.replace('{' + 'occurrenceId' + '}', encodeURIComponent(String(occurrenceId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/occurrences/{occurrenceId}/deletions/jobs';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
+  _path = _path.replace('{' + 'occurrenceId' + '}', encodeURIComponent(String(occurrenceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -7564,19 +7564,19 @@ export async function postWorkforcemanagementBusinessunitActivityplanOccurrenceS
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/occurrences/{occurrenceId}/sessions/{sessionId}/users/deletions/jobs';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
-  path = path.replace('{' + 'occurrenceId' + '}', encodeURIComponent(String(occurrenceId)));
-  path = path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/occurrences/{occurrenceId}/sessions/{sessionId}/users/deletions/jobs';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
+  _path = _path.replace('{' + 'occurrenceId' + '}', encodeURIComponent(String(occurrenceId)));
+  _path = _path.replace('{' + 'sessionId' + '}', encodeURIComponent(String(sessionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7596,18 +7596,18 @@ export async function postWorkforcemanagementBusinessunitActivityplanOccurrenceS
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/occurrences/{occurrenceId}/sessions/deletions/jobs';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
-  path = path.replace('{' + 'occurrenceId' + '}', encodeURIComponent(String(occurrenceId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/occurrences/{occurrenceId}/sessions/deletions/jobs';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
+  _path = _path.replace('{' + 'occurrenceId' + '}', encodeURIComponent(String(occurrenceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7628,17 +7628,17 @@ export async function postWorkforcemanagementBusinessunitActivityplanOccurrences
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/occurrences/deletions/jobs';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/occurrences/deletions/jobs';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7658,17 +7658,17 @@ export async function postWorkforcemanagementBusinessunitActivityplanRunsJobs(cl
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/runs/jobs';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans/{activityPlanId}/runs/jobs';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'activityPlanId' + '}', encodeURIComponent(String(activityPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -7685,16 +7685,16 @@ export async function postWorkforcemanagementBusinessunitActivityplans(client, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/activityplans';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7712,25 +7712,25 @@ export async function postWorkforcemanagementBusinessunitAdherenceAdjustmentsQue
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/query';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/query';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7748,16 +7748,16 @@ export async function postWorkforcemanagementBusinessunitAdherenceAdjustmentsQue
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/query/jobs';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/query/jobs';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7775,16 +7775,16 @@ export async function postWorkforcemanagementBusinessunitAdherenceAdjustmentsRea
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/reasoncodes';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/reasoncodes';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7802,16 +7802,16 @@ export async function postWorkforcemanagementBusinessunitAdherenceAdjustmentsRea
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/reasoncodes/bulk';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/adjustments/reasoncodes/bulk';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7829,22 +7829,22 @@ export async function postWorkforcemanagementBusinessunitAdherenceExplanationsQu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/explanations/query';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/adherence/explanations/query';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7862,22 +7862,22 @@ export async function postWorkforcemanagementBusinessunitAgentschedulesSearch(cl
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/agentschedules/search';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/agentschedules/search';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7895,19 +7895,19 @@ export async function postWorkforcemanagementBusinessunitAlternativeshiftsTrades
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/alternativeshifts/trades/search';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/alternativeshifts/trades/search';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7926,17 +7926,17 @@ export async function postWorkforcemanagementBusinessunitCapacityplanCopy(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/{capacityPlanId}/copy';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'capacityPlanId' + '}', encodeURIComponent(String(capacityPlanId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/{capacityPlanId}/copy';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'capacityPlanId' + '}', encodeURIComponent(String(capacityPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -7954,17 +7954,17 @@ export async function postWorkforcemanagementBusinessunitCapacityplanRequirement
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/{capacityPlanId}/requirement/generate';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'capacityPlanId' + '}', encodeURIComponent(String(capacityPlanId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/{capacityPlanId}/requirement/generate';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'capacityPlanId' + '}', encodeURIComponent(String(capacityPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -7982,17 +7982,17 @@ export async function postWorkforcemanagementBusinessunitCapacityplanStaffinggro
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/{capacityPlanId}/staffinggroupallocations';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'capacityPlanId' + '}', encodeURIComponent(String(capacityPlanId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/{capacityPlanId}/staffinggroupallocations';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'capacityPlanId' + '}', encodeURIComponent(String(capacityPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8011,17 +8011,17 @@ export async function postWorkforcemanagementBusinessunitCapacityplanStaffinggro
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/{capacityPlanId}/staffinggroupallocationshistory/query';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'capacityPlanId' + '}', encodeURIComponent(String(capacityPlanId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/{capacityPlanId}/staffinggroupallocationshistory/query';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'capacityPlanId' + '}', encodeURIComponent(String(capacityPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8040,18 +8040,18 @@ export async function postWorkforcemanagementBusinessunitCapacityplanningLongter
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplanning/longtermrequirements/automaticbestmethod/weeks/{weekDateId}/forecasts/{forecastId}/forceregenerate';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
-  path = path.replace('{' + 'forecastId' + '}', encodeURIComponent(String(forecastId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplanning/longtermrequirements/automaticbestmethod/weeks/{weekDateId}/forecasts/{forecastId}/forceregenerate';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
+  _path = _path.replace('{' + 'forecastId' + '}', encodeURIComponent(String(forecastId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -8068,16 +8068,16 @@ export async function postWorkforcemanagementBusinessunitCapacityplans(client, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8095,16 +8095,16 @@ export async function postWorkforcemanagementBusinessunitCapacityplansBulkRemove
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/bulk/remove';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/bulk/remove';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8124,16 +8124,16 @@ export async function postWorkforcemanagementBusinessunitCapacityplansForecastUp
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/forecast/uploadurls';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/capacityplans/forecast/uploadurls';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8151,16 +8151,16 @@ export async function postWorkforcemanagementBusinessunitDecisionmetricsUpdate(c
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/decisionmetrics/update';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/decisionmetrics/update';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8178,16 +8178,16 @@ export async function postWorkforcemanagementBusinessunitDecisionmetricsUpdateUp
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/decisionmetrics/update/uploadurl';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/decisionmetrics/update/uploadurl';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8205,19 +8205,19 @@ export async function postWorkforcemanagementBusinessunitIntraday(client, busine
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/intraday';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/intraday';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8235,16 +8235,16 @@ export async function postWorkforcemanagementBusinessunitMainforecastContinuousf
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/mainforecast/continuousforecast/session/export/forecast/jobs';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/mainforecast/continuousforecast/session/export/forecast/jobs';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8262,16 +8262,16 @@ export async function postWorkforcemanagementBusinessunitMainforecastContinuousf
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/mainforecast/continuousforecast/session/export/historical/jobs';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/mainforecast/continuousforecast/session/export/historical/jobs';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8289,16 +8289,16 @@ export async function postWorkforcemanagementBusinessunitMainforecastContinuousf
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/mainforecast/continuousforecast/session/export/snapshot/jobs';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/mainforecast/continuousforecast/session/export/snapshot/jobs';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8316,16 +8316,16 @@ export async function postWorkforcemanagementBusinessunitOpportunitiesBulkAdd(cl
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/opportunities/bulk/add';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/opportunities/bulk/add';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8345,16 +8345,16 @@ export async function postWorkforcemanagementBusinessunitOpportunitiesBulkPublis
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/opportunities/bulk/publish';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/opportunities/bulk/publish';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8374,16 +8374,16 @@ export async function postWorkforcemanagementBusinessunitOpportunitiesBulkRemove
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/opportunities/bulk/remove';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/opportunities/bulk/remove';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8403,16 +8403,16 @@ export async function postWorkforcemanagementBusinessunitOpportunitiesBulkStatus
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/opportunities/bulk/statuses/update';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/opportunities/bulk/statuses/update';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8432,16 +8432,16 @@ export async function postWorkforcemanagementBusinessunitOpportunitiesEnrollment
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/opportunities/enrollments/bulk/statuses/update';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/opportunities/enrollments/bulk/statuses/update';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8461,22 +8461,22 @@ export async function postWorkforcemanagementBusinessunitOpportunitiesEnrollment
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/opportunities/enrollments/query';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/opportunities/enrollments/query';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8494,16 +8494,16 @@ export async function postWorkforcemanagementBusinessunitOpportunitiesExternalac
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/opportunities/externalactivities/query';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/opportunities/externalactivities/query';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8521,19 +8521,19 @@ export async function postWorkforcemanagementBusinessunitOpportunitiesQuery(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/opportunities/query';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/opportunities/query';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8553,16 +8553,16 @@ export async function postWorkforcemanagementBusinessunitPlanninggroups(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/planninggroups';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/planninggroups';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8581,17 +8581,17 @@ export async function postWorkforcemanagementBusinessunitSchedulebidCopy(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}/copy';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}/copy';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8610,17 +8610,17 @@ export async function postWorkforcemanagementBusinessunitSchedulebidGroups(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}/groups';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/{bidId}/groups';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8638,16 +8638,16 @@ export async function postWorkforcemanagementBusinessunitSchedulebids(client, bu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8665,16 +8665,16 @@ export async function postWorkforcemanagementBusinessunitSchedulebidsEffectivesc
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/effectiveschedulesets';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/schedulebids/effectiveschedulesets';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8692,16 +8692,16 @@ export async function postWorkforcemanagementBusinessunitServicegoaltemplates(cl
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/servicegoaltemplates';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/servicegoaltemplates';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8719,22 +8719,22 @@ export async function postWorkforcemanagementBusinessunitShifttradingTradesEvalu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/shifttrading/trades/evaluate/jobs';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/shifttrading/trades/evaluate/jobs';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8752,22 +8752,22 @@ export async function postWorkforcemanagementBusinessunitShifttradingTradesQuery
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/shifttrading/trades/query/jobs';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/shifttrading/trades/query/jobs';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8785,22 +8785,22 @@ export async function postWorkforcemanagementBusinessunitShifttradingTradesState
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/shifttrading/trades/state/bulk/jobs';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/shifttrading/trades/state/bulk/jobs';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8818,22 +8818,22 @@ export async function postWorkforcemanagementBusinessunitShifttradingUnmatchedSe
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/shifttrading/unmatched/search/jobs';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/shifttrading/unmatched/search/jobs';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8851,19 +8851,19 @@ export async function postWorkforcemanagementBusinessunitShifttradingWeeksSummar
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/shifttrading/weeks/summary/jobs';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/shifttrading/weeks/summary/jobs';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8881,16 +8881,16 @@ export async function postWorkforcemanagementBusinessunitStaffinggroups(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/staffinggroups';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/staffinggroups';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8908,16 +8908,16 @@ export async function postWorkforcemanagementBusinessunitStaffinggroupsPlanningg
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/staffinggroups/planninggroups/query';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/staffinggroups/planninggroups/query';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8935,19 +8935,19 @@ export async function postWorkforcemanagementBusinessunitStaffinggroupsQuery(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/staffinggroups/query';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/staffinggroups/query';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8966,17 +8966,17 @@ export async function postWorkforcemanagementBusinessunitTimeofflimitGranularity
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits/{timeOffLimitId}/granularityconversion';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits/{timeOffLimitId}/granularityconversion';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -8997,17 +8997,17 @@ export async function postWorkforcemanagementBusinessunitTimeofflimitValuesImpor
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits/{timeOffLimitId}/values/import';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits/{timeOffLimitId}/values/import';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9028,17 +9028,17 @@ export async function postWorkforcemanagementBusinessunitTimeofflimitValuesImpor
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits/{timeOffLimitId}/values/import/uploadurl';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits/{timeOffLimitId}/values/import/uploadurl';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9057,17 +9057,17 @@ export async function postWorkforcemanagementBusinessunitTimeofflimitValuesQuery
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits/{timeOffLimitId}/values/query';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits/{timeOffLimitId}/values/query';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9085,16 +9085,16 @@ export async function postWorkforcemanagementBusinessunitTimeofflimits(client, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9113,16 +9113,16 @@ export async function postWorkforcemanagementBusinessunitTimeofflimitsValuesQuer
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits/values/query';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits/values/query';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9140,16 +9140,16 @@ export async function postWorkforcemanagementBusinessunitTimeoffplans(client, bu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeoffplans';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeoffplans';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9167,16 +9167,16 @@ export async function postWorkforcemanagementBusinessunitUnavailabletimesSchedul
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/unavailabletimes/schedules/query';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/unavailabletimes/schedules/query';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9194,16 +9194,16 @@ export async function postWorkforcemanagementBusinessunitUnavailabletimesSetting
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/unavailabletimes/settings/query';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/unavailabletimes/settings/query';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9223,24 +9223,24 @@ export async function postWorkforcemanagementBusinessunitWeekScheduleAgentschedu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/agentschedules/query';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
-  path = path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/agentschedules/query';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  _path = _path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9260,18 +9260,18 @@ export async function postWorkforcemanagementBusinessunitWeekScheduleCopy(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/copy';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
-  path = path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/copy';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  _path = _path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9291,18 +9291,18 @@ export async function postWorkforcemanagementBusinessunitWeekSchedulePerformance
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/performancepredictions/recalculations';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
-  path = path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/performancepredictions/recalculations';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  _path = _path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9322,18 +9322,18 @@ export async function postWorkforcemanagementBusinessunitWeekSchedulePerformance
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/performancepredictions/recalculations/uploadurl';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
-  path = path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/performancepredictions/recalculations/uploadurl';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  _path = _path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9353,18 +9353,18 @@ export async function postWorkforcemanagementBusinessunitWeekScheduleReschedule(
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/reschedule';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
-  path = path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/reschedule';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  _path = _path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9386,18 +9386,18 @@ export async function postWorkforcemanagementBusinessunitWeekScheduleUpdate(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/update';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
-  path = path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/update';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  _path = _path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9419,18 +9419,18 @@ export async function postWorkforcemanagementBusinessunitWeekScheduleUpdateUploa
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/update/uploadurl';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
-  path = path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/{scheduleId}/update/uploadurl';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  _path = _path.replace('{' + 'scheduleId' + '}', encodeURIComponent(String(scheduleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9449,17 +9449,17 @@ export async function postWorkforcemanagementBusinessunitWeekSchedules(client, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9478,17 +9478,17 @@ export async function postWorkforcemanagementBusinessunitWeekSchedulesGenerate(c
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/generate';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/generate';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9509,17 +9509,17 @@ export async function postWorkforcemanagementBusinessunitWeekSchedulesImport(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/import';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/import';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9540,17 +9540,17 @@ export async function postWorkforcemanagementBusinessunitWeekSchedulesImportUplo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/import/uploadurl';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekId}/schedules/import/uploadurl';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekId' + '}', encodeURIComponent(String(weekId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9570,21 +9570,21 @@ export async function postWorkforcemanagementBusinessunitWeekShorttermforecastCo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/{forecastId}/copy';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
-  path = path.replace('{' + 'forecastId' + '}', encodeURIComponent(String(forecastId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/{forecastId}/copy';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
+  _path = _path.replace('{' + 'forecastId' + '}', encodeURIComponent(String(forecastId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9603,20 +9603,20 @@ export async function postWorkforcemanagementBusinessunitWeekShorttermforecastsG
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/generate';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/generate';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9637,17 +9637,17 @@ export async function postWorkforcemanagementBusinessunitWeekShorttermforecastsI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/import';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/import';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9668,17 +9668,17 @@ export async function postWorkforcemanagementBusinessunitWeekShorttermforecastsI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/import/uploadurl';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/weeks/{weekDateId}/shorttermforecasts/import/uploadurl';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9697,17 +9697,17 @@ export async function postWorkforcemanagementBusinessunitWorkplanbidCopy(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}/copy';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}/copy';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9726,17 +9726,17 @@ export async function postWorkforcemanagementBusinessunitWorkplanbidGroups(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}/groups';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids/{bidId}/groups';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9754,16 +9754,16 @@ export async function postWorkforcemanagementBusinessunitWorkplanbids(client, bu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/workplanbids';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9782,18 +9782,18 @@ export async function postWorkforcemanagementBusinessunits(client, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeSchedulingDefaultMessageSeverities, signal } = options || {};
-  const path = '/api/v2/workforcemanagement/businessunits';
+  const _path = '/api/v2/workforcemanagement/businessunits';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeSchedulingDefaultMessageSeverities !== undefined && includeSchedulingDefaultMessageSeverities !== null) {
-    query.set('includeSchedulingDefaultMessageSeverities', String(includeSchedulingDefaultMessageSeverities));
+    _query.set('includeSchedulingDefaultMessageSeverities', String(includeSchedulingDefaultMessageSeverities));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9809,18 +9809,18 @@ export async function postWorkforcemanagementCalendarUrlIcs(client, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { language, signal } = options || {};
-  const path = '/api/v2/workforcemanagement/calendar/url/ics';
+  const _path = '/api/v2/workforcemanagement/calendar/url/ics';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (language !== undefined && language !== null) {
-    query.set('language', String(language));
+    _query.set('language', String(language));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -9836,15 +9836,15 @@ export async function postWorkforcemanagementHistoricaldataBulkRemoveJobs(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/historicaldata/bulk/remove/jobs';
+  const _path = '/api/v2/workforcemanagement/historicaldata/bulk/remove/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9861,15 +9861,15 @@ export async function postWorkforcemanagementHistoricaldataValidate(client, body
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/historicaldata/validate';
+  const _path = '/api/v2/workforcemanagement/historicaldata/validate';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9886,16 +9886,16 @@ export async function postWorkforcemanagementIntegrationsHriTimeofftypesJobs(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/integrations/hris/{hrisIntegrationId}/timeofftypes/jobs';
-  path = path.replace('{' + 'hrisIntegrationId' + '}', encodeURIComponent(String(hrisIntegrationId)));
+  let _path = '/api/v2/workforcemanagement/integrations/hris/{hrisIntegrationId}/timeofftypes/jobs';
+  _path = _path.replace('{' + 'hrisIntegrationId' + '}', encodeURIComponent(String(hrisIntegrationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -9912,19 +9912,19 @@ export async function postWorkforcemanagementManagementunitAgentsWorkplansQuery(
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/agents/workplans/query';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/agents/workplans/query';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9942,22 +9942,22 @@ export async function postWorkforcemanagementManagementunitAgentschedulesSearch(
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/agentschedules/search';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/agentschedules/search';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -9977,16 +9977,16 @@ export async function postWorkforcemanagementManagementunitHistoricaladherencequ
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/historicaladherencequery';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/historicaladherencequery';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10006,16 +10006,16 @@ export async function postWorkforcemanagementManagementunitMove(client, manageme
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/move';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/move';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10034,16 +10034,16 @@ export async function postWorkforcemanagementManagementunitSchedulesSearch(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/schedules/search';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/schedules/search';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10063,16 +10063,16 @@ export async function postWorkforcemanagementManagementunitShrinkageJobs(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/shrinkage/jobs';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/shrinkage/jobs';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10093,16 +10093,16 @@ export async function postWorkforcemanagementManagementunitTimeofflimits(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeofflimits';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeofflimits';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10121,16 +10121,16 @@ export async function postWorkforcemanagementManagementunitTimeofflimitsValuesQu
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeofflimits/values/query';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeofflimits/values/query';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10149,16 +10149,16 @@ export async function postWorkforcemanagementManagementunitTimeoffplans(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffplans';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffplans';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10176,16 +10176,16 @@ export async function postWorkforcemanagementManagementunitTimeoffrequests(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffrequests';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffrequests';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10203,16 +10203,16 @@ export async function postWorkforcemanagementManagementunitTimeoffrequestsEvalua
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffrequests/evaluate/jobs';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffrequests/evaluate/jobs';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10230,16 +10230,16 @@ export async function postWorkforcemanagementManagementunitTimeoffrequestsIntegr
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffrequests/integrationstatus/query';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffrequests/integrationstatus/query';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10259,19 +10259,19 @@ export async function postWorkforcemanagementManagementunitTimeoffrequestsQuery(
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffrequests/query';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffrequests/query';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10289,16 +10289,16 @@ export async function postWorkforcemanagementManagementunitTimeoffrequestsWaitli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffrequests/waitlistpositions/query';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeoffrequests/waitlistpositions/query';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10317,17 +10317,17 @@ export async function postWorkforcemanagementManagementunitUserTimeoffbalanceJob
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/users/{userId}/timeoffbalance/jobs';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/users/{userId}/timeoffbalance/jobs';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10346,18 +10346,18 @@ export async function postWorkforcemanagementManagementunitUserTimeoffrequestTim
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/users/{userId}/timeoffrequests/{timeOffRequestId}/timeoffbalance/jobs';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
-  path = path.replace('{' + 'timeOffRequestId' + '}', encodeURIComponent(String(timeOffRequestId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/users/{userId}/timeoffrequests/{timeOffRequestId}/timeoffbalance/jobs';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  _path = _path.replace('{' + 'timeOffRequestId' + '}', encodeURIComponent(String(timeOffRequestId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -10375,20 +10375,20 @@ export async function postWorkforcemanagementManagementunitUserTimeoffrequestsEs
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeOnly, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/users/{userId}/timeoffrequests/estimate';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/users/{userId}/timeoffrequests/estimate';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeOnly !== undefined && includeOnly !== null) {
-    query.set('includeOnly', String(includeOnly));
+    _query.set('includeOnly', String(includeOnly));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10411,18 +10411,18 @@ export async function postWorkforcemanagementManagementunitWeekShifttradeMatch(c
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/weeks/{weekDateId}/shifttrades/{tradeId}/match';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
-  path = path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/weeks/{weekDateId}/shifttrades/{tradeId}/match';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
+  _path = _path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10444,17 +10444,17 @@ export async function postWorkforcemanagementManagementunitWeekShifttrades(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/weeks/{weekDateId}/shifttrades';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/weeks/{weekDateId}/shifttrades';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10476,20 +10476,20 @@ export async function postWorkforcemanagementManagementunitWeekShifttradesSearch
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceDownloadService, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/weeks/{weekDateId}/shifttrades/search';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/weeks/{weekDateId}/shifttrades/search';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10511,20 +10511,20 @@ export async function postWorkforcemanagementManagementunitWeekShifttradesStateB
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/weeks/{weekDateId}/shifttrades/state/bulk';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/weeks/{weekDateId}/shifttrades/state/bulk';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'weekDateId' + '}', encodeURIComponent(String(weekDateId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10543,17 +10543,17 @@ export async function postWorkforcemanagementManagementunitWorkplanCopy(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplans/{workPlanId}/copy';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'workPlanId' + '}', encodeURIComponent(String(workPlanId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplans/{workPlanId}/copy';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'workPlanId' + '}', encodeURIComponent(String(workPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10572,22 +10572,22 @@ export async function postWorkforcemanagementManagementunitWorkplanValidate(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplans/{workPlanId}/validate';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'workPlanId' + '}', encodeURIComponent(String(workPlanId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplans/{workPlanId}/validate';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'workPlanId' + '}', encodeURIComponent(String(workPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10606,17 +10606,17 @@ export async function postWorkforcemanagementManagementunitWorkplanrotationCopy(
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplanrotations/{workPlanRotationId}/copy';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'workPlanRotationId' + '}', encodeURIComponent(String(workPlanRotationId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplanrotations/{workPlanRotationId}/copy';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'workPlanRotationId' + '}', encodeURIComponent(String(workPlanRotationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10634,16 +10634,16 @@ export async function postWorkforcemanagementManagementunitWorkplanrotations(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplanrotations';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplanrotations';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10661,19 +10661,19 @@ export async function postWorkforcemanagementManagementunitWorkplans(client, man
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { validationMode, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplans';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/workplans';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (validationMode !== undefined && validationMode !== null) {
-    query.set('validationMode', String(validationMode));
+    _query.set('validationMode', String(validationMode));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10692,15 +10692,15 @@ export async function postWorkforcemanagementManagementunits(client, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/managementunits';
+  const _path = '/api/v2/workforcemanagement/managementunits';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10717,15 +10717,15 @@ export async function postWorkforcemanagementNotificationsUpdate(client, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/notifications/update';
+  const _path = '/api/v2/workforcemanagement/notifications/update';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10743,15 +10743,15 @@ export async function postWorkforcemanagementSchedules(client, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/schedules';
+  const _path = '/api/v2/workforcemanagement/schedules';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10768,15 +10768,15 @@ export async function postWorkforcemanagementSelfscheduleJobs(client, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/selfschedule/jobs';
+  const _path = '/api/v2/workforcemanagement/selfschedule/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10793,15 +10793,15 @@ export async function postWorkforcemanagementSelfscheduleOffersJobs(client, body
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/selfschedule/offers/jobs';
+  const _path = '/api/v2/workforcemanagement/selfschedule/offers/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10819,19 +10819,19 @@ export async function postWorkforcemanagementShifttradingTradeJobs(client, trade
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/shifttrading/trades/{tradeId}/jobs';
-  path = path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
+  let _path = '/api/v2/workforcemanagement/shifttrading/trades/{tradeId}/jobs';
+  _path = _path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10849,19 +10849,19 @@ export async function postWorkforcemanagementShifttradingTradeMatchJobs(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/shifttrading/trades/{tradeId}/match/jobs';
-  path = path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
+  let _path = '/api/v2/workforcemanagement/shifttrading/trades/{tradeId}/match/jobs';
+  _path = _path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10879,19 +10879,19 @@ export async function postWorkforcemanagementShifttradingTradeStateJobs(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, signal } = options || {};
-  let path = '/api/v2/workforcemanagement/shifttrading/trades/{tradeId}/state/jobs';
-  path = path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
+  let _path = '/api/v2/workforcemanagement/shifttrading/trades/{tradeId}/state/jobs';
+  _path = _path.replace('{' + 'tradeId' + '}', encodeURIComponent(String(tradeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10908,18 +10908,18 @@ export async function postWorkforcemanagementShifttradingTradesJobs(client, body
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, signal } = options || {};
-  const path = '/api/v2/workforcemanagement/shifttrading/trades/jobs';
+  const _path = '/api/v2/workforcemanagement/shifttrading/trades/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10936,21 +10936,21 @@ export async function postWorkforcemanagementShifttradingTradesMineQueryJobs(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceAsync, forceDownloadService, signal } = options || {};
-  const path = '/api/v2/workforcemanagement/shifttrading/trades/mine/query/jobs';
+  const _path = '/api/v2/workforcemanagement/shifttrading/trades/mine/query/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceAsync !== undefined && forceAsync !== null) {
-    query.set('forceAsync', String(forceAsync));
+    _query.set('forceAsync', String(forceAsync));
   }
   if (forceDownloadService !== undefined && forceDownloadService !== null) {
-    query.set('forceDownloadService', String(forceDownloadService));
+    _query.set('forceDownloadService', String(forceDownloadService));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10970,16 +10970,16 @@ export async function postWorkforcemanagementTeamAdherenceHistorical(client, tea
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/teams/{teamId}/adherence/historical';
-  path = path.replace('{' + 'teamId' + '}', encodeURIComponent(String(teamId)));
+  let _path = '/api/v2/workforcemanagement/teams/{teamId}/adherence/historical';
+  _path = _path.replace('{' + 'teamId' + '}', encodeURIComponent(String(teamId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -10999,16 +10999,16 @@ export async function postWorkforcemanagementTeamShrinkageJobs(client, teamId, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/teams/{teamId}/shrinkage/jobs';
-  path = path.replace('{' + 'teamId' + '}', encodeURIComponent(String(teamId)));
+  let _path = '/api/v2/workforcemanagement/teams/{teamId}/shrinkage/jobs';
+  _path = _path.replace('{' + 'teamId' + '}', encodeURIComponent(String(teamId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -11025,15 +11025,15 @@ export async function postWorkforcemanagementTimeoffbalanceJobs(client, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/timeoffbalance/jobs';
+  const _path = '/api/v2/workforcemanagement/timeoffbalance/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -11050,15 +11050,15 @@ export async function postWorkforcemanagementTimeofflimitsAvailableQuery(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/timeofflimits/available/query';
+  const _path = '/api/v2/workforcemanagement/timeofflimits/available/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -11075,15 +11075,15 @@ export async function postWorkforcemanagementTimeoffrequests(client, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/timeoffrequests';
+  const _path = '/api/v2/workforcemanagement/timeoffrequests';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -11100,18 +11100,18 @@ export async function postWorkforcemanagementTimeoffrequestsEstimate(client, bod
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeOnly, signal } = options || {};
-  const path = '/api/v2/workforcemanagement/timeoffrequests/estimate';
+  const _path = '/api/v2/workforcemanagement/timeoffrequests/estimate';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeOnly !== undefined && includeOnly !== null) {
-    query.set('includeOnly', String(includeOnly));
+    _query.set('includeOnly', String(includeOnly));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -11128,15 +11128,15 @@ export async function postWorkforcemanagementTimeoffrequestsIntegrationstatusQue
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/timeoffrequests/integrationstatus/query';
+  const _path = '/api/v2/workforcemanagement/timeoffrequests/integrationstatus/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -11153,15 +11153,15 @@ export async function postWorkforcemanagementUnavailabletimesQuery(client, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/unavailabletimes/query';
+  const _path = '/api/v2/workforcemanagement/unavailabletimes/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -11178,15 +11178,15 @@ export async function postWorkforcemanagementUnavailabletimesValidationJobs(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/unavailabletimes/validation/jobs';
+  const _path = '/api/v2/workforcemanagement/unavailabletimes/validation/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -11203,15 +11203,15 @@ export async function postWorkforcemanagementUsersActivity(client, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/workforcemanagement/users/activity';
+  const _path = '/api/v2/workforcemanagement/users/activity';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -11229,16 +11229,16 @@ export async function putWorkforcemanagementAgentIntegrationsHris(client, agentI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/agents/{agentId}/integrations/hris';
-  path = path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
+  let _path = '/api/v2/workforcemanagement/agents/{agentId}/integrations/hris';
+  _path = _path.replace('{' + 'agentId' + '}', encodeURIComponent(String(agentId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -11259,17 +11259,17 @@ export async function putWorkforcemanagementBusinessunitTimeofflimitValues(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits/{timeOffLimitId}/values';
-  path = path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
-  path = path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
+  let _path = '/api/v2/workforcemanagement/businessunits/{businessUnitId}/timeofflimits/{timeOffLimitId}/values';
+  _path = _path.replace('{' + 'businessUnitId' + '}', encodeURIComponent(String(businessUnitId)));
+  _path = _path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -11291,17 +11291,17 @@ export async function putWorkforcemanagementManagementunitTimeofflimitValues(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeofflimits/{timeOffLimitId}/values';
-  path = path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
-  path = path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
+  let _path = '/api/v2/workforcemanagement/managementunits/{managementUnitId}/timeofflimits/{timeOffLimitId}/values';
+  _path = _path.replace('{' + 'managementUnitId' + '}', encodeURIComponent(String(managementUnitId)));
+  _path = _path.replace('{' + 'timeOffLimitId' + '}', encodeURIComponent(String(timeOffLimitId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -11319,16 +11319,16 @@ export async function putWorkforcemanagementSchedulebidPreference(client, bidId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/workforcemanagement/schedulebids/{bidId}/preference';
-  path = path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
+  let _path = '/api/v2/workforcemanagement/schedulebids/{bidId}/preference';
+  _path = _path.replace('{' + 'bidId' + '}', encodeURIComponent(String(bidId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

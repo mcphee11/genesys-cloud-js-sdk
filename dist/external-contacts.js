@@ -11,16 +11,16 @@ export async function deleteExternalcontactsContact(client, contactId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/{contactId}';
-  path = path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
+  let _path = '/api/v2/externalcontacts/contacts/{contactId}';
+  _path = _path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -37,17 +37,17 @@ export async function deleteExternalcontactsContactNote(client, contactId, noteI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/{contactId}/notes/{noteId}';
-  path = path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
-  path = path.replace('{' + 'noteId' + '}', encodeURIComponent(String(noteId)));
+  let _path = '/api/v2/externalcontacts/contacts/{contactId}/notes/{noteId}';
+  _path = _path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
+  _path = _path.replace('{' + 'noteId' + '}', encodeURIComponent(String(noteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -63,16 +63,16 @@ export async function deleteExternalcontactsContactsSchema(client, schemaId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/schemas/{schemaId}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/externalcontacts/contacts/schemas/{schemaId}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -88,16 +88,16 @@ export async function deleteExternalcontactsExternalsource(client, externalSourc
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/externalsources/{externalSourceId}';
-  path = path.replace('{' + 'externalSourceId' + '}', encodeURIComponent(String(externalSourceId)));
+  let _path = '/api/v2/externalcontacts/externalsources/{externalSourceId}';
+  _path = _path.replace('{' + 'externalSourceId' + '}', encodeURIComponent(String(externalSourceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -113,16 +113,16 @@ export async function deleteExternalcontactsImportCsvSetting(client, settingsId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/import/csv/settings/{settingsId}';
-  path = path.replace('{' + 'settingsId' + '}', encodeURIComponent(String(settingsId)));
+  let _path = '/api/v2/externalcontacts/import/csv/settings/{settingsId}';
+  _path = _path.replace('{' + 'settingsId' + '}', encodeURIComponent(String(settingsId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -138,16 +138,16 @@ export async function deleteExternalcontactsImportSetting(client, settingsId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/import/settings/{settingsId}';
-  path = path.replace('{' + 'settingsId' + '}', encodeURIComponent(String(settingsId)));
+  let _path = '/api/v2/externalcontacts/import/settings/{settingsId}';
+  _path = _path.replace('{' + 'settingsId' + '}', encodeURIComponent(String(settingsId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -163,16 +163,16 @@ export async function deleteExternalcontactsOrganization(client, externalOrganiz
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}';
-  path = path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
+  let _path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}';
+  _path = _path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -189,17 +189,17 @@ export async function deleteExternalcontactsOrganizationNote(client, externalOrg
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/notes/{noteId}';
-  path = path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
-  path = path.replace('{' + 'noteId' + '}', encodeURIComponent(String(noteId)));
+  let _path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/notes/{noteId}';
+  _path = _path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
+  _path = _path.replace('{' + 'noteId' + '}', encodeURIComponent(String(noteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -215,16 +215,16 @@ export async function deleteExternalcontactsOrganizationTrustor(client, external
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/trustor';
-  path = path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
+  let _path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/trustor';
+  _path = _path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -240,16 +240,16 @@ export async function deleteExternalcontactsRelationship(client, relationshipId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/relationships/{relationshipId}';
-  path = path.replace('{' + 'relationshipId' + '}', encodeURIComponent(String(relationshipId)));
+  let _path = '/api/v2/externalcontacts/relationships/{relationshipId}';
+  _path = _path.replace('{' + 'relationshipId' + '}', encodeURIComponent(String(relationshipId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -265,21 +265,21 @@ export async function getExternalcontactsContact(client, contactId, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/{contactId}';
-  path = path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
+  let _path = '/api/v2/externalcontacts/contacts/{contactId}';
+  _path = _path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -295,16 +295,16 @@ export async function getExternalcontactsContactIdentifiers(client, contactId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/{contactId}/identifiers';
-  path = path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
+  let _path = '/api/v2/externalcontacts/contacts/{contactId}/identifiers';
+  _path = _path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -320,32 +320,32 @@ export async function getExternalcontactsContactJourneySegments(client, contactI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { includeMerged, limit, expand, segmentIds, signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/{contactId}/journey/segments';
-  path = path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
+  let _path = '/api/v2/externalcontacts/contacts/{contactId}/journey/segments';
+  _path = _path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (includeMerged !== undefined && includeMerged !== null) {
-    query.set('includeMerged', String(includeMerged));
+    _query.set('includeMerged', String(includeMerged));
   }
   if (limit !== undefined && limit !== null) {
-    query.set('limit', String(limit));
+    _query.set('limit', String(limit));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (Array.isArray(segmentIds)) {
     for (const item of segmentIds) {
-      if (item !== undefined && item !== null) query.append('segmentIds', String(item));
+      if (item !== undefined && item !== null) _query.append('segmentIds', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -361,25 +361,25 @@ export async function getExternalcontactsContactJourneySessions(client, contactI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, after, includeMerged, signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/{contactId}/journey/sessions';
-  path = path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
+  let _path = '/api/v2/externalcontacts/contacts/{contactId}/journey/sessions';
+  _path = _path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (includeMerged !== undefined && includeMerged !== null) {
-    query.set('includeMerged', String(includeMerged));
+    _query.set('includeMerged', String(includeMerged));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -396,22 +396,22 @@ export async function getExternalcontactsContactNote(client, contactId, noteId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/{contactId}/notes/{noteId}';
-  path = path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
-  path = path.replace('{' + 'noteId' + '}', encodeURIComponent(String(noteId)));
+  let _path = '/api/v2/externalcontacts/contacts/{contactId}/notes/{noteId}';
+  _path = _path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
+  _path = _path.replace('{' + 'noteId' + '}', encodeURIComponent(String(noteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -427,30 +427,30 @@ export async function getExternalcontactsContactNotes(client, contactId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortOrder, expand, signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/{contactId}/notes';
-  path = path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
+  let _path = '/api/v2/externalcontacts/contacts/{contactId}/notes';
+  _path = _path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -491,21 +491,21 @@ export async function getExternalcontactsContactUnresolved(client, contactId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/{contactId}/unresolved';
-  path = path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
+  let _path = '/api/v2/externalcontacts/contacts/{contactId}/unresolved';
+  _path = _path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -520,37 +520,37 @@ export async function getExternalcontactsContacts(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, q, sortOrder, expand, divisionIds, signal } = options || {};
-  const path = '/api/v2/externalcontacts/contacts';
+  const _path = '/api/v2/externalcontacts/contacts';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (q !== undefined && q !== null) {
-    query.set('q', String(q));
+    _query.set('q', String(q));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (Array.isArray(divisionIds)) {
     for (const item of divisionIds) {
-      if (item !== undefined && item !== null) query.append('divisionIds', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionIds', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -590,16 +590,16 @@ export async function getExternalcontactsContactsExport(client, exportId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/exports/{exportId}';
-  path = path.replace('{' + 'exportId' + '}', encodeURIComponent(String(exportId)));
+  let _path = '/api/v2/externalcontacts/contacts/exports/{exportId}';
+  _path = _path.replace('{' + 'exportId' + '}', encodeURIComponent(String(exportId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -614,26 +614,26 @@ export async function getExternalcontactsContactsExports(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { divisionIds, after, pageSize, signal } = options || {};
-  const path = '/api/v2/externalcontacts/contacts/exports';
+  const _path = '/api/v2/externalcontacts/contacts/exports';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(divisionIds)) {
     for (const item of divisionIds) {
-      if (item !== undefined && item !== null) query.append('divisionIds', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionIds', String(item));
     }
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -649,16 +649,16 @@ export async function getExternalcontactsContactsSchema(client, schemaId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/schemas/{schemaId}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/externalcontacts/contacts/schemas/{schemaId}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -675,17 +675,17 @@ export async function getExternalcontactsContactsSchemaVersion(client, schemaId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/schemas/{schemaId}/versions/{versionId}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  let _path = '/api/v2/externalcontacts/contacts/schemas/{schemaId}/versions/{versionId}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -701,16 +701,16 @@ export async function getExternalcontactsContactsSchemaVersions(client, schemaId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/schemas/{schemaId}/versions';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/externalcontacts/contacts/schemas/{schemaId}/versions';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -725,15 +725,15 @@ export async function getExternalcontactsContactsSchemas(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/contacts/schemas';
+  const _path = '/api/v2/externalcontacts/contacts/schemas';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -749,16 +749,16 @@ export async function getExternalcontactsContactsSchemasCoretype(client, coreTyp
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/schemas/coretypes/{coreTypeName}';
-  path = path.replace('{' + 'coreTypeName' + '}', encodeURIComponent(String(coreTypeName)));
+  let _path = '/api/v2/externalcontacts/contacts/schemas/coretypes/{coreTypeName}';
+  _path = _path.replace('{' + 'coreTypeName' + '}', encodeURIComponent(String(coreTypeName)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -773,15 +773,15 @@ export async function getExternalcontactsContactsSchemasCoretypes(client, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/contacts/schemas/coretypes';
+  const _path = '/api/v2/externalcontacts/contacts/schemas/coretypes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -796,15 +796,15 @@ export async function getExternalcontactsContactsSchemasLimits(client, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/contacts/schemas/limits';
+  const _path = '/api/v2/externalcontacts/contacts/schemas/limits';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -820,16 +820,16 @@ export async function getExternalcontactsExternalsource(client, externalSourceId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/externalsources/{externalSourceId}';
-  path = path.replace('{' + 'externalSourceId' + '}', encodeURIComponent(String(externalSourceId)));
+  let _path = '/api/v2/externalcontacts/externalsources/{externalSourceId}';
+  _path = _path.replace('{' + 'externalSourceId' + '}', encodeURIComponent(String(externalSourceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -844,27 +844,27 @@ export async function getExternalcontactsExternalsources(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, limit, name, active, signal } = options || {};
-  const path = '/api/v2/externalcontacts/externalsources';
+  const _path = '/api/v2/externalcontacts/externalsources';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
   if (limit !== undefined && limit !== null) {
-    query.set('limit', String(limit));
+    _query.set('limit', String(limit));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (active !== undefined && active !== null) {
-    query.set('active', String(active));
+    _query.set('active', String(active));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -880,21 +880,21 @@ export async function getExternalcontactsGraphsClusterscan(client, scanId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/externalcontacts/graphs/clusterscans/{scanId}';
-  path = path.replace('{' + 'scanId' + '}', encodeURIComponent(String(scanId)));
+  let _path = '/api/v2/externalcontacts/graphs/clusterscans/{scanId}';
+  _path = _path.replace('{' + 'scanId' + '}', encodeURIComponent(String(scanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -911,17 +911,17 @@ export async function getExternalcontactsGraphsClusterscanCluster(client, scanId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/graphs/clusterscans/{scanId}/clusters/{clusterId}';
-  path = path.replace('{' + 'scanId' + '}', encodeURIComponent(String(scanId)));
-  path = path.replace('{' + 'clusterId' + '}', encodeURIComponent(String(clusterId)));
+  let _path = '/api/v2/externalcontacts/graphs/clusterscans/{scanId}/clusters/{clusterId}';
+  _path = _path.replace('{' + 'scanId' + '}', encodeURIComponent(String(scanId)));
+  _path = _path.replace('{' + 'clusterId' + '}', encodeURIComponent(String(clusterId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -937,30 +937,30 @@ export async function getExternalcontactsGraphsClusterscanClusters(client, scanI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { limit, cursor, divisionIds, mergeInfoStatus, signal } = options || {};
-  let path = '/api/v2/externalcontacts/graphs/clusterscans/{scanId}/clusters';
-  path = path.replace('{' + 'scanId' + '}', encodeURIComponent(String(scanId)));
+  let _path = '/api/v2/externalcontacts/graphs/clusterscans/{scanId}/clusters';
+  _path = _path.replace('{' + 'scanId' + '}', encodeURIComponent(String(scanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (limit !== undefined && limit !== null) {
-    query.set('limit', String(limit));
+    _query.set('limit', String(limit));
   }
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
   if (Array.isArray(divisionIds)) {
     for (const item of divisionIds) {
-      if (item !== undefined && item !== null) query.append('divisionIds', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionIds', String(item));
     }
   }
   if (mergeInfoStatus !== undefined && mergeInfoStatus !== null) {
-    query.set('mergeInfo.status', String(mergeInfoStatus));
+    _query.set('mergeInfo.status', String(mergeInfoStatus));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -976,16 +976,16 @@ export async function getExternalcontactsGraphsClusterscanStatistics(client, sca
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/graphs/clusterscans/{scanId}/statistics';
-  path = path.replace('{' + 'scanId' + '}', encodeURIComponent(String(scanId)));
+  let _path = '/api/v2/externalcontacts/graphs/clusterscans/{scanId}/statistics';
+  _path = _path.replace('{' + 'scanId' + '}', encodeURIComponent(String(scanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1000,26 +1000,26 @@ export async function getExternalcontactsGraphsClusterscans(client, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { limit, cursor, expand, signal } = options || {};
-  const path = '/api/v2/externalcontacts/graphs/clusterscans';
+  const _path = '/api/v2/externalcontacts/graphs/clusterscans';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (limit !== undefined && limit !== null) {
-    query.set('limit', String(limit));
+    _query.set('limit', String(limit));
   }
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1034,20 +1034,20 @@ export async function getExternalcontactsGraphsClusterscansLatest(client, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/externalcontacts/graphs/clusterscans/latest';
+  const _path = '/api/v2/externalcontacts/graphs/clusterscans/latest';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1062,15 +1062,15 @@ export async function getExternalcontactsGraphsClusterscansLatestStatistics(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/graphs/clusterscans/latest/statistics';
+  const _path = '/api/v2/externalcontacts/graphs/clusterscans/latest/statistics';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1085,15 +1085,15 @@ export async function getExternalcontactsGraphsSettings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/graphs/settings';
+  const _path = '/api/v2/externalcontacts/graphs/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1109,16 +1109,16 @@ export async function getExternalcontactsImportCsvSetting(client, settingsId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/import/csv/settings/{settingsId}';
-  path = path.replace('{' + 'settingsId' + '}', encodeURIComponent(String(settingsId)));
+  let _path = '/api/v2/externalcontacts/import/csv/settings/{settingsId}';
+  _path = _path.replace('{' + 'settingsId' + '}', encodeURIComponent(String(settingsId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1133,24 +1133,24 @@ export async function getExternalcontactsImportCsvSettings(client, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, externalSettingsId, signal } = options || {};
-  const path = '/api/v2/externalcontacts/import/csv/settings';
+  const _path = '/api/v2/externalcontacts/import/csv/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (externalSettingsId !== undefined && externalSettingsId !== null) {
-    query.set('externalSettingsId', String(externalSettingsId));
+    _query.set('externalSettingsId', String(externalSettingsId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1166,16 +1166,16 @@ export async function getExternalcontactsImportCsvUploadDetails(client, uploadId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/import/csv/uploads/{uploadId}/details';
-  path = path.replace('{' + 'uploadId' + '}', encodeURIComponent(String(uploadId)));
+  let _path = '/api/v2/externalcontacts/import/csv/uploads/{uploadId}/details';
+  _path = _path.replace('{' + 'uploadId' + '}', encodeURIComponent(String(uploadId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1191,16 +1191,16 @@ export async function getExternalcontactsImportCsvUploadPreview(client, uploadId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/import/csv/uploads/{uploadId}/preview';
-  path = path.replace('{' + 'uploadId' + '}', encodeURIComponent(String(uploadId)));
+  let _path = '/api/v2/externalcontacts/import/csv/uploads/{uploadId}/preview';
+  _path = _path.replace('{' + 'uploadId' + '}', encodeURIComponent(String(uploadId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1216,21 +1216,21 @@ export async function getExternalcontactsImportJob(client, jobId, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/externalcontacts/import/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/externalcontacts/import/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1245,32 +1245,32 @@ export async function getExternalcontactsImportJobs(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, after, pageSize, sortOrder, jobStatus, signal } = options || {};
-  const path = '/api/v2/externalcontacts/import/jobs';
+  const _path = '/api/v2/externalcontacts/import/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (jobStatus !== undefined && jobStatus !== null) {
-    query.set('jobStatus', String(jobStatus));
+    _query.set('jobStatus', String(jobStatus));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1286,16 +1286,16 @@ export async function getExternalcontactsImportSetting(client, settingsId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/import/settings/{settingsId}';
-  path = path.replace('{' + 'settingsId' + '}', encodeURIComponent(String(settingsId)));
+  let _path = '/api/v2/externalcontacts/import/settings/{settingsId}';
+  _path = _path.replace('{' + 'settingsId' + '}', encodeURIComponent(String(settingsId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1310,27 +1310,27 @@ export async function getExternalcontactsImportSettings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, sortOrder, name, signal } = options || {};
-  const path = '/api/v2/externalcontacts/import/settings';
+  const _path = '/api/v2/externalcontacts/import/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1346,16 +1346,16 @@ export async function getExternalcontactsNotesExport(client, exportId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/notes/exports/{exportId}';
-  path = path.replace('{' + 'exportId' + '}', encodeURIComponent(String(exportId)));
+  let _path = '/api/v2/externalcontacts/notes/exports/{exportId}';
+  _path = _path.replace('{' + 'exportId' + '}', encodeURIComponent(String(exportId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1370,26 +1370,26 @@ export async function getExternalcontactsNotesExports(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { divisionIds, after, pageSize, signal } = options || {};
-  const path = '/api/v2/externalcontacts/notes/exports';
+  const _path = '/api/v2/externalcontacts/notes/exports';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(divisionIds)) {
     for (const item of divisionIds) {
-      if (item !== undefined && item !== null) query.append('divisionIds', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionIds', String(item));
     }
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1405,24 +1405,24 @@ export async function getExternalcontactsOrganization(client, externalOrganizati
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, includeTrustors, signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}';
-  path = path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
+  let _path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}';
+  _path = _path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (includeTrustors !== undefined && includeTrustors !== null) {
-    query.set('includeTrustors', String(includeTrustors));
+    _query.set('includeTrustors', String(includeTrustors));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1438,33 +1438,33 @@ export async function getExternalcontactsOrganizationContacts(client, externalOr
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, q, sortOrder, expand, signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/contacts';
-  path = path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
+  let _path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/contacts';
+  _path = _path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (q !== undefined && q !== null) {
-    query.set('q', String(q));
+    _query.set('q', String(q));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1505,16 +1505,16 @@ export async function getExternalcontactsOrganizationIdentifiers(client, externa
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/identifiers';
-  path = path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
+  let _path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/identifiers';
+  _path = _path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1531,22 +1531,22 @@ export async function getExternalcontactsOrganizationNote(client, externalOrgani
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/notes/{noteId}';
-  path = path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
-  path = path.replace('{' + 'noteId' + '}', encodeURIComponent(String(noteId)));
+  let _path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/notes/{noteId}';
+  _path = _path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
+  _path = _path.replace('{' + 'noteId' + '}', encodeURIComponent(String(noteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1562,30 +1562,30 @@ export async function getExternalcontactsOrganizationNotes(client, externalOrgan
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortOrder, expand, signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/notes';
-  path = path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
+  let _path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/notes';
+  _path = _path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1626,30 +1626,30 @@ export async function getExternalcontactsOrganizationRelationships(client, exter
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, expand, sortOrder, signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/relationships';
-  path = path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
+  let _path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/relationships';
+  _path = _path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1689,45 +1689,45 @@ export async function getExternalcontactsOrganizations(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, q, trustorId, sortOrder, expand, includeTrustors, divisionIds, signal } = options || {};
-  const path = '/api/v2/externalcontacts/organizations';
+  const _path = '/api/v2/externalcontacts/organizations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (q !== undefined && q !== null) {
-    query.set('q', String(q));
+    _query.set('q', String(q));
   }
   if (Array.isArray(trustorId)) {
     for (const item of trustorId) {
-      if (item !== undefined && item !== null) query.append('trustorId', String(item));
+      if (item !== undefined && item !== null) _query.append('trustorId', String(item));
     }
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (includeTrustors !== undefined && includeTrustors !== null) {
-    query.set('includeTrustors', String(includeTrustors));
+    _query.set('includeTrustors', String(includeTrustors));
   }
   if (Array.isArray(divisionIds)) {
     for (const item of divisionIds) {
-      if (item !== undefined && item !== null) query.append('divisionIds', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionIds', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1767,16 +1767,16 @@ export async function getExternalcontactsOrganizationsExport(client, exportId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/exports/{exportId}';
-  path = path.replace('{' + 'exportId' + '}', encodeURIComponent(String(exportId)));
+  let _path = '/api/v2/externalcontacts/organizations/exports/{exportId}';
+  _path = _path.replace('{' + 'exportId' + '}', encodeURIComponent(String(exportId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1791,26 +1791,26 @@ export async function getExternalcontactsOrganizationsExports(client, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { divisionIds, after, pageSize, signal } = options || {};
-  const path = '/api/v2/externalcontacts/organizations/exports';
+  const _path = '/api/v2/externalcontacts/organizations/exports';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(divisionIds)) {
     for (const item of divisionIds) {
-      if (item !== undefined && item !== null) query.append('divisionIds', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionIds', String(item));
     }
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1826,16 +1826,16 @@ export async function getExternalcontactsOrganizationsSchema(client, schemaId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/schemas/{schemaId}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/externalcontacts/organizations/schemas/{schemaId}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1852,17 +1852,17 @@ export async function getExternalcontactsOrganizationsSchemaVersion(client, sche
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/schemas/{schemaId}/versions/{versionId}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  let _path = '/api/v2/externalcontacts/organizations/schemas/{schemaId}/versions/{versionId}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1878,16 +1878,16 @@ export async function getExternalcontactsOrganizationsSchemaVersions(client, sch
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/schemas/{schemaId}/versions';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/externalcontacts/organizations/schemas/{schemaId}/versions';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1902,15 +1902,15 @@ export async function getExternalcontactsOrganizationsSchemas(client, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/organizations/schemas';
+  const _path = '/api/v2/externalcontacts/organizations/schemas';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1926,16 +1926,16 @@ export async function getExternalcontactsOrganizationsSchemasCoretype(client, co
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/schemas/coretypes/{coreTypeName}';
-  path = path.replace('{' + 'coreTypeName' + '}', encodeURIComponent(String(coreTypeName)));
+  let _path = '/api/v2/externalcontacts/organizations/schemas/coretypes/{coreTypeName}';
+  _path = _path.replace('{' + 'coreTypeName' + '}', encodeURIComponent(String(coreTypeName)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1950,15 +1950,15 @@ export async function getExternalcontactsOrganizationsSchemasCoretypes(client, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/organizations/schemas/coretypes';
+  const _path = '/api/v2/externalcontacts/organizations/schemas/coretypes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1973,15 +1973,15 @@ export async function getExternalcontactsOrganizationsSchemasLimits(client, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/organizations/schemas/limits';
+  const _path = '/api/v2/externalcontacts/organizations/schemas/limits';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1997,21 +1997,21 @@ export async function getExternalcontactsRelationship(client, relationshipId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/externalcontacts/relationships/{relationshipId}';
-  path = path.replace('{' + 'relationshipId' + '}', encodeURIComponent(String(relationshipId)));
+  let _path = '/api/v2/externalcontacts/relationships/{relationshipId}';
+  _path = _path.replace('{' + 'relationshipId' + '}', encodeURIComponent(String(relationshipId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2027,16 +2027,16 @@ export async function getExternalcontactsRelationshipsExport(client, exportId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/relationships/exports/{exportId}';
-  path = path.replace('{' + 'exportId' + '}', encodeURIComponent(String(exportId)));
+  let _path = '/api/v2/externalcontacts/relationships/exports/{exportId}';
+  _path = _path.replace('{' + 'exportId' + '}', encodeURIComponent(String(exportId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2051,26 +2051,26 @@ export async function getExternalcontactsRelationshipsExports(client, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { divisionIds, after, pageSize, signal } = options || {};
-  const path = '/api/v2/externalcontacts/relationships/exports';
+  const _path = '/api/v2/externalcontacts/relationships/exports';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(divisionIds)) {
     for (const item of divisionIds) {
-      if (item !== undefined && item !== null) query.append('divisionIds', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionIds', String(item));
     }
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2086,26 +2086,26 @@ export async function getExternalcontactsReversewhitepageslookup(client, lookupV
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, divisionId, signal } = options || {};
-  const path = '/api/v2/externalcontacts/reversewhitepageslookup';
+  const _path = '/api/v2/externalcontacts/reversewhitepageslookup';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (lookupVal !== undefined && lookupVal !== null) {
-    query.set('lookupVal', String(lookupVal));
+    _query.set('lookupVal', String(lookupVal));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (divisionId !== undefined && divisionId !== null) {
-    query.set('divisionId', String(divisionId));
+    _query.set('divisionId', String(divisionId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2120,24 +2120,24 @@ export async function getExternalcontactsScanContacts(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { limit, cursor, divisionId, signal } = options || {};
-  const path = '/api/v2/externalcontacts/scan/contacts';
+  const _path = '/api/v2/externalcontacts/scan/contacts';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (limit !== undefined && limit !== null) {
-    query.set('limit', String(limit));
+    _query.set('limit', String(limit));
   }
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
   if (divisionId !== undefined && divisionId !== null) {
-    query.set('divisionId', String(divisionId));
+    _query.set('divisionId', String(divisionId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2152,21 +2152,21 @@ export async function getExternalcontactsScanContactsDivisionviewsAll(client, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { limit, cursor, signal } = options || {};
-  const path = '/api/v2/externalcontacts/scan/contacts/divisionviews/all';
+  const _path = '/api/v2/externalcontacts/scan/contacts/divisionviews/all';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (limit !== undefined && limit !== null) {
-    query.set('limit', String(limit));
+    _query.set('limit', String(limit));
   }
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2181,24 +2181,24 @@ export async function getExternalcontactsScanNotes(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { limit, cursor, divisionId, signal } = options || {};
-  const path = '/api/v2/externalcontacts/scan/notes';
+  const _path = '/api/v2/externalcontacts/scan/notes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (limit !== undefined && limit !== null) {
-    query.set('limit', String(limit));
+    _query.set('limit', String(limit));
   }
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
   if (divisionId !== undefined && divisionId !== null) {
-    query.set('divisionId', String(divisionId));
+    _query.set('divisionId', String(divisionId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2213,21 +2213,21 @@ export async function getExternalcontactsScanNotesDivisionviewsAll(client, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { limit, cursor, signal } = options || {};
-  const path = '/api/v2/externalcontacts/scan/notes/divisionviews/all';
+  const _path = '/api/v2/externalcontacts/scan/notes/divisionviews/all';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (limit !== undefined && limit !== null) {
-    query.set('limit', String(limit));
+    _query.set('limit', String(limit));
   }
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2242,24 +2242,24 @@ export async function getExternalcontactsScanOrganizations(client, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { limit, cursor, divisionId, signal } = options || {};
-  const path = '/api/v2/externalcontacts/scan/organizations';
+  const _path = '/api/v2/externalcontacts/scan/organizations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (limit !== undefined && limit !== null) {
-    query.set('limit', String(limit));
+    _query.set('limit', String(limit));
   }
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
   if (divisionId !== undefined && divisionId !== null) {
-    query.set('divisionId', String(divisionId));
+    _query.set('divisionId', String(divisionId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2274,21 +2274,21 @@ export async function getExternalcontactsScanOrganizationsDivisionviewsAll(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { limit, cursor, signal } = options || {};
-  const path = '/api/v2/externalcontacts/scan/organizations/divisionviews/all';
+  const _path = '/api/v2/externalcontacts/scan/organizations/divisionviews/all';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (limit !== undefined && limit !== null) {
-    query.set('limit', String(limit));
+    _query.set('limit', String(limit));
   }
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2303,24 +2303,24 @@ export async function getExternalcontactsScanRelationships(client, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { limit, cursor, divisionId, signal } = options || {};
-  const path = '/api/v2/externalcontacts/scan/relationships';
+  const _path = '/api/v2/externalcontacts/scan/relationships';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (limit !== undefined && limit !== null) {
-    query.set('limit', String(limit));
+    _query.set('limit', String(limit));
   }
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
   if (divisionId !== undefined && divisionId !== null) {
-    query.set('divisionId', String(divisionId));
+    _query.set('divisionId', String(divisionId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2335,21 +2335,21 @@ export async function getExternalcontactsScanRelationshipsDivisionviewsAll(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { limit, cursor, signal } = options || {};
-  const path = '/api/v2/externalcontacts/scan/relationships/divisionviews/all';
+  const _path = '/api/v2/externalcontacts/scan/relationships/divisionviews/all';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (limit !== undefined && limit !== null) {
-    query.set('limit', String(limit));
+    _query.set('limit', String(limit));
   }
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2366,16 +2366,16 @@ export async function patchExternalcontactsContact(client, contactId, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/{contactId}';
-  path = path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
+  let _path = '/api/v2/externalcontacts/contacts/{contactId}';
+  _path = _path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2393,16 +2393,16 @@ export async function patchExternalcontactsContactIdentifiers(client, contactId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/{contactId}/identifiers';
-  path = path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
+  let _path = '/api/v2/externalcontacts/contacts/{contactId}/identifiers';
+  _path = _path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2421,17 +2421,17 @@ export async function patchExternalcontactsContactNote(client, contactId, noteId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/{contactId}/notes/{noteId}';
-  path = path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
-  path = path.replace('{' + 'noteId' + '}', encodeURIComponent(String(noteId)));
+  let _path = '/api/v2/externalcontacts/contacts/{contactId}/notes/{noteId}';
+  _path = _path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
+  _path = _path.replace('{' + 'noteId' + '}', encodeURIComponent(String(noteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2449,16 +2449,16 @@ export async function patchExternalcontactsOrganization(client, externalOrganiza
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}';
-  path = path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
+  let _path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}';
+  _path = _path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2476,16 +2476,16 @@ export async function patchExternalcontactsOrganizationIdentifiers(client, exter
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/identifiers';
-  path = path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
+  let _path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/identifiers';
+  _path = _path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2504,17 +2504,17 @@ export async function patchExternalcontactsOrganizationNote(client, externalOrga
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/notes/{noteId}';
-  path = path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
-  path = path.replace('{' + 'noteId' + '}', encodeURIComponent(String(noteId)));
+  let _path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/notes/{noteId}';
+  _path = _path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
+  _path = _path.replace('{' + 'noteId' + '}', encodeURIComponent(String(noteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2532,16 +2532,16 @@ export async function patchExternalcontactsRelationship(client, relationshipId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/relationships/{relationshipId}';
-  path = path.replace('{' + 'relationshipId' + '}', encodeURIComponent(String(relationshipId)));
+  let _path = '/api/v2/externalcontacts/relationships/{relationshipId}';
+  _path = _path.replace('{' + 'relationshipId' + '}', encodeURIComponent(String(relationshipId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2558,15 +2558,15 @@ export async function postExternalcontactsBulkContacts(client, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/contacts';
+  const _path = '/api/v2/externalcontacts/bulk/contacts';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2583,15 +2583,15 @@ export async function postExternalcontactsBulkContactsAdd(client, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/contacts/add';
+  const _path = '/api/v2/externalcontacts/bulk/contacts/add';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2608,15 +2608,15 @@ export async function postExternalcontactsBulkContactsDivisionviews(client, body
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/contacts/divisionviews';
+  const _path = '/api/v2/externalcontacts/bulk/contacts/divisionviews';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2635,18 +2635,18 @@ export async function postExternalcontactsBulkContactsEnrich(client, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { dryRun, signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/contacts/enrich';
+  const _path = '/api/v2/externalcontacts/bulk/contacts/enrich';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (dryRun !== undefined && dryRun !== null) {
-    query.set('dryRun', String(dryRun));
+    _query.set('dryRun', String(dryRun));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2663,15 +2663,15 @@ export async function postExternalcontactsBulkContactsRemove(client, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/contacts/remove';
+  const _path = '/api/v2/externalcontacts/bulk/contacts/remove';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2688,15 +2688,15 @@ export async function postExternalcontactsBulkContactsUnresolved(client, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/contacts/unresolved';
+  const _path = '/api/v2/externalcontacts/bulk/contacts/unresolved';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2713,15 +2713,15 @@ export async function postExternalcontactsBulkContactsUpdate(client, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/contacts/update';
+  const _path = '/api/v2/externalcontacts/bulk/contacts/update';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2738,15 +2738,15 @@ export async function postExternalcontactsBulkNotes(client, body, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/notes';
+  const _path = '/api/v2/externalcontacts/bulk/notes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2763,15 +2763,15 @@ export async function postExternalcontactsBulkNotesAdd(client, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/notes/add';
+  const _path = '/api/v2/externalcontacts/bulk/notes/add';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2788,15 +2788,15 @@ export async function postExternalcontactsBulkNotesRemove(client, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/notes/remove';
+  const _path = '/api/v2/externalcontacts/bulk/notes/remove';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2813,15 +2813,15 @@ export async function postExternalcontactsBulkNotesUpdate(client, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/notes/update';
+  const _path = '/api/v2/externalcontacts/bulk/notes/update';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2838,15 +2838,15 @@ export async function postExternalcontactsBulkOrganizations(client, body, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/organizations';
+  const _path = '/api/v2/externalcontacts/bulk/organizations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2863,15 +2863,15 @@ export async function postExternalcontactsBulkOrganizationsAdd(client, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/organizations/add';
+  const _path = '/api/v2/externalcontacts/bulk/organizations/add';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2888,15 +2888,15 @@ export async function postExternalcontactsBulkOrganizationsDivisionviews(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/organizations/divisionviews';
+  const _path = '/api/v2/externalcontacts/bulk/organizations/divisionviews';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2915,18 +2915,18 @@ export async function postExternalcontactsBulkOrganizationsEnrich(client, body, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { dryRun, signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/organizations/enrich';
+  const _path = '/api/v2/externalcontacts/bulk/organizations/enrich';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (dryRun !== undefined && dryRun !== null) {
-    query.set('dryRun', String(dryRun));
+    _query.set('dryRun', String(dryRun));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2943,15 +2943,15 @@ export async function postExternalcontactsBulkOrganizationsRemove(client, body, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/organizations/remove';
+  const _path = '/api/v2/externalcontacts/bulk/organizations/remove';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2968,15 +2968,15 @@ export async function postExternalcontactsBulkOrganizationsUpdate(client, body, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/organizations/update';
+  const _path = '/api/v2/externalcontacts/bulk/organizations/update';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2993,15 +2993,15 @@ export async function postExternalcontactsBulkRelationships(client, body, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/relationships';
+  const _path = '/api/v2/externalcontacts/bulk/relationships';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3018,15 +3018,15 @@ export async function postExternalcontactsBulkRelationshipsAdd(client, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/relationships/add';
+  const _path = '/api/v2/externalcontacts/bulk/relationships/add';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3043,15 +3043,15 @@ export async function postExternalcontactsBulkRelationshipsRemove(client, body, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/relationships/remove';
+  const _path = '/api/v2/externalcontacts/bulk/relationships/remove';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3068,15 +3068,15 @@ export async function postExternalcontactsBulkRelationshipsUpdate(client, body, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/bulk/relationships/update';
+  const _path = '/api/v2/externalcontacts/bulk/relationships/update';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3094,16 +3094,16 @@ export async function postExternalcontactsContactJourneySegments(client, contact
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/{contactId}/journey/segments';
-  path = path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
+  let _path = '/api/v2/externalcontacts/contacts/{contactId}/journey/segments';
+  _path = _path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3121,16 +3121,16 @@ export async function postExternalcontactsContactNotes(client, contactId, body, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/{contactId}/notes';
-  path = path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
+  let _path = '/api/v2/externalcontacts/contacts/{contactId}/notes';
+  _path = _path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3147,16 +3147,16 @@ export async function postExternalcontactsContactPromotion(client, contactId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/{contactId}/promotion';
-  path = path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
+  let _path = '/api/v2/externalcontacts/contacts/{contactId}/promotion';
+  _path = _path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3172,15 +3172,15 @@ export async function postExternalcontactsContacts(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/contacts';
+  const _path = '/api/v2/externalcontacts/contacts';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3199,18 +3199,18 @@ export async function postExternalcontactsContactsEnrich(client, body, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { dryRun, signal } = options || {};
-  const path = '/api/v2/externalcontacts/contacts/enrich';
+  const _path = '/api/v2/externalcontacts/contacts/enrich';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (dryRun !== undefined && dryRun !== null) {
-    query.set('dryRun', String(dryRun));
+    _query.set('dryRun', String(dryRun));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3227,15 +3227,15 @@ export async function postExternalcontactsContactsExports(client, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/contacts/exports';
+  const _path = '/api/v2/externalcontacts/contacts/exports';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3254,15 +3254,15 @@ export async function postExternalcontactsContactsMerge(client, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/contacts/merge';
+  const _path = '/api/v2/externalcontacts/contacts/merge';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3279,15 +3279,15 @@ export async function postExternalcontactsContactsSchemas(client, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/contacts/schemas';
+  const _path = '/api/v2/externalcontacts/contacts/schemas';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3304,15 +3304,15 @@ export async function postExternalcontactsContactsSearch(client, body, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/contacts/search';
+  const _path = '/api/v2/externalcontacts/contacts/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3329,15 +3329,15 @@ export async function postExternalcontactsExternalsources(client, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/externalsources';
+  const _path = '/api/v2/externalcontacts/externalsources';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3357,20 +3357,20 @@ export async function postExternalcontactsIdentifierlookup(client, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/externalcontacts/identifierlookup';
+  const _path = '/api/v2/externalcontacts/identifierlookup';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3389,20 +3389,20 @@ export async function postExternalcontactsIdentifierlookupContacts(client, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/externalcontacts/identifierlookup/contacts';
+  const _path = '/api/v2/externalcontacts/identifierlookup/contacts';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3421,20 +3421,20 @@ export async function postExternalcontactsIdentifierlookupOrganizations(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/externalcontacts/identifierlookup/organizations';
+  const _path = '/api/v2/externalcontacts/identifierlookup/organizations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3451,15 +3451,15 @@ export async function postExternalcontactsImportCsvJobs(client, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/import/csv/jobs';
+  const _path = '/api/v2/externalcontacts/import/csv/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3476,15 +3476,15 @@ export async function postExternalcontactsImportCsvSettings(client, body, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/import/csv/settings';
+  const _path = '/api/v2/externalcontacts/import/csv/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3501,15 +3501,15 @@ export async function postExternalcontactsImportCsvUploads(client, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/import/csv/uploads';
+  const _path = '/api/v2/externalcontacts/import/csv/uploads';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3526,15 +3526,15 @@ export async function postExternalcontactsImportJobs(client, body, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/import/jobs';
+  const _path = '/api/v2/externalcontacts/import/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3551,15 +3551,15 @@ export async function postExternalcontactsImportSettings(client, body, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/import/settings';
+  const _path = '/api/v2/externalcontacts/import/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3579,15 +3579,15 @@ export async function postExternalcontactsMergeContacts(client, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/merge/contacts';
+  const _path = '/api/v2/externalcontacts/merge/contacts';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3604,15 +3604,15 @@ export async function postExternalcontactsNotesExports(client, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/notes/exports';
+  const _path = '/api/v2/externalcontacts/notes/exports';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3630,16 +3630,16 @@ export async function postExternalcontactsOrganizationNotes(client, externalOrga
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/notes';
-  path = path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
+  let _path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/notes';
+  _path = _path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3656,15 +3656,15 @@ export async function postExternalcontactsOrganizations(client, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/organizations';
+  const _path = '/api/v2/externalcontacts/organizations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3683,18 +3683,18 @@ export async function postExternalcontactsOrganizationsEnrich(client, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { dryRun, signal } = options || {};
-  const path = '/api/v2/externalcontacts/organizations/enrich';
+  const _path = '/api/v2/externalcontacts/organizations/enrich';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (dryRun !== undefined && dryRun !== null) {
-    query.set('dryRun', String(dryRun));
+    _query.set('dryRun', String(dryRun));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3711,15 +3711,15 @@ export async function postExternalcontactsOrganizationsExports(client, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/organizations/exports';
+  const _path = '/api/v2/externalcontacts/organizations/exports';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3736,15 +3736,15 @@ export async function postExternalcontactsOrganizationsSchemas(client, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/organizations/schemas';
+  const _path = '/api/v2/externalcontacts/organizations/schemas';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3761,15 +3761,15 @@ export async function postExternalcontactsRelationships(client, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/relationships';
+  const _path = '/api/v2/externalcontacts/relationships';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3786,15 +3786,15 @@ export async function postExternalcontactsRelationshipsExports(client, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/relationships/exports';
+  const _path = '/api/v2/externalcontacts/relationships/exports';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3812,16 +3812,16 @@ export async function putExternalcontactsContact(client, contactId, body, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/{contactId}';
-  path = path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
+  let _path = '/api/v2/externalcontacts/contacts/{contactId}';
+  _path = _path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3840,17 +3840,17 @@ export async function putExternalcontactsContactNote(client, contactId, noteId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/{contactId}/notes/{noteId}';
-  path = path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
-  path = path.replace('{' + 'noteId' + '}', encodeURIComponent(String(noteId)));
+  let _path = '/api/v2/externalcontacts/contacts/{contactId}/notes/{noteId}';
+  _path = _path.replace('{' + 'contactId' + '}', encodeURIComponent(String(contactId)));
+  _path = _path.replace('{' + 'noteId' + '}', encodeURIComponent(String(noteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3868,16 +3868,16 @@ export async function putExternalcontactsContactsSchema(client, schemaId, body, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/contacts/schemas/{schemaId}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/externalcontacts/contacts/schemas/{schemaId}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3897,16 +3897,16 @@ export async function putExternalcontactsConversation(client, conversationId, bo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/conversations/{conversationId}';
-  path = path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
+  let _path = '/api/v2/externalcontacts/conversations/{conversationId}';
+  _path = _path.replace('{' + 'conversationId' + '}', encodeURIComponent(String(conversationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3924,16 +3924,16 @@ export async function putExternalcontactsExternalsource(client, externalSourceId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/externalsources/{externalSourceId}';
-  path = path.replace('{' + 'externalSourceId' + '}', encodeURIComponent(String(externalSourceId)));
+  let _path = '/api/v2/externalcontacts/externalsources/{externalSourceId}';
+  _path = _path.replace('{' + 'externalSourceId' + '}', encodeURIComponent(String(externalSourceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3951,17 +3951,17 @@ export async function putExternalcontactsGraphsClusterscanClusterMerge(client, s
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/graphs/clusterscans/{scanId}/clusters/{clusterId}/merge';
-  path = path.replace('{' + 'scanId' + '}', encodeURIComponent(String(scanId)));
-  path = path.replace('{' + 'clusterId' + '}', encodeURIComponent(String(clusterId)));
+  let _path = '/api/v2/externalcontacts/graphs/clusterscans/{scanId}/clusters/{clusterId}/merge';
+  _path = _path.replace('{' + 'scanId' + '}', encodeURIComponent(String(scanId)));
+  _path = _path.replace('{' + 'clusterId' + '}', encodeURIComponent(String(clusterId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3977,15 +3977,15 @@ export async function putExternalcontactsGraphsSettings(client, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/externalcontacts/graphs/settings';
+  const _path = '/api/v2/externalcontacts/graphs/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4003,16 +4003,16 @@ export async function putExternalcontactsImportCsvSetting(client, settingsId, bo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/import/csv/settings/{settingsId}';
-  path = path.replace('{' + 'settingsId' + '}', encodeURIComponent(String(settingsId)));
+  let _path = '/api/v2/externalcontacts/import/csv/settings/{settingsId}';
+  _path = _path.replace('{' + 'settingsId' + '}', encodeURIComponent(String(settingsId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4030,16 +4030,16 @@ export async function putExternalcontactsImportJob(client, jobId, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/import/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/externalcontacts/import/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4057,16 +4057,16 @@ export async function putExternalcontactsImportSetting(client, settingsId, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/import/settings/{settingsId}';
-  path = path.replace('{' + 'settingsId' + '}', encodeURIComponent(String(settingsId)));
+  let _path = '/api/v2/externalcontacts/import/settings/{settingsId}';
+  _path = _path.replace('{' + 'settingsId' + '}', encodeURIComponent(String(settingsId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4084,16 +4084,16 @@ export async function putExternalcontactsOrganization(client, externalOrganizati
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}';
-  path = path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
+  let _path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}';
+  _path = _path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4112,17 +4112,17 @@ export async function putExternalcontactsOrganizationNote(client, externalOrgani
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/notes/{noteId}';
-  path = path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
-  path = path.replace('{' + 'noteId' + '}', encodeURIComponent(String(noteId)));
+  let _path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/notes/{noteId}';
+  _path = _path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
+  _path = _path.replace('{' + 'noteId' + '}', encodeURIComponent(String(noteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4140,17 +4140,17 @@ export async function putExternalcontactsOrganizationTrustorTrustorId(client, ex
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/trustor/{trustorId}';
-  path = path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
-  path = path.replace('{' + 'trustorId' + '}', encodeURIComponent(String(trustorId)));
+  let _path = '/api/v2/externalcontacts/organizations/{externalOrganizationId}/trustor/{trustorId}';
+  _path = _path.replace('{' + 'externalOrganizationId' + '}', encodeURIComponent(String(externalOrganizationId)));
+  _path = _path.replace('{' + 'trustorId' + '}', encodeURIComponent(String(trustorId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -4167,16 +4167,16 @@ export async function putExternalcontactsOrganizationsSchema(client, schemaId, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/organizations/schemas/{schemaId}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/externalcontacts/organizations/schemas/{schemaId}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4194,16 +4194,16 @@ export async function putExternalcontactsRelationship(client, relationshipId, bo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/externalcontacts/relationships/{relationshipId}';
-  path = path.replace('{' + 'relationshipId' + '}', encodeURIComponent(String(relationshipId)));
+  let _path = '/api/v2/externalcontacts/relationships/{relationshipId}';
+  _path = _path.replace('{' + 'relationshipId' + '}', encodeURIComponent(String(relationshipId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

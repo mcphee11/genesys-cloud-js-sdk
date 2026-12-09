@@ -11,32 +11,32 @@ export async function getSignalsAnomalydetectionQueueAnalysis(client, queueId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { metrics, mediaTypes, startTime, endTime, signal } = options || {};
-  let path = '/api/v2/signals/anomalydetection/queues/{queueId}/analysis';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  let _path = '/api/v2/signals/anomalydetection/queues/{queueId}/analysis';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(metrics)) {
     for (const item of metrics) {
-      if (item !== undefined && item !== null) query.append('metrics', String(item));
+      if (item !== undefined && item !== null) _query.append('metrics', String(item));
     }
   }
   if (Array.isArray(mediaTypes)) {
     for (const item of mediaTypes) {
-      if (item !== undefined && item !== null) query.append('mediaTypes', String(item));
+      if (item !== undefined && item !== null) _query.append('mediaTypes', String(item));
     }
   }
   if (startTime !== undefined && startTime !== null) {
-    query.set('startTime', String(startTime));
+    _query.set('startTime', String(startTime));
   }
   if (endTime !== undefined && endTime !== null) {
-    query.set('endTime', String(endTime));
+    _query.set('endTime', String(endTime));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -52,16 +52,16 @@ export async function getSignalsAnomalydetectionQueueAnomaliesExportsJob(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/signals/anomalydetection/queue/anomalies/exports/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/signals/anomalydetection/queue/anomalies/exports/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -77,16 +77,16 @@ export async function getSignalsAnomalydetectionQueueAnomaly(client, anomalyId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/signals/anomalydetection/queue/anomalies/{anomalyId}';
-  path = path.replace('{' + 'anomalyId' + '}', encodeURIComponent(String(anomalyId)));
+  let _path = '/api/v2/signals/anomalydetection/queue/anomalies/{anomalyId}';
+  _path = _path.replace('{' + 'anomalyId' + '}', encodeURIComponent(String(anomalyId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -101,21 +101,21 @@ export async function getSignalsAnomalydetectionQueuesAvailable(client, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  const path = '/api/v2/signals/anomalydetection/queues/available';
+  const _path = '/api/v2/signals/anomalydetection/queues/available';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -154,15 +154,15 @@ export async function getSignalsAnomalydetectionQueuesMonitored(client, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/signals/anomalydetection/queues/monitored';
+  const _path = '/api/v2/signals/anomalydetection/queues/monitored';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -177,15 +177,15 @@ export async function getSignalsAnomalydetectionSettings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/signals/anomalydetection/settings';
+  const _path = '/api/v2/signals/anomalydetection/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -202,16 +202,16 @@ export async function patchSignalsAnomalydetectionQueueAnomaly(client, anomalyId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/signals/anomalydetection/queue/anomalies/{anomalyId}';
-  path = path.replace('{' + 'anomalyId' + '}', encodeURIComponent(String(anomalyId)));
+  let _path = '/api/v2/signals/anomalydetection/queue/anomalies/{anomalyId}';
+  _path = _path.replace('{' + 'anomalyId' + '}', encodeURIComponent(String(anomalyId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -228,15 +228,15 @@ export async function patchSignalsAnomalydetectionQueuesMonitored(client, body, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/signals/anomalydetection/queues/monitored';
+  const _path = '/api/v2/signals/anomalydetection/queues/monitored';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -253,15 +253,15 @@ export async function postSignalsAnomalydetectionQueueAnomaliesExportsJobs(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/signals/anomalydetection/queue/anomalies/exports/jobs';
+  const _path = '/api/v2/signals/anomalydetection/queue/anomalies/exports/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -278,15 +278,15 @@ export async function postSignalsAnomalydetectionQueueAnomaliesQuery(client, bod
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/signals/anomalydetection/queue/anomalies/query';
+  const _path = '/api/v2/signals/anomalydetection/queue/anomalies/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -303,15 +303,15 @@ export async function postSignalsAnomalydetectionQueueAnomaliesSummary(client, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/signals/anomalydetection/queue/anomalies/summary';
+  const _path = '/api/v2/signals/anomalydetection/queue/anomalies/summary';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -328,15 +328,15 @@ export async function putSignalsAnomalydetectionSettings(client, body, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/signals/anomalydetection/settings';
+  const _path = '/api/v2/signals/anomalydetection/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

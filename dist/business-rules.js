@@ -11,19 +11,19 @@ export async function deleteBusinessrulesDecisiontable(client, tableId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { forceDelete, signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (forceDelete !== undefined && forceDelete !== null) {
-    query.set('forceDelete', String(forceDelete));
+    _query.set('forceDelete', String(forceDelete));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -40,17 +40,17 @@ export async function deleteBusinessrulesDecisiontableExport(client, tableId, ex
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/exports/{exportJobId}';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'exportJobId' + '}', encodeURIComponent(String(exportJobId)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/exports/{exportJobId}';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'exportJobId' + '}', encodeURIComponent(String(exportJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -67,17 +67,17 @@ export async function deleteBusinessrulesDecisiontableImport(client, tableId, im
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/imports/{importJobId}';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'importJobId' + '}', encodeURIComponent(String(importJobId)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/imports/{importJobId}';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'importJobId' + '}', encodeURIComponent(String(importJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -94,17 +94,17 @@ export async function deleteBusinessrulesDecisiontableVersion(client, tableId, t
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -124,18 +124,18 @@ export async function deleteBusinessrulesDecisiontableVersionRow(client, tableId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/rows/{rowId}';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
-  path = path.replace('{' + 'rowId' + '}', encodeURIComponent(String(rowId)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/rows/{rowId}';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
+  _path = _path.replace('{' + 'rowId' + '}', encodeURIComponent(String(rowId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -152,17 +152,17 @@ export async function deleteBusinessrulesDecisiontableVersionSnapshot(client, ta
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/snapshot';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/snapshot';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -178,16 +178,16 @@ export async function deleteBusinessrulesSchema(client, schemaId, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/schemas/{schemaId}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/businessrules/schemas/{schemaId}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -203,16 +203,16 @@ export async function getBusinessrulesDecisiontable(client, tableId, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -229,17 +229,17 @@ export async function getBusinessrulesDecisiontableExport(client, tableId, expor
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/exports/{exportJobId}';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'exportJobId' + '}', encodeURIComponent(String(exportJobId)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/exports/{exportJobId}';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'exportJobId' + '}', encodeURIComponent(String(exportJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -255,22 +255,22 @@ export async function getBusinessrulesDecisiontableExports(client, tableId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/exports';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/exports';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -287,17 +287,17 @@ export async function getBusinessrulesDecisiontableImport(client, tableId, impor
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/imports/{importJobId}';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'importJobId' + '}', encodeURIComponent(String(importJobId)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/imports/{importJobId}';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'importJobId' + '}', encodeURIComponent(String(importJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -313,22 +313,22 @@ export async function getBusinessrulesDecisiontableImports(client, tableId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/imports';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/imports';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -345,17 +345,17 @@ export async function getBusinessrulesDecisiontableVersion(client, tableId, tabl
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -373,18 +373,18 @@ export async function getBusinessrulesDecisiontableVersionRow(client, tableId, t
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/rows/{rowId}';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
-  path = path.replace('{' + 'rowId' + '}', encodeURIComponent(String(rowId)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/rows/{rowId}';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
+  _path = _path.replace('{' + 'rowId' + '}', encodeURIComponent(String(rowId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -401,23 +401,23 @@ export async function getBusinessrulesDecisiontableVersionRows(client, tableId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/rows';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/rows';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -459,30 +459,30 @@ export async function getBusinessrulesDecisiontableVersions(client, tableId, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, status, hasSnapshot, signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (Array.isArray(status)) {
     for (const item of status) {
-      if (item !== undefined && item !== null) query.append('status', String(item));
+      if (item !== undefined && item !== null) _query.append('status', String(item));
     }
   }
   if (hasSnapshot !== undefined && hasSnapshot !== null) {
-    query.set('hasSnapshot', String(hasSnapshot));
+    _query.set('hasSnapshot', String(hasSnapshot));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -497,29 +497,29 @@ export async function getBusinessrulesDecisiontables(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, divisionIds, name, signal } = options || {};
-  const path = '/api/v2/businessrules/decisiontables';
+  const _path = '/api/v2/businessrules/decisiontables';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (Array.isArray(divisionIds)) {
     for (const item of divisionIds) {
-      if (item !== undefined && item !== null) query.append('divisionIds', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionIds', String(item));
     }
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -534,40 +534,40 @@ export async function getBusinessrulesDecisiontablesSearch(client, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, schemaId, name, withPublishedVersion, expand, ids, signal } = options || {};
-  const path = '/api/v2/businessrules/decisiontables/search';
+  const _path = '/api/v2/businessrules/decisiontables/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (schemaId !== undefined && schemaId !== null) {
-    query.set('schemaId', String(schemaId));
+    _query.set('schemaId', String(schemaId));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (withPublishedVersion !== undefined && withPublishedVersion !== null) {
-    query.set('withPublishedVersion', String(withPublishedVersion));
+    _query.set('withPublishedVersion', String(withPublishedVersion));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (Array.isArray(ids)) {
     for (const item of ids) {
-      if (item !== undefined && item !== null) query.append('ids', String(item));
+      if (item !== undefined && item !== null) _query.append('ids', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -583,16 +583,16 @@ export async function getBusinessrulesSchema(client, schemaId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/schemas/{schemaId}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/businessrules/schemas/{schemaId}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -609,17 +609,17 @@ export async function getBusinessrulesSchemaVersion(client, schemaId, schemaVers
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/schemas/{schemaId}/versions/{schemaVersion}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
-  path = path.replace('{' + 'schemaVersion' + '}', encodeURIComponent(String(schemaVersion)));
+  let _path = '/api/v2/businessrules/schemas/{schemaId}/versions/{schemaVersion}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  _path = _path.replace('{' + 'schemaVersion' + '}', encodeURIComponent(String(schemaVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -635,25 +635,25 @@ export async function getBusinessrulesSchemaVersions(client, schemaId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { before, after, pageSize, signal } = options || {};
-  let path = '/api/v2/businessrules/schemas/{schemaId}/versions';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/businessrules/schemas/{schemaId}/versions';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -668,15 +668,15 @@ export async function getBusinessrulesSchemas(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/businessrules/schemas';
+  const _path = '/api/v2/businessrules/schemas';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -692,16 +692,16 @@ export async function getBusinessrulesSchemasCoretype(client, coreTypeName, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/schemas/coretypes/{coreTypeName}';
-  path = path.replace('{' + 'coreTypeName' + '}', encodeURIComponent(String(coreTypeName)));
+  let _path = '/api/v2/businessrules/schemas/coretypes/{coreTypeName}';
+  _path = _path.replace('{' + 'coreTypeName' + '}', encodeURIComponent(String(coreTypeName)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -716,15 +716,15 @@ export async function getBusinessrulesSchemasCoretypes(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/businessrules/schemas/coretypes';
+  const _path = '/api/v2/businessrules/schemas/coretypes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -743,16 +743,16 @@ export async function patchBusinessrulesDecisiontable(client, tableId, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -773,17 +773,17 @@ export async function patchBusinessrulesDecisiontableImport(client, tableId, imp
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/imports/{importJobId}';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'importJobId' + '}', encodeURIComponent(String(importJobId)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/imports/{importJobId}';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'importJobId' + '}', encodeURIComponent(String(importJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -802,17 +802,17 @@ export async function patchBusinessrulesDecisiontableVersion(client, tableId, ta
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -832,16 +832,16 @@ export async function postBusinessrulesDecisiontableExecute(client, tableId, bod
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/execute';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/execute';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -859,16 +859,16 @@ export async function postBusinessrulesDecisiontableExports(client, tableId, bod
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/exports';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/exports';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -886,16 +886,16 @@ export async function postBusinessrulesDecisiontableImports(client, tableId, bod
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/imports';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/imports';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -914,17 +914,17 @@ export async function postBusinessrulesDecisiontableVersionCopy(client, tableId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/copy';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/copy';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -945,17 +945,17 @@ export async function postBusinessrulesDecisiontableVersionExecute(client, table
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/execute';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/execute';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -974,17 +974,17 @@ export async function postBusinessrulesDecisiontableVersionRollback(client, tabl
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/rollback';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/rollback';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1005,17 +1005,17 @@ export async function postBusinessrulesDecisiontableVersionRows(client, tableId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/rows';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/rows';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1036,17 +1036,17 @@ export async function postBusinessrulesDecisiontableVersionRowsBulkAdd(client, t
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/rows/bulk/add';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/rows/bulk/add';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1067,17 +1067,17 @@ export async function postBusinessrulesDecisiontableVersionRowsBulkRemove(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/rows/bulk/remove';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/rows/bulk/remove';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1098,17 +1098,17 @@ export async function postBusinessrulesDecisiontableVersionRowsBulkUpdate(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/rows/bulk/update';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/rows/bulk/update';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1127,23 +1127,23 @@ export async function postBusinessrulesDecisiontableVersionRowsSearch(client, ta
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/rows/search';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/rows/search';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1162,17 +1162,17 @@ export async function postBusinessrulesDecisiontableVersionSnapshot(client, tabl
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/snapshot';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/snapshot';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1190,17 +1190,17 @@ export async function postBusinessrulesDecisiontableVersionSync(client, tableId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/sync';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/sync';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1217,16 +1217,16 @@ export async function postBusinessrulesDecisiontableVersions(client, tableId, bo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1245,15 +1245,15 @@ export async function postBusinessrulesDecisiontables(client, body, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/businessrules/decisiontables';
+  const _path = '/api/v2/businessrules/decisiontables';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1270,15 +1270,15 @@ export async function postBusinessrulesSchemas(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/businessrules/schemas';
+  const _path = '/api/v2/businessrules/schemas';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1296,17 +1296,17 @@ export async function putBusinessrulesDecisiontableVersionPublish(client, tableI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/publish';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/publish';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1327,18 +1327,18 @@ export async function putBusinessrulesDecisiontableVersionRow(client, tableId, t
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/rows/{rowId}';
-  path = path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
-  path = path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
-  path = path.replace('{' + 'rowId' + '}', encodeURIComponent(String(rowId)));
+  let _path = '/api/v2/businessrules/decisiontables/{tableId}/versions/{tableVersion}/rows/{rowId}';
+  _path = _path.replace('{' + 'tableId' + '}', encodeURIComponent(String(tableId)));
+  _path = _path.replace('{' + 'tableVersion' + '}', encodeURIComponent(String(tableVersion)));
+  _path = _path.replace('{' + 'rowId' + '}', encodeURIComponent(String(rowId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1356,16 +1356,16 @@ export async function putBusinessrulesSchema(client, schemaId, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/businessrules/schemas/{schemaId}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/businessrules/schemas/{schemaId}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

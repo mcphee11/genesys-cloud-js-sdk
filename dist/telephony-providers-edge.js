@@ -11,16 +11,16 @@ export async function deleteTelephonyProvidersEdge(client, edgeId, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -37,17 +37,17 @@ export async function deleteTelephonyProvidersEdgeLogicalinterface(client, edgeI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/logicalinterfaces/{interfaceId}';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
-  path = path.replace('{' + 'interfaceId' + '}', encodeURIComponent(String(interfaceId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/logicalinterfaces/{interfaceId}';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  _path = _path.replace('{' + 'interfaceId' + '}', encodeURIComponent(String(interfaceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -63,16 +63,16 @@ export async function deleteTelephonyProvidersEdgeSoftwareupdate(client, edgeId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/softwareupdate';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/softwareupdate';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -87,15 +87,15 @@ export async function deleteTelephonyProvidersEdgesAlertablepresences(client, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/alertablepresences';
+  const _path = '/api/v2/telephony/providers/edges/alertablepresences';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -111,16 +111,16 @@ export async function deleteTelephonyProvidersEdgesCertificateauthority(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/certificateauthorities/{certificateId}';
-  path = path.replace('{' + 'certificateId' + '}', encodeURIComponent(String(certificateId)));
+  let _path = '/api/v2/telephony/providers/edges/certificateauthorities/{certificateId}';
+  _path = _path.replace('{' + 'certificateId' + '}', encodeURIComponent(String(certificateId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -136,16 +136,16 @@ export async function deleteTelephonyProvidersEdgesDidpool(client, didPoolId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/didpools/{didPoolId}';
-  path = path.replace('{' + 'didPoolId' + '}', encodeURIComponent(String(didPoolId)));
+  let _path = '/api/v2/telephony/providers/edges/didpools/{didPoolId}';
+  _path = _path.replace('{' + 'didPoolId' + '}', encodeURIComponent(String(didPoolId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -161,16 +161,16 @@ export async function deleteTelephonyProvidersEdgesEdgegroup(client, edgeGroupId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/edgegroups/{edgeGroupId}';
-  path = path.replace('{' + 'edgeGroupId' + '}', encodeURIComponent(String(edgeGroupId)));
+  let _path = '/api/v2/telephony/providers/edges/edgegroups/{edgeGroupId}';
+  _path = _path.replace('{' + 'edgeGroupId' + '}', encodeURIComponent(String(edgeGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -186,16 +186,16 @@ export async function deleteTelephonyProvidersEdgesExtensionpool(client, extensi
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/extensionpools/{extensionPoolId}';
-  path = path.replace('{' + 'extensionPoolId' + '}', encodeURIComponent(String(extensionPoolId)));
+  let _path = '/api/v2/telephony/providers/edges/extensionpools/{extensionPoolId}';
+  _path = _path.replace('{' + 'extensionPoolId' + '}', encodeURIComponent(String(extensionPoolId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -211,16 +211,16 @@ export async function deleteTelephonyProvidersEdgesPhone(client, phoneId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/phones/{phoneId}';
-  path = path.replace('{' + 'phoneId' + '}', encodeURIComponent(String(phoneId)));
+  let _path = '/api/v2/telephony/providers/edges/phones/{phoneId}';
+  _path = _path.replace('{' + 'phoneId' + '}', encodeURIComponent(String(phoneId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -236,16 +236,16 @@ export async function deleteTelephonyProvidersEdgesPhonebasesetting(client, phon
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/phonebasesettings/{phoneBaseId}';
-  path = path.replace('{' + 'phoneBaseId' + '}', encodeURIComponent(String(phoneBaseId)));
+  let _path = '/api/v2/telephony/providers/edges/phonebasesettings/{phoneBaseId}';
+  _path = _path.replace('{' + 'phoneBaseId' + '}', encodeURIComponent(String(phoneBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -261,16 +261,16 @@ export async function deleteTelephonyProvidersEdgesSite(client, siteId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/sites/{siteId}';
-  path = path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
+  let _path = '/api/v2/telephony/providers/edges/sites/{siteId}';
+  _path = _path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -287,17 +287,17 @@ export async function deleteTelephonyProvidersEdgesSiteOutboundroute(client, sit
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/sites/{siteId}/outboundroutes/{outboundRouteId}';
-  path = path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
-  path = path.replace('{' + 'outboundRouteId' + '}', encodeURIComponent(String(outboundRouteId)));
+  let _path = '/api/v2/telephony/providers/edges/sites/{siteId}/outboundroutes/{outboundRouteId}';
+  _path = _path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
+  _path = _path.replace('{' + 'outboundRouteId' + '}', encodeURIComponent(String(outboundRouteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -313,16 +313,16 @@ export async function deleteTelephonyProvidersEdgesTrunkbasesetting(client, trun
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/trunkbasesettings/{trunkBaseSettingsId}';
-  path = path.replace('{' + 'trunkBaseSettingsId' + '}', encodeURIComponent(String(trunkBaseSettingsId)));
+  let _path = '/api/v2/telephony/providers/edges/trunkbasesettings/{trunkBaseSettingsId}';
+  _path = _path.replace('{' + 'trunkBaseSettingsId' + '}', encodeURIComponent(String(trunkBaseSettingsId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -338,21 +338,21 @@ export async function getTelephonyProvidersEdge(client, edgeId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -368,16 +368,16 @@ export async function getTelephonyProvidersEdgeDiagnosticNslookup(client, edgeId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/diagnostic/nslookup';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/diagnostic/nslookup';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -393,16 +393,16 @@ export async function getTelephonyProvidersEdgeDiagnosticPing(client, edgeId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/diagnostic/ping';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/diagnostic/ping';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -418,16 +418,16 @@ export async function getTelephonyProvidersEdgeDiagnosticRoute(client, edgeId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/diagnostic/route';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/diagnostic/route';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -443,16 +443,16 @@ export async function getTelephonyProvidersEdgeDiagnosticTracepath(client, edgeI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/diagnostic/tracepath';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/diagnostic/tracepath';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -469,22 +469,22 @@ export async function getTelephonyProvidersEdgeLogicalinterface(client, edgeId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/logicalinterfaces/{interfaceId}';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
-  path = path.replace('{' + 'interfaceId' + '}', encodeURIComponent(String(interfaceId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/logicalinterfaces/{interfaceId}';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  _path = _path.replace('{' + 'interfaceId' + '}', encodeURIComponent(String(interfaceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -502,21 +502,21 @@ export async function getTelephonyProvidersEdgeLogicalinterfaces(client, edgeId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/logicalinterfaces';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/logicalinterfaces';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -533,17 +533,17 @@ export async function getTelephonyProvidersEdgeLogsJob(client, edgeId, jobId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/logs/jobs/{jobId}';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/logs/jobs/{jobId}';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -559,16 +559,16 @@ export async function getTelephonyProvidersEdgeMetrics(client, edgeId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/metrics';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/metrics';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -587,17 +587,17 @@ export async function getTelephonyProvidersEdgePhysicalinterface(client, edgeId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/physicalinterfaces/{interfaceId}';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
-  path = path.replace('{' + 'interfaceId' + '}', encodeURIComponent(String(interfaceId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/physicalinterfaces/{interfaceId}';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  _path = _path.replace('{' + 'interfaceId' + '}', encodeURIComponent(String(interfaceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -613,16 +613,16 @@ export async function getTelephonyProvidersEdgePhysicalinterfaces(client, edgeId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/physicalinterfaces';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/physicalinterfaces';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -638,16 +638,16 @@ export async function getTelephonyProvidersEdgeSetuppackage(client, edgeId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/setuppackage';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/setuppackage';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -663,16 +663,16 @@ export async function getTelephonyProvidersEdgeSoftwareupdate(client, edgeId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/softwareupdate';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/softwareupdate';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -688,16 +688,16 @@ export async function getTelephonyProvidersEdgeSoftwareversions(client, edgeId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/softwareversions';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/softwareversions';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -715,34 +715,34 @@ export async function getTelephonyProvidersEdgeTrunks(client, edgeId, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, trunkBaseId, trunkType, signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/trunks';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/trunks';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (trunkBaseId !== undefined && trunkBaseId !== null) {
-    query.set('trunkBase.id', String(trunkBaseId));
+    _query.set('trunkBase.id', String(trunkBaseId));
   }
   if (trunkType !== undefined && trunkType !== null) {
-    query.set('trunkType', String(trunkType));
+    _query.set('trunkType', String(trunkType));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -782,39 +782,39 @@ export async function getTelephonyProvidersEdges(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, name, siteId, edgeGroupId, sortBy, managed, showCloudMedia, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges';
+  const _path = '/api/v2/telephony/providers/edges';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (siteId !== undefined && siteId !== null) {
-    query.set('site.id', String(siteId));
+    _query.set('site.id', String(siteId));
   }
   if (edgeGroupId !== undefined && edgeGroupId !== null) {
-    query.set('edgeGroup.id', String(edgeGroupId));
+    _query.set('edgeGroup.id', String(edgeGroupId));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (managed !== undefined && managed !== null) {
-    query.set('managed', String(managed));
+    _query.set('managed', String(managed));
   }
   if (showCloudMedia !== undefined && showCloudMedia !== null) {
-    query.set('showCloudMedia', String(showCloudMedia));
+    _query.set('showCloudMedia', String(showCloudMedia));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -853,18 +853,18 @@ export async function getTelephonyProvidersEdgesAlertablepresences(client, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { type, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/alertablepresences';
+  const _path = '/api/v2/telephony/providers/edges/alertablepresences';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (type !== undefined && type !== null) {
-    query.set('type', String(type));
+    _query.set('type', String(type));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -879,15 +879,15 @@ export async function getTelephonyProvidersEdgesCertificateauthorities(client, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/certificateauthorities';
+  const _path = '/api/v2/telephony/providers/edges/certificateauthorities';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -903,16 +903,16 @@ export async function getTelephonyProvidersEdgesCertificateauthority(client, cer
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/certificateauthorities/{certificateId}';
-  path = path.replace('{' + 'certificateId' + '}', encodeURIComponent(String(certificateId)));
+  let _path = '/api/v2/telephony/providers/edges/certificateauthorities/{certificateId}';
+  _path = _path.replace('{' + 'certificateId' + '}', encodeURIComponent(String(certificateId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -928,16 +928,16 @@ export async function getTelephonyProvidersEdgesDid(client, didId, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/dids/{didId}';
-  path = path.replace('{' + 'didId' + '}', encodeURIComponent(String(didId)));
+  let _path = '/api/v2/telephony/providers/edges/dids/{didId}';
+  _path = _path.replace('{' + 'didId' + '}', encodeURIComponent(String(didId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -953,16 +953,16 @@ export async function getTelephonyProvidersEdgesDidpool(client, didPoolId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/didpools/{didPoolId}';
-  path = path.replace('{' + 'didPoolId' + '}', encodeURIComponent(String(didPoolId)));
+  let _path = '/api/v2/telephony/providers/edges/didpools/{didPoolId}';
+  _path = _path.replace('{' + 'didPoolId' + '}', encodeURIComponent(String(didPoolId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -977,29 +977,29 @@ export async function getTelephonyProvidersEdgesDidpools(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, id, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/didpools';
+  const _path = '/api/v2/telephony/providers/edges/didpools';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1039,35 +1039,35 @@ export async function getTelephonyProvidersEdgesDidpoolsDids(client, type, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { id, numberMatch, pageSize, pageNumber, sortOrder, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/didpools/dids';
+  const _path = '/api/v2/telephony/providers/edges/didpools/dids';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (type !== undefined && type !== null) {
-    query.set('type', String(type));
+    _query.set('type', String(type));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (numberMatch !== undefined && numberMatch !== null) {
-    query.set('numberMatch', String(numberMatch));
+    _query.set('numberMatch', String(numberMatch));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1107,41 +1107,41 @@ export async function getTelephonyProvidersEdgesDids(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, sortOrder, phoneNumber, ownerId, didPoolId, id, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/dids';
+  const _path = '/api/v2/telephony/providers/edges/dids';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (phoneNumber !== undefined && phoneNumber !== null) {
-    query.set('phoneNumber', String(phoneNumber));
+    _query.set('phoneNumber', String(phoneNumber));
   }
   if (ownerId !== undefined && ownerId !== null) {
-    query.set('owner.id', String(ownerId));
+    _query.set('owner.id', String(ownerId));
   }
   if (didPoolId !== undefined && didPoolId !== null) {
-    query.set('didPool.id', String(didPoolId));
+    _query.set('didPool.id', String(didPoolId));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1181,21 +1181,21 @@ export async function getTelephonyProvidersEdgesEdgegroup(client, edgeGroupId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/edgegroups/{edgeGroupId}';
-  path = path.replace('{' + 'edgeGroupId' + '}', encodeURIComponent(String(edgeGroupId)));
+  let _path = '/api/v2/telephony/providers/edges/edgegroups/{edgeGroupId}';
+  _path = _path.replace('{' + 'edgeGroupId' + '}', encodeURIComponent(String(edgeGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1212,17 +1212,17 @@ export async function getTelephonyProvidersEdgesEdgegroupEdgetrunkbase(client, e
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/edgegroups/{edgegroupId}/edgetrunkbases/{edgetrunkbaseId}';
-  path = path.replace('{' + 'edgegroupId' + '}', encodeURIComponent(String(edgegroupId)));
-  path = path.replace('{' + 'edgetrunkbaseId' + '}', encodeURIComponent(String(edgetrunkbaseId)));
+  let _path = '/api/v2/telephony/providers/edges/edgegroups/{edgegroupId}/edgetrunkbases/{edgetrunkbaseId}';
+  _path = _path.replace('{' + 'edgegroupId' + '}', encodeURIComponent(String(edgegroupId)));
+  _path = _path.replace('{' + 'edgetrunkbaseId' + '}', encodeURIComponent(String(edgetrunkbaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1237,30 +1237,30 @@ export async function getTelephonyProvidersEdgesEdgegroups(client, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, name, sortBy, managed, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/edgegroups';
+  const _path = '/api/v2/telephony/providers/edges/edgegroups';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (managed !== undefined && managed !== null) {
-    query.set('managed', String(managed));
+    _query.set('managed', String(managed));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1301,15 +1301,15 @@ export async function getTelephonyProvidersEdgesEdgeversionreport(client, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/edgeversionreport';
+  const _path = '/api/v2/telephony/providers/edges/edgeversionreport';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1324,15 +1324,15 @@ export async function getTelephonyProvidersEdgesExpired(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/expired';
+  const _path = '/api/v2/telephony/providers/edges/expired';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1348,16 +1348,16 @@ export async function getTelephonyProvidersEdgesExtension(client, extensionId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/extensions/{extensionId}';
-  path = path.replace('{' + 'extensionId' + '}', encodeURIComponent(String(extensionId)));
+  let _path = '/api/v2/telephony/providers/edges/extensions/{extensionId}';
+  _path = _path.replace('{' + 'extensionId' + '}', encodeURIComponent(String(extensionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1373,16 +1373,16 @@ export async function getTelephonyProvidersEdgesExtensionpool(client, extensionP
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/extensionpools/{extensionPoolId}';
-  path = path.replace('{' + 'extensionPoolId' + '}', encodeURIComponent(String(extensionPoolId)));
+  let _path = '/api/v2/telephony/providers/edges/extensionpools/{extensionPoolId}';
+  _path = _path.replace('{' + 'extensionPoolId' + '}', encodeURIComponent(String(extensionPoolId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1397,32 +1397,32 @@ export async function getTelephonyProvidersEdgesExtensionpools(client, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, number, divisionId, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/extensionpools';
+  const _path = '/api/v2/telephony/providers/edges/extensionpools';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (number !== undefined && number !== null) {
-    query.set('number', String(number));
+    _query.set('number', String(number));
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1463,40 +1463,40 @@ export async function getTelephonyProvidersEdgesExtensionpoolsDivisionviews(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, id, name, divisionId, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/extensionpools/divisionviews';
+  const _path = '/api/v2/telephony/providers/edges/extensionpools/divisionviews';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(id)) {
     for (const item of id) {
-      if (item !== undefined && item !== null) query.append('id', String(item));
+      if (item !== undefined && item !== null) _query.append('id', String(item));
     }
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (Array.isArray(divisionId)) {
     for (const item of divisionId) {
-      if (item !== undefined && item !== null) query.append('divisionId', String(item));
+      if (item !== undefined && item !== null) _query.append('divisionId', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1535,30 +1535,30 @@ export async function getTelephonyProvidersEdgesExtensions(client, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, sortOrder, number, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/extensions';
+  const _path = '/api/v2/telephony/providers/edges/extensions';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (number !== undefined && number !== null) {
-    query.set('number', String(number));
+    _query.set('number', String(number));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1598,16 +1598,16 @@ export async function getTelephonyProvidersEdgesLine(client, lineId, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/lines/{lineId}';
-  path = path.replace('{' + 'lineId' + '}', encodeURIComponent(String(lineId)));
+  let _path = '/api/v2/telephony/providers/edges/lines/{lineId}';
+  _path = _path.replace('{' + 'lineId' + '}', encodeURIComponent(String(lineId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1623,16 +1623,16 @@ export async function getTelephonyProvidersEdgesLinebasesetting(client, lineBase
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/linebasesettings/{lineBaseId}';
-  path = path.replace('{' + 'lineBaseId' + '}', encodeURIComponent(String(lineBaseId)));
+  let _path = '/api/v2/telephony/providers/edges/linebasesettings/{lineBaseId}';
+  _path = _path.replace('{' + 'lineBaseId' + '}', encodeURIComponent(String(lineBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1647,32 +1647,32 @@ export async function getTelephonyProvidersEdgesLinebasesettings(client, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, expand, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/linebasesettings';
+  const _path = '/api/v2/telephony/providers/edges/linebasesettings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1711,32 +1711,32 @@ export async function getTelephonyProvidersEdgesLines(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, name, sortBy, expand, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/lines';
+  const _path = '/api/v2/telephony/providers/edges/lines';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1776,18 +1776,18 @@ export async function getTelephonyProvidersEdgesLinesTemplate(client, lineBaseSe
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/lines/template';
+  const _path = '/api/v2/telephony/providers/edges/lines/template';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (lineBaseSettingsId !== undefined && lineBaseSettingsId !== null) {
-    query.set('lineBaseSettingsId', String(lineBaseSettingsId));
+    _query.set('lineBaseSettingsId', String(lineBaseSettingsId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1805,23 +1805,23 @@ export async function getTelephonyProvidersEdgesLogicalinterfaces(client, edgeId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/logicalinterfaces';
+  const _path = '/api/v2/telephony/providers/edges/logicalinterfaces';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (edgeIds !== undefined && edgeIds !== null) {
-    query.set('edgeIds', String(edgeIds));
+    _query.set('edgeIds', String(edgeIds));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1837,18 +1837,18 @@ export async function getTelephonyProvidersEdgesMetrics(client, edgeIds, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/metrics';
+  const _path = '/api/v2/telephony/providers/edges/metrics';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (edgeIds !== undefined && edgeIds !== null) {
-    query.set('edgeIds', String(edgeIds));
+    _query.set('edgeIds', String(edgeIds));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1863,33 +1863,33 @@ export async function getTelephonyProvidersEdgesOutboundroutes(client, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, name, siteId, externalTrunkBasesIds, sortBy, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/outboundroutes';
+  const _path = '/api/v2/telephony/providers/edges/outboundroutes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (siteId !== undefined && siteId !== null) {
-    query.set('site.id', String(siteId));
+    _query.set('site.id', String(siteId));
   }
   if (externalTrunkBasesIds !== undefined && externalTrunkBasesIds !== null) {
-    query.set('externalTrunkBases.ids', String(externalTrunkBasesIds));
+    _query.set('externalTrunkBases.ids', String(externalTrunkBasesIds));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1929,16 +1929,16 @@ export async function getTelephonyProvidersEdgesPhone(client, phoneId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/phones/{phoneId}';
-  path = path.replace('{' + 'phoneId' + '}', encodeURIComponent(String(phoneId)));
+  let _path = '/api/v2/telephony/providers/edges/phones/{phoneId}';
+  _path = _path.replace('{' + 'phoneId' + '}', encodeURIComponent(String(phoneId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1954,16 +1954,16 @@ export async function getTelephonyProvidersEdgesPhonebasesetting(client, phoneBa
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/phonebasesettings/{phoneBaseId}';
-  path = path.replace('{' + 'phoneBaseId' + '}', encodeURIComponent(String(phoneBaseId)));
+  let _path = '/api/v2/telephony/providers/edges/phonebasesettings/{phoneBaseId}';
+  _path = _path.replace('{' + 'phoneBaseId' + '}', encodeURIComponent(String(phoneBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1978,35 +1978,35 @@ export async function getTelephonyProvidersEdgesPhonebasesettings(client, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, sortOrder, expand, name, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/phonebasesettings';
+  const _path = '/api/v2/telephony/providers/edges/phonebasesettings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2045,21 +2045,21 @@ export async function getTelephonyProvidersEdgesPhonebasesettingsAvailablemetaba
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/phonebasesettings/availablemetabases';
+  const _path = '/api/v2/telephony/providers/edges/phonebasesettings/availablemetabases';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2099,18 +2099,18 @@ export async function getTelephonyProvidersEdgesPhonebasesettingsTemplate(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/phonebasesettings/template';
+  const _path = '/api/v2/telephony/providers/edges/phonebasesettings/template';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (phoneMetabaseId !== undefined && phoneMetabaseId !== null) {
-    query.set('phoneMetabaseId', String(phoneMetabaseId));
+    _query.set('phoneMetabaseId', String(phoneMetabaseId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2125,70 +2125,70 @@ export async function getTelephonyProvidersEdgesPhones(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, siteId, webRtcUserId, phoneBaseSettingsId, linesLoggedInUserId, linesDefaultForUserId, phoneHardwareId, linesId, linesName, name, statusOperationalStatus, secondaryStatusOperationalStatus, expand, fields, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/phones';
+  const _path = '/api/v2/telephony/providers/edges/phones';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (siteId !== undefined && siteId !== null) {
-    query.set('site.id', String(siteId));
+    _query.set('site.id', String(siteId));
   }
   if (webRtcUserId !== undefined && webRtcUserId !== null) {
-    query.set('webRtcUser.id', String(webRtcUserId));
+    _query.set('webRtcUser.id', String(webRtcUserId));
   }
   if (phoneBaseSettingsId !== undefined && phoneBaseSettingsId !== null) {
-    query.set('phoneBaseSettings.id', String(phoneBaseSettingsId));
+    _query.set('phoneBaseSettings.id', String(phoneBaseSettingsId));
   }
   if (linesLoggedInUserId !== undefined && linesLoggedInUserId !== null) {
-    query.set('lines.loggedInUser.id', String(linesLoggedInUserId));
+    _query.set('lines.loggedInUser.id', String(linesLoggedInUserId));
   }
   if (linesDefaultForUserId !== undefined && linesDefaultForUserId !== null) {
-    query.set('lines.defaultForUser.id', String(linesDefaultForUserId));
+    _query.set('lines.defaultForUser.id', String(linesDefaultForUserId));
   }
   if (phoneHardwareId !== undefined && phoneHardwareId !== null) {
-    query.set('phone_hardwareId', String(phoneHardwareId));
+    _query.set('phone_hardwareId', String(phoneHardwareId));
   }
   if (linesId !== undefined && linesId !== null) {
-    query.set('lines.id', String(linesId));
+    _query.set('lines.id', String(linesId));
   }
   if (linesName !== undefined && linesName !== null) {
-    query.set('lines.name', String(linesName));
+    _query.set('lines.name', String(linesName));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (statusOperationalStatus !== undefined && statusOperationalStatus !== null) {
-    query.set('status.operationalStatus', String(statusOperationalStatus));
+    _query.set('status.operationalStatus', String(statusOperationalStatus));
   }
   if (secondaryStatusOperationalStatus !== undefined && secondaryStatusOperationalStatus !== null) {
-    query.set('secondaryStatus.operationalStatus', String(secondaryStatusOperationalStatus));
+    _query.set('secondaryStatus.operationalStatus', String(secondaryStatusOperationalStatus));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (Array.isArray(fields)) {
     for (const item of fields) {
-      if (item !== undefined && item !== null) query.append('fields', String(item));
+      if (item !== undefined && item !== null) _query.append('fields', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2228,18 +2228,18 @@ export async function getTelephonyProvidersEdgesPhonesTemplate(client, phoneBase
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/phones/template';
+  const _path = '/api/v2/telephony/providers/edges/phones/template';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (phoneBaseSettingsId !== undefined && phoneBaseSettingsId !== null) {
-    query.set('phoneBaseSettingsId', String(phoneBaseSettingsId));
+    _query.set('phoneBaseSettingsId', String(phoneBaseSettingsId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2257,18 +2257,18 @@ export async function getTelephonyProvidersEdgesPhysicalinterfaces(client, edgeI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/physicalinterfaces';
+  const _path = '/api/v2/telephony/providers/edges/physicalinterfaces';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (edgeIds !== undefined && edgeIds !== null) {
-    query.set('edgeIds', String(edgeIds));
+    _query.set('edgeIds', String(edgeIds));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2284,16 +2284,16 @@ export async function getTelephonyProvidersEdgesSite(client, siteId, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/sites/{siteId}';
-  path = path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
+  let _path = '/api/v2/telephony/providers/edges/sites/{siteId}';
+  _path = _path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2310,17 +2310,17 @@ export async function getTelephonyProvidersEdgesSiteNumberplan(client, siteId, n
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/sites/{siteId}/numberplans/{numberPlanId}';
-  path = path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
-  path = path.replace('{' + 'numberPlanId' + '}', encodeURIComponent(String(numberPlanId)));
+  let _path = '/api/v2/telephony/providers/edges/sites/{siteId}/numberplans/{numberPlanId}';
+  _path = _path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
+  _path = _path.replace('{' + 'numberPlanId' + '}', encodeURIComponent(String(numberPlanId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2336,16 +2336,16 @@ export async function getTelephonyProvidersEdgesSiteNumberplans(client, siteId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/sites/{siteId}/numberplans';
-  path = path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
+  let _path = '/api/v2/telephony/providers/edges/sites/{siteId}/numberplans';
+  _path = _path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2361,19 +2361,19 @@ export async function getTelephonyProvidersEdgesSiteNumberplansClassifications(c
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { classification, signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/sites/{siteId}/numberplans/classifications';
-  path = path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
+  let _path = '/api/v2/telephony/providers/edges/sites/{siteId}/numberplans/classifications';
+  _path = _path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (classification !== undefined && classification !== null) {
-    query.set('classification', String(classification));
+    _query.set('classification', String(classification));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2390,17 +2390,17 @@ export async function getTelephonyProvidersEdgesSiteOutboundroute(client, siteId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/sites/{siteId}/outboundroutes/{outboundRouteId}';
-  path = path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
-  path = path.replace('{' + 'outboundRouteId' + '}', encodeURIComponent(String(outboundRouteId)));
+  let _path = '/api/v2/telephony/providers/edges/sites/{siteId}/outboundroutes/{outboundRouteId}';
+  _path = _path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
+  _path = _path.replace('{' + 'outboundRouteId' + '}', encodeURIComponent(String(outboundRouteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2416,31 +2416,31 @@ export async function getTelephonyProvidersEdgesSiteOutboundroutes(client, siteI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, name, externalTrunkBasesIds, sortBy, signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/sites/{siteId}/outboundroutes';
-  path = path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
+  let _path = '/api/v2/telephony/providers/edges/sites/{siteId}/outboundroutes';
+  _path = _path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (externalTrunkBasesIds !== undefined && externalTrunkBasesIds !== null) {
-    query.set('externalTrunkBases.ids', String(externalTrunkBasesIds));
+    _query.set('externalTrunkBases.ids', String(externalTrunkBasesIds));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2481,16 +2481,16 @@ export async function getTelephonyProvidersEdgesSiteSiteconnections(client, site
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/sites/{siteId}/siteconnections';
-  path = path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
+  let _path = '/api/v2/telephony/providers/edges/sites/{siteId}/siteconnections';
+  _path = _path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2505,41 +2505,41 @@ export async function getTelephonyProvidersEdgesSites(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, sortOrder, name, locationId, managed, expand, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/sites';
+  const _path = '/api/v2/telephony/providers/edges/sites';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (locationId !== undefined && locationId !== null) {
-    query.set('location.id', String(locationId));
+    _query.set('location.id', String(locationId));
   }
   if (managed !== undefined && managed !== null) {
-    query.set('managed', String(managed));
+    _query.set('managed', String(managed));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2579,23 +2579,23 @@ export async function getTelephonyProvidersEdgesSitesSearch(client, q64, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/sites/search';
+  const _path = '/api/v2/telephony/providers/edges/sites/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (q64 !== undefined && q64 !== null) {
-    query.set('q64', String(q64));
+    _query.set('q64', String(q64));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2610,21 +2610,21 @@ export async function getTelephonyProvidersEdgesTimezones(client, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/timezones';
+  const _path = '/api/v2/telephony/providers/edges/timezones';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2664,16 +2664,16 @@ export async function getTelephonyProvidersEdgesTrunk(client, trunkId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/trunks/{trunkId}';
-  path = path.replace('{' + 'trunkId' + '}', encodeURIComponent(String(trunkId)));
+  let _path = '/api/v2/telephony/providers/edges/trunks/{trunkId}';
+  _path = _path.replace('{' + 'trunkId' + '}', encodeURIComponent(String(trunkId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2689,16 +2689,16 @@ export async function getTelephonyProvidersEdgesTrunkMetrics(client, trunkId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/trunks/{trunkId}/metrics';
-  path = path.replace('{' + 'trunkId' + '}', encodeURIComponent(String(trunkId)));
+  let _path = '/api/v2/telephony/providers/edges/trunks/{trunkId}/metrics';
+  _path = _path.replace('{' + 'trunkId' + '}', encodeURIComponent(String(trunkId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2716,19 +2716,19 @@ export async function getTelephonyProvidersEdgesTrunkbasesetting(client, trunkBa
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { ignoreHidden, signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/trunkbasesettings/{trunkBaseSettingsId}';
-  path = path.replace('{' + 'trunkBaseSettingsId' + '}', encodeURIComponent(String(trunkBaseSettingsId)));
+  let _path = '/api/v2/telephony/providers/edges/trunkbasesettings/{trunkBaseSettingsId}';
+  _path = _path.replace('{' + 'trunkBaseSettingsId' + '}', encodeURIComponent(String(trunkBaseSettingsId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (ignoreHidden !== undefined && ignoreHidden !== null) {
-    query.set('ignoreHidden', String(ignoreHidden));
+    _query.set('ignoreHidden', String(ignoreHidden));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2745,44 +2745,44 @@ export async function getTelephonyProvidersEdgesTrunkbasesettings(client, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, recordingEnabled, ignoreHidden, managed, expand, name, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/trunkbasesettings';
+  const _path = '/api/v2/telephony/providers/edges/trunkbasesettings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (recordingEnabled !== undefined && recordingEnabled !== null) {
-    query.set('recordingEnabled', String(recordingEnabled));
+    _query.set('recordingEnabled', String(recordingEnabled));
   }
   if (ignoreHidden !== undefined && ignoreHidden !== null) {
-    query.set('ignoreHidden', String(ignoreHidden));
+    _query.set('ignoreHidden', String(ignoreHidden));
   }
   if (managed !== undefined && managed !== null) {
-    query.set('managed', String(managed));
+    _query.set('managed', String(managed));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2821,24 +2821,24 @@ export async function getTelephonyProvidersEdgesTrunkbasesettingsAvailablemetaba
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { type, pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/trunkbasesettings/availablemetabases';
+  const _path = '/api/v2/telephony/providers/edges/trunkbasesettings/availablemetabases';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (type !== undefined && type !== null) {
-    query.set('type', String(type));
+    _query.set('type', String(type));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2880,28 +2880,28 @@ export async function getTelephonyProvidersEdgesTrunkbasesettingsSiteSiteId(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/trunkbasesettings/site/{siteId}';
-  path = path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
+  let _path = '/api/v2/telephony/providers/edges/trunkbasesettings/site/{siteId}';
+  _path = _path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2942,18 +2942,18 @@ export async function getTelephonyProvidersEdgesTrunkbasesettingsTemplate(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/trunkbasesettings/template';
+  const _path = '/api/v2/telephony/providers/edges/trunkbasesettings/template';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (trunkMetabaseId !== undefined && trunkMetabaseId !== null) {
-    query.set('trunkMetabaseId', String(trunkMetabaseId));
+    _query.set('trunkMetabaseId', String(trunkMetabaseId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -2970,36 +2970,36 @@ export async function getTelephonyProvidersEdgesTrunks(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, sortBy, sortOrder, edgeId, trunkBaseId, trunkType, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/trunks';
+  const _path = '/api/v2/telephony/providers/edges/trunks';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (edgeId !== undefined && edgeId !== null) {
-    query.set('edge.id', String(edgeId));
+    _query.set('edge.id', String(edgeId));
   }
   if (trunkBaseId !== undefined && trunkBaseId !== null) {
-    query.set('trunkBase.id', String(trunkBaseId));
+    _query.set('trunkBase.id', String(trunkBaseId));
   }
   if (trunkType !== undefined && trunkType !== null) {
-    query.set('trunkType', String(trunkType));
+    _query.set('trunkType', String(trunkType));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3039,18 +3039,18 @@ export async function getTelephonyProvidersEdgesTrunksMetrics(client, trunkIds, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/trunks/metrics';
+  const _path = '/api/v2/telephony/providers/edges/trunks/metrics';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (trunkIds !== undefined && trunkIds !== null) {
-    query.set('trunkIds', String(trunkIds));
+    _query.set('trunkIds', String(trunkIds));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3065,18 +3065,18 @@ export async function getTelephonyProvidersEdgesTrunkswithrecording(client, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { trunkType, signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/trunkswithrecording';
+  const _path = '/api/v2/telephony/providers/edges/trunkswithrecording';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (trunkType !== undefined && trunkType !== null) {
-    query.set('trunkType', String(trunkType));
+    _query.set('trunkType', String(trunkType));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3092,16 +3092,16 @@ export async function getTelephonyTrunkbasesettingMetrics(client, trunkBaseId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/trunkbasesettings/{trunkBaseId}/metrics';
-  path = path.replace('{' + 'trunkBaseId' + '}', encodeURIComponent(String(trunkBaseId)));
+  let _path = '/api/v2/telephony/trunkbasesettings/{trunkBaseId}/metrics';
+  _path = _path.replace('{' + 'trunkBaseId' + '}', encodeURIComponent(String(trunkBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3117,18 +3117,18 @@ export async function getTelephonyTrunkbasesettingsMetrics(client, ids, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/trunkbasesettings/metrics';
+  const _path = '/api/v2/telephony/trunkbasesettings/metrics';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (ids !== undefined && ids !== null) {
-    query.set('ids', String(ids));
+    _query.set('ids', String(ids));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3145,16 +3145,16 @@ export async function patchTelephonyProvidersEdgesSiteSiteconnections(client, si
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/sites/{siteId}/siteconnections';
-  path = path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
+  let _path = '/api/v2/telephony/providers/edges/sites/{siteId}/siteconnections';
+  _path = _path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3172,16 +3172,16 @@ export async function postTelephonyProvidersEdgeDiagnosticNslookup(client, edgeI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/diagnostic/nslookup';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/diagnostic/nslookup';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3199,16 +3199,16 @@ export async function postTelephonyProvidersEdgeDiagnosticPing(client, edgeId, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/diagnostic/ping';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/diagnostic/ping';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3226,16 +3226,16 @@ export async function postTelephonyProvidersEdgeDiagnosticRoute(client, edgeId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/diagnostic/route';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/diagnostic/route';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3253,16 +3253,16 @@ export async function postTelephonyProvidersEdgeDiagnosticTracepath(client, edge
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/diagnostic/tracepath';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/diagnostic/tracepath';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3282,16 +3282,16 @@ export async function postTelephonyProvidersEdgeLogicalinterfaces(client, edgeId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/logicalinterfaces';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/logicalinterfaces';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3310,17 +3310,17 @@ export async function postTelephonyProvidersEdgeLogsJobUpload(client, edgeId, jo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/logs/jobs/{jobId}/upload';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/logs/jobs/{jobId}/upload';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3338,16 +3338,16 @@ export async function postTelephonyProvidersEdgeLogsJobs(client, edgeId, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/logs/jobs';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/logs/jobs';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3365,16 +3365,16 @@ export async function postTelephonyProvidersEdgeOfflineconfiguration(client, edg
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/offlineconfiguration';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/offlineconfiguration';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3392,16 +3392,16 @@ export async function postTelephonyProvidersEdgeReboot(client, edgeId, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/reboot';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/reboot';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3419,16 +3419,16 @@ export async function postTelephonyProvidersEdgeSoftwareupdate(client, edgeId, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/softwareupdate';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/softwareupdate';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3446,16 +3446,16 @@ export async function postTelephonyProvidersEdgeStatuscode(client, edgeId, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/statuscode';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/statuscode';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3472,16 +3472,16 @@ export async function postTelephonyProvidersEdgeUnpair(client, edgeId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/unpair';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/unpair';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3497,15 +3497,15 @@ export async function postTelephonyProvidersEdges(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges';
+  const _path = '/api/v2/telephony/providers/edges';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3522,15 +3522,15 @@ export async function postTelephonyProvidersEdgesAddressvalidation(client, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/addressvalidation';
+  const _path = '/api/v2/telephony/providers/edges/addressvalidation';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3547,15 +3547,15 @@ export async function postTelephonyProvidersEdgesCertificateauthorities(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/certificateauthorities';
+  const _path = '/api/v2/telephony/providers/edges/certificateauthorities';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3572,15 +3572,15 @@ export async function postTelephonyProvidersEdgesDidpools(client, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/didpools';
+  const _path = '/api/v2/telephony/providers/edges/didpools';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3597,15 +3597,15 @@ export async function postTelephonyProvidersEdgesEdgegroups(client, body, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/edgegroups';
+  const _path = '/api/v2/telephony/providers/edges/edgegroups';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3622,15 +3622,15 @@ export async function postTelephonyProvidersEdgesExtensionpools(client, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/extensionpools';
+  const _path = '/api/v2/telephony/providers/edges/extensionpools';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3647,16 +3647,16 @@ export async function postTelephonyProvidersEdgesPhoneReboot(client, phoneId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/phones/{phoneId}/reboot';
-  path = path.replace('{' + 'phoneId' + '}', encodeURIComponent(String(phoneId)));
+  let _path = '/api/v2/telephony/providers/edges/phones/{phoneId}/reboot';
+  _path = _path.replace('{' + 'phoneId' + '}', encodeURIComponent(String(phoneId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -3672,15 +3672,15 @@ export async function postTelephonyProvidersEdgesPhonebasesettings(client, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/phonebasesettings';
+  const _path = '/api/v2/telephony/providers/edges/phonebasesettings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3697,15 +3697,15 @@ export async function postTelephonyProvidersEdgesPhones(client, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/phones';
+  const _path = '/api/v2/telephony/providers/edges/phones';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3722,15 +3722,15 @@ export async function postTelephonyProvidersEdgesPhonesReboot(client, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/phones/reboot';
+  const _path = '/api/v2/telephony/providers/edges/phones/reboot';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3748,16 +3748,16 @@ export async function postTelephonyProvidersEdgesSiteOutboundroutes(client, site
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/sites/{siteId}/outboundroutes';
-  path = path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
+  let _path = '/api/v2/telephony/providers/edges/sites/{siteId}/outboundroutes';
+  _path = _path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3774,15 +3774,15 @@ export async function postTelephonyProvidersEdgesSites(client, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/sites';
+  const _path = '/api/v2/telephony/providers/edges/sites';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3799,15 +3799,15 @@ export async function postTelephonyProvidersEdgesSitesSearch(client, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/sites/search';
+  const _path = '/api/v2/telephony/providers/edges/sites/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3824,15 +3824,15 @@ export async function postTelephonyProvidersEdgesTrunkbasesettings(client, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/trunkbasesettings';
+  const _path = '/api/v2/telephony/providers/edges/trunkbasesettings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3851,15 +3851,15 @@ export async function postTelephonyProvidersEdgesTrunkbasesettingsSearch(client,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/trunkbasesettings/search';
+  const _path = '/api/v2/telephony/providers/edges/trunkbasesettings/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3876,15 +3876,15 @@ export async function postTelephonyProvidersEdgesTrunksSearch(client, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/trunks/search';
+  const _path = '/api/v2/telephony/providers/edges/trunks/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3902,16 +3902,16 @@ export async function putTelephonyProvidersEdge(client, edgeId, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3930,17 +3930,17 @@ export async function putTelephonyProvidersEdgeLogicalinterface(client, edgeId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/{edgeId}/logicalinterfaces/{interfaceId}';
-  path = path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
-  path = path.replace('{' + 'interfaceId' + '}', encodeURIComponent(String(interfaceId)));
+  let _path = '/api/v2/telephony/providers/edges/{edgeId}/logicalinterfaces/{interfaceId}';
+  _path = _path.replace('{' + 'edgeId' + '}', encodeURIComponent(String(edgeId)));
+  _path = _path.replace('{' + 'interfaceId' + '}', encodeURIComponent(String(interfaceId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3957,15 +3957,15 @@ export async function putTelephonyProvidersEdgesAlertablepresences(client, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/telephony/providers/edges/alertablepresences';
+  const _path = '/api/v2/telephony/providers/edges/alertablepresences';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -3983,16 +3983,16 @@ export async function putTelephonyProvidersEdgesCertificateauthority(client, cer
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/certificateauthorities/{certificateId}';
-  path = path.replace('{' + 'certificateId' + '}', encodeURIComponent(String(certificateId)));
+  let _path = '/api/v2/telephony/providers/edges/certificateauthorities/{certificateId}';
+  _path = _path.replace('{' + 'certificateId' + '}', encodeURIComponent(String(certificateId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4010,16 +4010,16 @@ export async function putTelephonyProvidersEdgesDidpool(client, didPoolId, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/didpools/{didPoolId}';
-  path = path.replace('{' + 'didPoolId' + '}', encodeURIComponent(String(didPoolId)));
+  let _path = '/api/v2/telephony/providers/edges/didpools/{didPoolId}';
+  _path = _path.replace('{' + 'didPoolId' + '}', encodeURIComponent(String(didPoolId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4037,16 +4037,16 @@ export async function putTelephonyProvidersEdgesEdgegroup(client, edgeGroupId, b
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/edgegroups/{edgeGroupId}';
-  path = path.replace('{' + 'edgeGroupId' + '}', encodeURIComponent(String(edgeGroupId)));
+  let _path = '/api/v2/telephony/providers/edges/edgegroups/{edgeGroupId}';
+  _path = _path.replace('{' + 'edgeGroupId' + '}', encodeURIComponent(String(edgeGroupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4065,17 +4065,17 @@ export async function putTelephonyProvidersEdgesEdgegroupEdgetrunkbase(client, e
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/edgegroups/{edgegroupId}/edgetrunkbases/{edgetrunkbaseId}';
-  path = path.replace('{' + 'edgegroupId' + '}', encodeURIComponent(String(edgegroupId)));
-  path = path.replace('{' + 'edgetrunkbaseId' + '}', encodeURIComponent(String(edgetrunkbaseId)));
+  let _path = '/api/v2/telephony/providers/edges/edgegroups/{edgegroupId}/edgetrunkbases/{edgetrunkbaseId}';
+  _path = _path.replace('{' + 'edgegroupId' + '}', encodeURIComponent(String(edgegroupId)));
+  _path = _path.replace('{' + 'edgetrunkbaseId' + '}', encodeURIComponent(String(edgetrunkbaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4093,16 +4093,16 @@ export async function putTelephonyProvidersEdgesExtensionpool(client, extensionP
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/extensionpools/{extensionPoolId}';
-  path = path.replace('{' + 'extensionPoolId' + '}', encodeURIComponent(String(extensionPoolId)));
+  let _path = '/api/v2/telephony/providers/edges/extensionpools/{extensionPoolId}';
+  _path = _path.replace('{' + 'extensionPoolId' + '}', encodeURIComponent(String(extensionPoolId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4120,16 +4120,16 @@ export async function putTelephonyProvidersEdgesPhone(client, phoneId, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/phones/{phoneId}';
-  path = path.replace('{' + 'phoneId' + '}', encodeURIComponent(String(phoneId)));
+  let _path = '/api/v2/telephony/providers/edges/phones/{phoneId}';
+  _path = _path.replace('{' + 'phoneId' + '}', encodeURIComponent(String(phoneId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4147,16 +4147,16 @@ export async function putTelephonyProvidersEdgesPhonebasesetting(client, phoneBa
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/phonebasesettings/{phoneBaseId}';
-  path = path.replace('{' + 'phoneBaseId' + '}', encodeURIComponent(String(phoneBaseId)));
+  let _path = '/api/v2/telephony/providers/edges/phonebasesettings/{phoneBaseId}';
+  _path = _path.replace('{' + 'phoneBaseId' + '}', encodeURIComponent(String(phoneBaseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4174,16 +4174,16 @@ export async function putTelephonyProvidersEdgesSite(client, siteId, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/sites/{siteId}';
-  path = path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
+  let _path = '/api/v2/telephony/providers/edges/sites/{siteId}';
+  _path = _path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4201,16 +4201,16 @@ export async function putTelephonyProvidersEdgesSiteNumberplans(client, siteId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/sites/{siteId}/numberplans';
-  path = path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
+  let _path = '/api/v2/telephony/providers/edges/sites/{siteId}/numberplans';
+  _path = _path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4229,17 +4229,17 @@ export async function putTelephonyProvidersEdgesSiteOutboundroute(client, siteId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/sites/{siteId}/outboundroutes/{outboundRouteId}';
-  path = path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
-  path = path.replace('{' + 'outboundRouteId' + '}', encodeURIComponent(String(outboundRouteId)));
+  let _path = '/api/v2/telephony/providers/edges/sites/{siteId}/outboundroutes/{outboundRouteId}';
+  _path = _path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
+  _path = _path.replace('{' + 'outboundRouteId' + '}', encodeURIComponent(String(outboundRouteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4257,16 +4257,16 @@ export async function putTelephonyProvidersEdgesSiteSiteconnections(client, site
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/sites/{siteId}/siteconnections';
-  path = path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
+  let _path = '/api/v2/telephony/providers/edges/sites/{siteId}/siteconnections';
+  _path = _path.replace('{' + 'siteId' + '}', encodeURIComponent(String(siteId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -4284,16 +4284,16 @@ export async function putTelephonyProvidersEdgesTrunkbasesetting(client, trunkBa
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/telephony/providers/edges/trunkbasesettings/{trunkBaseSettingsId}';
-  path = path.replace('{' + 'trunkBaseSettingsId' + '}', encodeURIComponent(String(trunkBaseSettingsId)));
+  let _path = '/api/v2/telephony/providers/edges/trunkbasesettings/{trunkBaseSettingsId}';
+  _path = _path.replace('{' + 'trunkBaseSettingsId' + '}', encodeURIComponent(String(trunkBaseSettingsId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

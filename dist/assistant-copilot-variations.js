@@ -12,17 +12,17 @@ export async function deleteAssistantVariation(client, assistantId, variationId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/assistants/{assistantId}/variations/{variationId}';
-  path = path.replace('{' + 'assistantId' + '}', encodeURIComponent(String(assistantId)));
-  path = path.replace('{' + 'variationId' + '}', encodeURIComponent(String(variationId)));
+  let _path = '/api/v2/assistants/{assistantId}/variations/{variationId}';
+  _path = _path.replace('{' + 'assistantId' + '}', encodeURIComponent(String(assistantId)));
+  _path = _path.replace('{' + 'variationId' + '}', encodeURIComponent(String(variationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -39,17 +39,17 @@ export async function getAssistantVariation(client, assistantId, variationId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/assistants/{assistantId}/variations/{variationId}';
-  path = path.replace('{' + 'assistantId' + '}', encodeURIComponent(String(assistantId)));
-  path = path.replace('{' + 'variationId' + '}', encodeURIComponent(String(variationId)));
+  let _path = '/api/v2/assistants/{assistantId}/variations/{variationId}';
+  _path = _path.replace('{' + 'assistantId' + '}', encodeURIComponent(String(assistantId)));
+  _path = _path.replace('{' + 'variationId' + '}', encodeURIComponent(String(variationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -65,16 +65,16 @@ export async function getAssistantVariations(client, assistantId, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/assistants/{assistantId}/variations';
-  path = path.replace('{' + 'assistantId' + '}', encodeURIComponent(String(assistantId)));
+  let _path = '/api/v2/assistants/{assistantId}/variations';
+  _path = _path.replace('{' + 'assistantId' + '}', encodeURIComponent(String(assistantId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -91,16 +91,16 @@ export async function postAssistantVariations(client, assistantId, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/assistants/{assistantId}/variations';
-  path = path.replace('{' + 'assistantId' + '}', encodeURIComponent(String(assistantId)));
+  let _path = '/api/v2/assistants/{assistantId}/variations';
+  _path = _path.replace('{' + 'assistantId' + '}', encodeURIComponent(String(assistantId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -119,17 +119,17 @@ export async function putAssistantVariation(client, assistantId, variationId, bo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/assistants/{assistantId}/variations/{variationId}';
-  path = path.replace('{' + 'assistantId' + '}', encodeURIComponent(String(assistantId)));
-  path = path.replace('{' + 'variationId' + '}', encodeURIComponent(String(variationId)));
+  let _path = '/api/v2/assistants/{assistantId}/variations/{variationId}';
+  _path = _path.replace('{' + 'assistantId' + '}', encodeURIComponent(String(assistantId)));
+  _path = _path.replace('{' + 'variationId' + '}', encodeURIComponent(String(variationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

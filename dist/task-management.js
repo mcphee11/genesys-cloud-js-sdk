@@ -11,16 +11,16 @@ export async function deleteTaskmanagementWorkbin(client, workbinId, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workbins/{workbinId}';
-  path = path.replace('{' + 'workbinId' + '}', encodeURIComponent(String(workbinId)));
+  let _path = '/api/v2/taskmanagement/workbins/{workbinId}';
+  _path = _path.replace('{' + 'workbinId' + '}', encodeURIComponent(String(workbinId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,16 +36,16 @@ export async function deleteTaskmanagementWorkitem(client, workitemId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/{workitemId}';
-  path = path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
+  let _path = '/api/v2/taskmanagement/workitems/{workitemId}';
+  _path = _path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -61,16 +61,16 @@ export async function deleteTaskmanagementWorkitemsBulkAddJob(client, bulkJobId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/bulk/add/jobs/{bulkJobId}';
-  path = path.replace('{' + 'bulkJobId' + '}', encodeURIComponent(String(bulkJobId)));
+  let _path = '/api/v2/taskmanagement/workitems/bulk/add/jobs/{bulkJobId}';
+  _path = _path.replace('{' + 'bulkJobId' + '}', encodeURIComponent(String(bulkJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -86,16 +86,16 @@ export async function deleteTaskmanagementWorkitemsBulkTerminateJob(client, bulk
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/bulk/terminate/jobs/{bulkJobId}';
-  path = path.replace('{' + 'bulkJobId' + '}', encodeURIComponent(String(bulkJobId)));
+  let _path = '/api/v2/taskmanagement/workitems/bulk/terminate/jobs/{bulkJobId}';
+  _path = _path.replace('{' + 'bulkJobId' + '}', encodeURIComponent(String(bulkJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -111,16 +111,16 @@ export async function deleteTaskmanagementWorkitemsSchema(client, schemaId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/schemas/{schemaId}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/taskmanagement/workitems/schemas/{schemaId}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -136,16 +136,16 @@ export async function deleteTaskmanagementWorktype(client, worktypeId, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -162,17 +162,17 @@ export async function deleteTaskmanagementWorktypeFlowsDatebasedRule(client, wor
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/datebased/rules/{ruleId}';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
-  path = path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/datebased/rules/{ruleId}';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  _path = _path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -189,17 +189,17 @@ export async function deleteTaskmanagementWorktypeFlowsOnattributechangeRule(cli
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/onattributechange/rules/{ruleId}';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
-  path = path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/onattributechange/rules/{ruleId}';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  _path = _path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -216,17 +216,17 @@ export async function deleteTaskmanagementWorktypeFlowsOncreateRule(client, work
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/oncreate/rules/{ruleId}';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
-  path = path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/oncreate/rules/{ruleId}';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  _path = _path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -243,17 +243,17 @@ export async function deleteTaskmanagementWorktypeStatus(client, worktypeId, sta
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/statuses/{statusId}';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
-  path = path.replace('{' + 'statusId' + '}', encodeURIComponent(String(statusId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/statuses/{statusId}';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  _path = _path.replace('{' + 'statusId' + '}', encodeURIComponent(String(statusId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -269,16 +269,16 @@ export async function getTaskmanagementWorkbin(client, workbinId, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workbins/{workbinId}';
-  path = path.replace('{' + 'workbinId' + '}', encodeURIComponent(String(workbinId)));
+  let _path = '/api/v2/taskmanagement/workbins/{workbinId}';
+  _path = _path.replace('{' + 'workbinId' + '}', encodeURIComponent(String(workbinId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -294,25 +294,25 @@ export async function getTaskmanagementWorkbinHistory(client, workbinId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, sortOrder, signal } = options || {};
-  let path = '/api/v2/taskmanagement/workbins/{workbinId}/history';
-  path = path.replace('{' + 'workbinId' + '}', encodeURIComponent(String(workbinId)));
+  let _path = '/api/v2/taskmanagement/workbins/{workbinId}/history';
+  _path = _path.replace('{' + 'workbinId' + '}', encodeURIComponent(String(workbinId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -329,17 +329,17 @@ export async function getTaskmanagementWorkbinVersion(client, workbinId, entityV
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workbins/{workbinId}/versions/{entityVersion}';
-  path = path.replace('{' + 'workbinId' + '}', encodeURIComponent(String(workbinId)));
-  path = path.replace('{' + 'entityVersion' + '}', encodeURIComponent(String(entityVersion)));
+  let _path = '/api/v2/taskmanagement/workbins/{workbinId}/versions/{entityVersion}';
+  _path = _path.replace('{' + 'workbinId' + '}', encodeURIComponent(String(workbinId)));
+  _path = _path.replace('{' + 'entityVersion' + '}', encodeURIComponent(String(entityVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -355,25 +355,25 @@ export async function getTaskmanagementWorkbinVersions(client, workbinId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, sortOrder, signal } = options || {};
-  let path = '/api/v2/taskmanagement/workbins/{workbinId}/versions';
-  path = path.replace('{' + 'workbinId' + '}', encodeURIComponent(String(workbinId)));
+  let _path = '/api/v2/taskmanagement/workbins/{workbinId}/versions';
+  _path = _path.replace('{' + 'workbinId' + '}', encodeURIComponent(String(workbinId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -389,21 +389,21 @@ export async function getTaskmanagementWorkitem(client, workitemId, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expands, signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/{workitemId}';
-  path = path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
+  let _path = '/api/v2/taskmanagement/workitems/{workitemId}';
+  _path = _path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expands)) {
     for (const item of expands) {
-      if (item !== undefined && item !== null) query.append('expands', String(item));
+      if (item !== undefined && item !== null) _query.append('expands', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -419,25 +419,25 @@ export async function getTaskmanagementWorkitemHistory(client, workitemId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, sortOrder, signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/{workitemId}/history';
-  path = path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
+  let _path = '/api/v2/taskmanagement/workitems/{workitemId}/history';
+  _path = _path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -454,29 +454,29 @@ export async function getTaskmanagementWorkitemUserWrapups(client, workitemId, u
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expands, after, pageSize, sortOrder, signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/{workitemId}/users/{userId}/wrapups';
-  path = path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/taskmanagement/workitems/{workitemId}/users/{userId}/wrapups';
+  _path = _path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expands !== undefined && expands !== null) {
-    query.set('expands', String(expands));
+    _query.set('expands', String(expands));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -493,17 +493,17 @@ export async function getTaskmanagementWorkitemVersion(client, workitemId, entit
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/{workitemId}/versions/{entityVersion}';
-  path = path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
-  path = path.replace('{' + 'entityVersion' + '}', encodeURIComponent(String(entityVersion)));
+  let _path = '/api/v2/taskmanagement/workitems/{workitemId}/versions/{entityVersion}';
+  _path = _path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
+  _path = _path.replace('{' + 'entityVersion' + '}', encodeURIComponent(String(entityVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -519,25 +519,25 @@ export async function getTaskmanagementWorkitemVersions(client, workitemId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, sortOrder, signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/{workitemId}/versions';
-  path = path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
+  let _path = '/api/v2/taskmanagement/workitems/{workitemId}/versions';
+  _path = _path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -553,28 +553,28 @@ export async function getTaskmanagementWorkitemWrapups(client, workitemId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expands, after, pageSize, sortOrder, signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/{workitemId}/wrapups';
-  path = path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
+  let _path = '/api/v2/taskmanagement/workitems/{workitemId}/wrapups';
+  _path = _path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expands !== undefined && expands !== null) {
-    query.set('expands', String(expands));
+    _query.set('expands', String(expands));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -590,16 +590,16 @@ export async function getTaskmanagementWorkitemsBulkAddJob(client, bulkJobId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/bulk/add/jobs/{bulkJobId}';
-  path = path.replace('{' + 'bulkJobId' + '}', encodeURIComponent(String(bulkJobId)));
+  let _path = '/api/v2/taskmanagement/workitems/bulk/add/jobs/{bulkJobId}';
+  _path = _path.replace('{' + 'bulkJobId' + '}', encodeURIComponent(String(bulkJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -615,16 +615,16 @@ export async function getTaskmanagementWorkitemsBulkAddJobResults(client, bulkJo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/bulk/add/jobs/{bulkJobId}/results';
-  path = path.replace('{' + 'bulkJobId' + '}', encodeURIComponent(String(bulkJobId)));
+  let _path = '/api/v2/taskmanagement/workitems/bulk/add/jobs/{bulkJobId}/results';
+  _path = _path.replace('{' + 'bulkJobId' + '}', encodeURIComponent(String(bulkJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -639,27 +639,27 @@ export async function getTaskmanagementWorkitemsBulkJobsUsersMe(client, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, sortOrder, action, signal } = options || {};
-  const path = '/api/v2/taskmanagement/workitems/bulk/jobs/users/me';
+  const _path = '/api/v2/taskmanagement/workitems/bulk/jobs/users/me';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (action !== undefined && action !== null) {
-    query.set('action', String(action));
+    _query.set('action', String(action));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -675,16 +675,16 @@ export async function getTaskmanagementWorkitemsBulkTerminateJob(client, bulkJob
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/bulk/terminate/jobs/{bulkJobId}';
-  path = path.replace('{' + 'bulkJobId' + '}', encodeURIComponent(String(bulkJobId)));
+  let _path = '/api/v2/taskmanagement/workitems/bulk/terminate/jobs/{bulkJobId}';
+  _path = _path.replace('{' + 'bulkJobId' + '}', encodeURIComponent(String(bulkJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -700,16 +700,16 @@ export async function getTaskmanagementWorkitemsBulkTerminateJobResults(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/bulk/terminate/jobs/{bulkJobId}/results';
-  path = path.replace('{' + 'bulkJobId' + '}', encodeURIComponent(String(bulkJobId)));
+  let _path = '/api/v2/taskmanagement/workitems/bulk/terminate/jobs/{bulkJobId}/results';
+  _path = _path.replace('{' + 'bulkJobId' + '}', encodeURIComponent(String(bulkJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -725,16 +725,16 @@ export async function getTaskmanagementWorkitemsQueryJob(client, jobId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/query/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/taskmanagement/workitems/query/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -750,16 +750,16 @@ export async function getTaskmanagementWorkitemsQueryJobResults(client, jobId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/query/jobs/{jobId}/results';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/taskmanagement/workitems/query/jobs/{jobId}/results';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -775,16 +775,16 @@ export async function getTaskmanagementWorkitemsSchema(client, schemaId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/schemas/{schemaId}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/taskmanagement/workitems/schemas/{schemaId}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -801,17 +801,17 @@ export async function getTaskmanagementWorkitemsSchemaVersion(client, schemaId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/schemas/{schemaId}/versions/{versionId}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
-  path = path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
+  let _path = '/api/v2/taskmanagement/workitems/schemas/{schemaId}/versions/{versionId}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  _path = _path.replace('{' + 'versionId' + '}', encodeURIComponent(String(versionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -827,16 +827,16 @@ export async function getTaskmanagementWorkitemsSchemaVersions(client, schemaId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/schemas/{schemaId}/versions';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/taskmanagement/workitems/schemas/{schemaId}/versions';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -851,15 +851,15 @@ export async function getTaskmanagementWorkitemsSchemas(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/taskmanagement/workitems/schemas';
+  const _path = '/api/v2/taskmanagement/workitems/schemas';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -875,16 +875,16 @@ export async function getTaskmanagementWorkitemsSchemasCoretype(client, coreType
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/schemas/coretypes/{coreTypeName}';
-  path = path.replace('{' + 'coreTypeName' + '}', encodeURIComponent(String(coreTypeName)));
+  let _path = '/api/v2/taskmanagement/workitems/schemas/coretypes/{coreTypeName}';
+  _path = _path.replace('{' + 'coreTypeName' + '}', encodeURIComponent(String(coreTypeName)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -899,15 +899,15 @@ export async function getTaskmanagementWorkitemsSchemasCoretypes(client, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/taskmanagement/workitems/schemas/coretypes';
+  const _path = '/api/v2/taskmanagement/workitems/schemas/coretypes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -922,15 +922,15 @@ export async function getTaskmanagementWorkitemsSchemasLimits(client, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/taskmanagement/workitems/schemas/limits';
+  const _path = '/api/v2/taskmanagement/workitems/schemas/limits';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -946,21 +946,21 @@ export async function getTaskmanagementWorktype(client, worktypeId, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expands, signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expands)) {
     for (const item of expands) {
-      if (item !== undefined && item !== null) query.append('expands', String(item));
+      if (item !== undefined && item !== null) _query.append('expands', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -977,17 +977,17 @@ export async function getTaskmanagementWorktypeFlowsDatebasedRule(client, workty
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/datebased/rules/{ruleId}';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
-  path = path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/datebased/rules/{ruleId}';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  _path = _path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1003,22 +1003,22 @@ export async function getTaskmanagementWorktypeFlowsDatebasedRules(client, workt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/datebased/rules';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/datebased/rules';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1035,17 +1035,17 @@ export async function getTaskmanagementWorktypeFlowsOnattributechangeRule(client
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/onattributechange/rules/{ruleId}';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
-  path = path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/onattributechange/rules/{ruleId}';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  _path = _path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1061,22 +1061,22 @@ export async function getTaskmanagementWorktypeFlowsOnattributechangeRules(clien
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/onattributechange/rules';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/onattributechange/rules';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1093,17 +1093,17 @@ export async function getTaskmanagementWorktypeFlowsOncreateRule(client, worktyp
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/oncreate/rules/{ruleId}';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
-  path = path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/oncreate/rules/{ruleId}';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  _path = _path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1119,22 +1119,22 @@ export async function getTaskmanagementWorktypeFlowsOncreateRules(client, workty
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/oncreate/rules';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/oncreate/rules';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1150,30 +1150,30 @@ export async function getTaskmanagementWorktypeHistory(client, worktypeId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, sortOrder, fields, signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/history';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/history';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
   if (Array.isArray(fields)) {
     for (const item of fields) {
-      if (item !== undefined && item !== null) query.append('fields', String(item));
+      if (item !== undefined && item !== null) _query.append('fields', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1190,17 +1190,17 @@ export async function getTaskmanagementWorktypeStatus(client, worktypeId, status
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/statuses/{statusId}';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
-  path = path.replace('{' + 'statusId' + '}', encodeURIComponent(String(statusId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/statuses/{statusId}';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  _path = _path.replace('{' + 'statusId' + '}', encodeURIComponent(String(statusId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1216,16 +1216,16 @@ export async function getTaskmanagementWorktypeStatuses(client, worktypeId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/statuses';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/statuses';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1242,17 +1242,17 @@ export async function getTaskmanagementWorktypeVersion(client, worktypeId, entit
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/versions/{entityVersion}';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
-  path = path.replace('{' + 'entityVersion' + '}', encodeURIComponent(String(entityVersion)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/versions/{entityVersion}';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  _path = _path.replace('{' + 'entityVersion' + '}', encodeURIComponent(String(entityVersion)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1268,25 +1268,25 @@ export async function getTaskmanagementWorktypeVersions(client, worktypeId, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, sortOrder, signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/versions';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/versions';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (sortOrder !== undefined && sortOrder !== null) {
-    query.set('sortOrder', String(sortOrder));
+    _query.set('sortOrder', String(sortOrder));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1303,16 +1303,16 @@ export async function patchTaskmanagementWorkbin(client, workbinId, body, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workbins/{workbinId}';
-  path = path.replace('{' + 'workbinId' + '}', encodeURIComponent(String(workbinId)));
+  let _path = '/api/v2/taskmanagement/workbins/{workbinId}';
+  _path = _path.replace('{' + 'workbinId' + '}', encodeURIComponent(String(workbinId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1330,16 +1330,16 @@ export async function patchTaskmanagementWorkitem(client, workitemId, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/{workitemId}';
-  path = path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
+  let _path = '/api/v2/taskmanagement/workitems/{workitemId}';
+  _path = _path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1357,16 +1357,16 @@ export async function patchTaskmanagementWorkitemAssignment(client, workitemId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/{workitemId}/assignment';
-  path = path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
+  let _path = '/api/v2/taskmanagement/workitems/{workitemId}/assignment';
+  _path = _path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1385,17 +1385,17 @@ export async function patchTaskmanagementWorkitemUserWrapups(client, workitemId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/{workitemId}/users/{userId}/wrapups';
-  path = path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/taskmanagement/workitems/{workitemId}/users/{userId}/wrapups';
+  _path = _path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1413,16 +1413,16 @@ export async function patchTaskmanagementWorkitemUsersMeWrapups(client, workitem
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/{workitemId}/users/me/wrapups';
-  path = path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
+  let _path = '/api/v2/taskmanagement/workitems/{workitemId}/users/me/wrapups';
+  _path = _path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1440,16 +1440,16 @@ export async function patchTaskmanagementWorkitemsBulkAddJob(client, bulkJobId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/bulk/add/jobs/{bulkJobId}';
-  path = path.replace('{' + 'bulkJobId' + '}', encodeURIComponent(String(bulkJobId)));
+  let _path = '/api/v2/taskmanagement/workitems/bulk/add/jobs/{bulkJobId}';
+  _path = _path.replace('{' + 'bulkJobId' + '}', encodeURIComponent(String(bulkJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1467,16 +1467,16 @@ export async function patchTaskmanagementWorkitemsBulkTerminateJob(client, bulkJ
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/bulk/terminate/jobs/{bulkJobId}';
-  path = path.replace('{' + 'bulkJobId' + '}', encodeURIComponent(String(bulkJobId)));
+  let _path = '/api/v2/taskmanagement/workitems/bulk/terminate/jobs/{bulkJobId}';
+  _path = _path.replace('{' + 'bulkJobId' + '}', encodeURIComponent(String(bulkJobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1494,16 +1494,16 @@ export async function patchTaskmanagementWorktype(client, worktypeId, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1522,17 +1522,17 @@ export async function patchTaskmanagementWorktypeFlowsDatebasedRule(client, work
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/datebased/rules/{ruleId}';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
-  path = path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/datebased/rules/{ruleId}';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  _path = _path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1551,17 +1551,17 @@ export async function patchTaskmanagementWorktypeFlowsOnattributechangeRule(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/onattributechange/rules/{ruleId}';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
-  path = path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/onattributechange/rules/{ruleId}';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  _path = _path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1580,17 +1580,17 @@ export async function patchTaskmanagementWorktypeFlowsOncreateRule(client, workt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/oncreate/rules/{ruleId}';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
-  path = path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/oncreate/rules/{ruleId}';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  _path = _path.replace('{' + 'ruleId' + '}', encodeURIComponent(String(ruleId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1609,17 +1609,17 @@ export async function patchTaskmanagementWorktypeStatus(client, worktypeId, stat
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/statuses/{statusId}';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
-  path = path.replace('{' + 'statusId' + '}', encodeURIComponent(String(statusId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/statuses/{statusId}';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  _path = _path.replace('{' + 'statusId' + '}', encodeURIComponent(String(statusId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1636,15 +1636,15 @@ export async function postTaskmanagementWorkbins(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/taskmanagement/workbins';
+  const _path = '/api/v2/taskmanagement/workbins';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1661,15 +1661,15 @@ export async function postTaskmanagementWorkbinsQuery(client, body, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/taskmanagement/workbins/query';
+  const _path = '/api/v2/taskmanagement/workbins/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1686,16 +1686,16 @@ export async function postTaskmanagementWorkitemAcdCancel(client, workitemId, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/{workitemId}/acd/cancel';
-  path = path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
+  let _path = '/api/v2/taskmanagement/workitems/{workitemId}/acd/cancel';
+  _path = _path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1711,16 +1711,16 @@ export async function postTaskmanagementWorkitemDisconnect(client, workitemId, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/{workitemId}/disconnect';
-  path = path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
+  let _path = '/api/v2/taskmanagement/workitems/{workitemId}/disconnect';
+  _path = _path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -1737,16 +1737,16 @@ export async function postTaskmanagementWorkitemTerminate(client, workitemId, bo
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/{workitemId}/terminate';
-  path = path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
+  let _path = '/api/v2/taskmanagement/workitems/{workitemId}/terminate';
+  _path = _path.replace('{' + 'workitemId' + '}', encodeURIComponent(String(workitemId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1763,15 +1763,15 @@ export async function postTaskmanagementWorkitems(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/taskmanagement/workitems';
+  const _path = '/api/v2/taskmanagement/workitems';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1788,15 +1788,15 @@ export async function postTaskmanagementWorkitemsBulkAddJobs(client, body, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/taskmanagement/workitems/bulk/add/jobs';
+  const _path = '/api/v2/taskmanagement/workitems/bulk/add/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1813,15 +1813,15 @@ export async function postTaskmanagementWorkitemsBulkTerminateJobs(client, body,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/taskmanagement/workitems/bulk/terminate/jobs';
+  const _path = '/api/v2/taskmanagement/workitems/bulk/terminate/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1840,15 +1840,15 @@ export async function postTaskmanagementWorkitemsQuery(client, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/taskmanagement/workitems/query';
+  const _path = '/api/v2/taskmanagement/workitems/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1865,15 +1865,15 @@ export async function postTaskmanagementWorkitemsQueryJobs(client, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/taskmanagement/workitems/query/jobs';
+  const _path = '/api/v2/taskmanagement/workitems/query/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1890,15 +1890,15 @@ export async function postTaskmanagementWorkitemsSchemas(client, body, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/taskmanagement/workitems/schemas';
+  const _path = '/api/v2/taskmanagement/workitems/schemas';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1916,16 +1916,16 @@ export async function postTaskmanagementWorktypeFlowsDatebasedRules(client, work
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/datebased/rules';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/datebased/rules';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1943,16 +1943,16 @@ export async function postTaskmanagementWorktypeFlowsOnattributechangeRules(clie
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/onattributechange/rules';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/onattributechange/rules';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1970,16 +1970,16 @@ export async function postTaskmanagementWorktypeFlowsOncreateRules(client, workt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/oncreate/rules';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/flows/oncreate/rules';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -1997,16 +1997,16 @@ export async function postTaskmanagementWorktypeStatuses(client, worktypeId, bod
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/worktypes/{worktypeId}/statuses';
-  path = path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
+  let _path = '/api/v2/taskmanagement/worktypes/{worktypeId}/statuses';
+  _path = _path.replace('{' + 'worktypeId' + '}', encodeURIComponent(String(worktypeId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2023,15 +2023,15 @@ export async function postTaskmanagementWorktypes(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/taskmanagement/worktypes';
+  const _path = '/api/v2/taskmanagement/worktypes';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2050,15 +2050,15 @@ export async function postTaskmanagementWorktypesQuery(client, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/taskmanagement/worktypes/query';
+  const _path = '/api/v2/taskmanagement/worktypes/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -2076,16 +2076,16 @@ export async function putTaskmanagementWorkitemsSchema(client, schemaId, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/taskmanagement/workitems/schemas/{schemaId}';
-  path = path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
+  let _path = '/api/v2/taskmanagement/workitems/schemas/{schemaId}';
+  _path = _path.replace('{' + 'schemaId' + '}', encodeURIComponent(String(schemaId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

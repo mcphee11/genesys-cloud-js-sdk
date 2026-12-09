@@ -11,16 +11,16 @@ export async function deleteStationAssociateduser(client, stationId, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/stations/{stationId}/associateduser';
-  path = path.replace('{' + 'stationId' + '}', encodeURIComponent(String(stationId)));
+  let _path = '/api/v2/stations/{stationId}/associateduser';
+  _path = _path.replace('{' + 'stationId' + '}', encodeURIComponent(String(stationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -36,16 +36,16 @@ export async function getStation(client, stationId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/stations/{stationId}';
-  path = path.replace('{' + 'stationId' + '}', encodeURIComponent(String(stationId)));
+  let _path = '/api/v2/stations/{stationId}';
+  _path = _path.replace('{' + 'stationId' + '}', encodeURIComponent(String(stationId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -60,39 +60,39 @@ export async function getStations(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, sortBy, name, userSelectable, webRtcUserId, id, lineAppearanceId, signal } = options || {};
-  const path = '/api/v2/stations';
+  const _path = '/api/v2/stations';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (sortBy !== undefined && sortBy !== null) {
-    query.set('sortBy', String(sortBy));
+    _query.set('sortBy', String(sortBy));
   }
   if (name !== undefined && name !== null) {
-    query.set('name', String(name));
+    _query.set('name', String(name));
   }
   if (userSelectable !== undefined && userSelectable !== null) {
-    query.set('userSelectable', String(userSelectable));
+    _query.set('userSelectable', String(userSelectable));
   }
   if (webRtcUserId !== undefined && webRtcUserId !== null) {
-    query.set('webRtcUserId', String(webRtcUserId));
+    _query.set('webRtcUserId', String(webRtcUserId));
   }
   if (id !== undefined && id !== null) {
-    query.set('id', String(id));
+    _query.set('id', String(id));
   }
   if (lineAppearanceId !== undefined && lineAppearanceId !== null) {
-    query.set('lineAppearanceId', String(lineAppearanceId));
+    _query.set('lineAppearanceId', String(lineAppearanceId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }

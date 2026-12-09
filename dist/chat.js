@@ -12,17 +12,17 @@ export async function deleteChatsRoomMessage(client, roomJid, messageId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/rooms/{roomJid}/messages/{messageId}';
-  path = path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
-  path = path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
+  let _path = '/api/v2/chats/rooms/{roomJid}/messages/{messageId}';
+  _path = _path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
+  _path = _path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -39,17 +39,17 @@ export async function deleteChatsRoomMessagesPin(client, roomJid, pinnedMessageI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/rooms/{roomJid}/messages/pins/{pinnedMessageId}';
-  path = path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
-  path = path.replace('{' + 'pinnedMessageId' + '}', encodeURIComponent(String(pinnedMessageId)));
+  let _path = '/api/v2/chats/rooms/{roomJid}/messages/pins/{pinnedMessageId}';
+  _path = _path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
+  _path = _path.replace('{' + 'pinnedMessageId' + '}', encodeURIComponent(String(pinnedMessageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -66,17 +66,17 @@ export async function deleteChatsRoomParticipant(client, roomJid, userId, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/rooms/{roomJid}/participants/{userId}';
-  path = path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/chats/rooms/{roomJid}/participants/{userId}';
+  _path = _path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -93,17 +93,17 @@ export async function deleteChatsUserMessage(client, userId, messageId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/users/{userId}/messages/{messageId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
-  path = path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
+  let _path = '/api/v2/chats/users/{userId}/messages/{messageId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  _path = _path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -120,17 +120,17 @@ export async function deleteChatsUserMessagesPin(client, userId, pinnedMessageId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/users/{userId}/messages/pins/{pinnedMessageId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
-  path = path.replace('{' + 'pinnedMessageId' + '}', encodeURIComponent(String(pinnedMessageId)));
+  let _path = '/api/v2/chats/users/{userId}/messages/pins/{pinnedMessageId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  _path = _path.replace('{' + 'pinnedMessageId' + '}', encodeURIComponent(String(pinnedMessageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -145,15 +145,15 @@ export async function deleteChatsUsersMeSettings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/chats/users/me/settings';
+  const _path = '/api/v2/chats/users/me/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -169,16 +169,16 @@ export async function getChatsMessage(client, messageId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/messages/{messageId}';
-  path = path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
+  let _path = '/api/v2/chats/messages/{messageId}';
+  _path = _path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -194,16 +194,16 @@ export async function getChatsRoom(client, roomJid, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/rooms/{roomJid}';
-  path = path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
+  let _path = '/api/v2/chats/rooms/{roomJid}';
+  _path = _path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -220,17 +220,17 @@ export async function getChatsRoomMessage(client, roomJid, messageIds, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/rooms/{roomJid}/messages/{messageIds}';
-  path = path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
-  path = path.replace('{' + 'messageIds' + '}', encodeURIComponent(String(messageIds)));
+  let _path = '/api/v2/chats/rooms/{roomJid}/messages/{messageIds}';
+  _path = _path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
+  _path = _path.replace('{' + 'messageIds' + '}', encodeURIComponent(String(messageIds)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -246,28 +246,28 @@ export async function getChatsRoomMessages(client, roomJid, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { limit, before, after, excludeMetadata, signal } = options || {};
-  let path = '/api/v2/chats/rooms/{roomJid}/messages';
-  path = path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
+  let _path = '/api/v2/chats/rooms/{roomJid}/messages';
+  _path = _path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (limit !== undefined && limit !== null) {
-    query.set('limit', String(limit));
+    _query.set('limit', String(limit));
   }
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (excludeMetadata !== undefined && excludeMetadata !== null) {
-    query.set('excludeMetadata', String(excludeMetadata));
+    _query.set('excludeMetadata', String(excludeMetadata));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -284,17 +284,17 @@ export async function getChatsRoomParticipant(client, roomJid, participantJid, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/rooms/{roomJid}/participants/{participantJid}';
-  path = path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
-  path = path.replace('{' + 'participantJid' + '}', encodeURIComponent(String(participantJid)));
+  let _path = '/api/v2/chats/rooms/{roomJid}/participants/{participantJid}';
+  _path = _path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
+  _path = _path.replace('{' + 'participantJid' + '}', encodeURIComponent(String(participantJid)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -310,19 +310,19 @@ export async function getChatsRoomParticipants(client, roomJid, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { notify, signal } = options || {};
-  let path = '/api/v2/chats/rooms/{roomJid}/participants';
-  path = path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
+  let _path = '/api/v2/chats/rooms/{roomJid}/participants';
+  _path = _path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (notify !== undefined && notify !== null) {
-    query.set('notify', String(notify));
+    _query.set('notify', String(notify));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -337,15 +337,15 @@ export async function getChatsSettings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/chats/settings';
+  const _path = '/api/v2/chats/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -361,28 +361,28 @@ export async function getChatsThreadMessages(client, threadId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { limit, before, after, excludeMetadata, signal } = options || {};
-  let path = '/api/v2/chats/threads/{threadId}/messages';
-  path = path.replace('{' + 'threadId' + '}', encodeURIComponent(String(threadId)));
+  let _path = '/api/v2/chats/threads/{threadId}/messages';
+  _path = _path.replace('{' + 'threadId' + '}', encodeURIComponent(String(threadId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (limit !== undefined && limit !== null) {
-    query.set('limit', String(limit));
+    _query.set('limit', String(limit));
   }
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (excludeMetadata !== undefined && excludeMetadata !== null) {
-    query.set('excludeMetadata', String(excludeMetadata));
+    _query.set('excludeMetadata', String(excludeMetadata));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -398,16 +398,16 @@ export async function getChatsUser(client, userId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/users/{userId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/chats/users/{userId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -424,17 +424,17 @@ export async function getChatsUserMessage(client, userId, messageIds, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/users/{userId}/messages/{messageIds}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
-  path = path.replace('{' + 'messageIds' + '}', encodeURIComponent(String(messageIds)));
+  let _path = '/api/v2/chats/users/{userId}/messages/{messageIds}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  _path = _path.replace('{' + 'messageIds' + '}', encodeURIComponent(String(messageIds)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -450,28 +450,28 @@ export async function getChatsUserMessages(client, userId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { limit, before, after, excludeMetadata, signal } = options || {};
-  let path = '/api/v2/chats/users/{userId}/messages';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/chats/users/{userId}/messages';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (limit !== undefined && limit !== null) {
-    query.set('limit', String(limit));
+    _query.set('limit', String(limit));
   }
   if (before !== undefined && before !== null) {
-    query.set('before', String(before));
+    _query.set('before', String(before));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (excludeMetadata !== undefined && excludeMetadata !== null) {
-    query.set('excludeMetadata', String(excludeMetadata));
+    _query.set('excludeMetadata', String(excludeMetadata));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -487,16 +487,16 @@ export async function getChatsUserSettings(client, userId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/users/{userId}/settings';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/chats/users/{userId}/settings';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -511,15 +511,15 @@ export async function getChatsUsersMeSettings(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/chats/users/me/settings';
+  const _path = '/api/v2/chats/users/me/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -536,16 +536,16 @@ export async function patchChatsRoom(client, roomJid, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/rooms/{roomJid}';
-  path = path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
+  let _path = '/api/v2/chats/rooms/{roomJid}';
+  _path = _path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -564,17 +564,17 @@ export async function patchChatsRoomMessage(client, roomJid, messageId, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/rooms/{roomJid}/messages/{messageId}';
-  path = path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
-  path = path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
+  let _path = '/api/v2/chats/rooms/{roomJid}/messages/{messageId}';
+  _path = _path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
+  _path = _path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -591,15 +591,15 @@ export async function patchChatsSettings(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/chats/settings';
+  const _path = '/api/v2/chats/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -618,17 +618,17 @@ export async function patchChatsUserMessage(client, userId, messageId, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/users/{userId}/messages/{messageId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
-  path = path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
+  let _path = '/api/v2/chats/users/{userId}/messages/{messageId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  _path = _path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -646,16 +646,16 @@ export async function patchChatsUserSettings(client, userId, body, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/users/{userId}/settings';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/chats/users/{userId}/settings';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -672,15 +672,15 @@ export async function patchChatsUsersMeSettings(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/chats/users/me/settings';
+  const _path = '/api/v2/chats/users/me/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -698,16 +698,16 @@ export async function postChatsRoomMessages(client, roomJid, body, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/rooms/{roomJid}/messages';
-  path = path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
+  let _path = '/api/v2/chats/rooms/{roomJid}/messages';
+  _path = _path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -725,16 +725,16 @@ export async function postChatsRoomMessagesPins(client, roomJid, body, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/rooms/{roomJid}/messages/pins';
-  path = path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
+  let _path = '/api/v2/chats/rooms/{roomJid}/messages/pins';
+  _path = _path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -752,17 +752,17 @@ export async function postChatsRoomParticipant(client, roomJid, userId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/rooms/{roomJid}/participants/{userId}';
-  path = path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/chats/rooms/{roomJid}/participants/{userId}';
+  _path = _path.replace('{' + 'roomJid' + '}', encodeURIComponent(String(roomJid)));
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -778,15 +778,15 @@ export async function postChatsRooms(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/chats/rooms';
+  const _path = '/api/v2/chats/rooms';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -804,16 +804,16 @@ export async function postChatsUserMessages(client, userId, body, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/users/{userId}/messages';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/chats/users/{userId}/messages';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -831,16 +831,16 @@ export async function postChatsUserMessagesPins(client, userId, body, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/users/{userId}/messages/pins';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/chats/users/{userId}/messages/pins';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -857,15 +857,15 @@ export async function postChatsUsersMeSettings(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/chats/users/me/settings';
+  const _path = '/api/v2/chats/users/me/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -883,16 +883,16 @@ export async function putChatsMessageReactions(client, messageId, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/chats/messages/{messageId}/reactions';
-  path = path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
+  let _path = '/api/v2/chats/messages/{messageId}/reactions';
+  _path = _path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -909,15 +909,15 @@ export async function putChatsSettings(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/chats/settings';
+  const _path = '/api/v2/chats/settings';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

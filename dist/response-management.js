@@ -13,16 +13,16 @@ export async function deleteResponsemanagementLibrary(client, libraryId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/responsemanagement/libraries/{libraryId}';
-  path = path.replace('{' + 'libraryId' + '}', encodeURIComponent(String(libraryId)));
+  let _path = '/api/v2/responsemanagement/libraries/{libraryId}';
+  _path = _path.replace('{' + 'libraryId' + '}', encodeURIComponent(String(libraryId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -40,16 +40,16 @@ export async function deleteResponsemanagementResponse(client, responseId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/responsemanagement/responses/{responseId}';
-  path = path.replace('{' + 'responseId' + '}', encodeURIComponent(String(responseId)));
+  let _path = '/api/v2/responsemanagement/responses/{responseId}';
+  _path = _path.replace('{' + 'responseId' + '}', encodeURIComponent(String(responseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -65,16 +65,16 @@ export async function deleteResponsemanagementResponseasset(client, responseAsse
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/responsemanagement/responseassets/{responseAssetId}';
-  path = path.replace('{' + 'responseAssetId' + '}', encodeURIComponent(String(responseAssetId)));
+  let _path = '/api/v2/responsemanagement/responseassets/{responseAssetId}';
+  _path = _path.replace('{' + 'responseAssetId' + '}', encodeURIComponent(String(responseAssetId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -89,27 +89,27 @@ export async function getResponsemanagementLibraries(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, messagingTemplateFilter, libraryPrefix, signal } = options || {};
-  const path = '/api/v2/responsemanagement/libraries';
+  const _path = '/api/v2/responsemanagement/libraries';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (messagingTemplateFilter !== undefined && messagingTemplateFilter !== null) {
-    query.set('messagingTemplateFilter', String(messagingTemplateFilter));
+    _query.set('messagingTemplateFilter', String(messagingTemplateFilter));
   }
   if (libraryPrefix !== undefined && libraryPrefix !== null) {
-    query.set('libraryPrefix', String(libraryPrefix));
+    _query.set('libraryPrefix', String(libraryPrefix));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -149,16 +149,16 @@ export async function getResponsemanagementLibrariesDivisionview(client, library
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/responsemanagement/libraries/divisionviews/{libraryId}';
-  path = path.replace('{' + 'libraryId' + '}', encodeURIComponent(String(libraryId)));
+  let _path = '/api/v2/responsemanagement/libraries/divisionviews/{libraryId}';
+  _path = _path.replace('{' + 'libraryId' + '}', encodeURIComponent(String(libraryId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -173,27 +173,27 @@ export async function getResponsemanagementLibrariesDivisionviews(client, option
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, messagingTemplateFilter, libraryPrefix, signal } = options || {};
-  const path = '/api/v2/responsemanagement/libraries/divisionviews';
+  const _path = '/api/v2/responsemanagement/libraries/divisionviews';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (messagingTemplateFilter !== undefined && messagingTemplateFilter !== null) {
-    query.set('messagingTemplateFilter', String(messagingTemplateFilter));
+    _query.set('messagingTemplateFilter', String(messagingTemplateFilter));
   }
   if (libraryPrefix !== undefined && libraryPrefix !== null) {
-    query.set('libraryPrefix', String(libraryPrefix));
+    _query.set('libraryPrefix', String(libraryPrefix));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -233,16 +233,16 @@ export async function getResponsemanagementLibrary(client, libraryId, options = 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/responsemanagement/libraries/{libraryId}';
-  path = path.replace('{' + 'libraryId' + '}', encodeURIComponent(String(libraryId)));
+  let _path = '/api/v2/responsemanagement/libraries/{libraryId}';
+  _path = _path.replace('{' + 'libraryId' + '}', encodeURIComponent(String(libraryId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -258,19 +258,19 @@ export async function getResponsemanagementResponse(client, responseId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/responsemanagement/responses/{responseId}';
-  path = path.replace('{' + 'responseId' + '}', encodeURIComponent(String(responseId)));
+  let _path = '/api/v2/responsemanagement/responses/{responseId}';
+  _path = _path.replace('{' + 'responseId' + '}', encodeURIComponent(String(responseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -286,16 +286,16 @@ export async function getResponsemanagementResponseasset(client, responseAssetId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/responsemanagement/responseassets/{responseAssetId}';
-  path = path.replace('{' + 'responseAssetId' + '}', encodeURIComponent(String(responseAssetId)));
+  let _path = '/api/v2/responsemanagement/responseassets/{responseAssetId}';
+  _path = _path.replace('{' + 'responseAssetId' + '}', encodeURIComponent(String(responseAssetId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -311,16 +311,16 @@ export async function getResponsemanagementResponseassetsStatusStatusId(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/responsemanagement/responseassets/status/{statusId}';
-  path = path.replace('{' + 'statusId' + '}', encodeURIComponent(String(statusId)));
+  let _path = '/api/v2/responsemanagement/responseassets/status/{statusId}';
+  _path = _path.replace('{' + 'statusId' + '}', encodeURIComponent(String(statusId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -336,27 +336,27 @@ export async function getResponsemanagementResponses(client, libraryId, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, expand, signal } = options || {};
-  const path = '/api/v2/responsemanagement/responses';
+  const _path = '/api/v2/responsemanagement/responses';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (libraryId !== undefined && libraryId !== null) {
-    query.set('libraryId', String(libraryId));
+    _query.set('libraryId', String(libraryId));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -397,16 +397,16 @@ export async function getResponsemanagementResponsesDivisionview(client, respons
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/responsemanagement/responses/divisionviews/{responseId}';
-  path = path.replace('{' + 'responseId' + '}', encodeURIComponent(String(responseId)));
+  let _path = '/api/v2/responsemanagement/responses/divisionviews/{responseId}';
+  _path = _path.replace('{' + 'responseId' + '}', encodeURIComponent(String(responseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -422,15 +422,15 @@ export async function postResponsemanagementLibraries(client, body, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/responsemanagement/libraries';
+  const _path = '/api/v2/responsemanagement/libraries';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -447,15 +447,15 @@ export async function postResponsemanagementLibrariesBulk(client, body, options 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/responsemanagement/libraries/bulk';
+  const _path = '/api/v2/responsemanagement/libraries/bulk';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -472,21 +472,21 @@ export async function postResponsemanagementLibrariesDivisionviewsQuery(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  const path = '/api/v2/responsemanagement/libraries/divisionviews/query';
+  const _path = '/api/v2/responsemanagement/libraries/divisionviews/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -503,21 +503,21 @@ export async function postResponsemanagementLibrariesQuery(client, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageNumber, pageSize, signal } = options || {};
-  const path = '/api/v2/responsemanagement/libraries/query';
+  const _path = '/api/v2/responsemanagement/libraries/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -534,15 +534,15 @@ export async function postResponsemanagementResponseassetsBulk(client, body, opt
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/responsemanagement/responseassets/bulk';
+  const _path = '/api/v2/responsemanagement/responseassets/bulk';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -559,20 +559,20 @@ export async function postResponsemanagementResponseassetsSearch(client, body, o
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/responsemanagement/responseassets/search';
+  const _path = '/api/v2/responsemanagement/responseassets/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -589,15 +589,15 @@ export async function postResponsemanagementResponseassetsUploads(client, body, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/responsemanagement/responseassets/uploads';
+  const _path = '/api/v2/responsemanagement/responseassets/uploads';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -614,18 +614,18 @@ export async function postResponsemanagementResponses(client, body, options = {}
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/responsemanagement/responses';
+  const _path = '/api/v2/responsemanagement/responses';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -642,15 +642,15 @@ export async function postResponsemanagementResponsesDivisionviewsQuery(client, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/responsemanagement/responses/divisionviews/query';
+  const _path = '/api/v2/responsemanagement/responses/divisionviews/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -667,15 +667,15 @@ export async function postResponsemanagementResponsesQuery(client, body, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/responsemanagement/responses/query';
+  const _path = '/api/v2/responsemanagement/responses/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -695,16 +695,16 @@ export async function putResponsemanagementLibrary(client, libraryId, body, opti
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/responsemanagement/libraries/{libraryId}';
-  path = path.replace('{' + 'libraryId' + '}', encodeURIComponent(String(libraryId)));
+  let _path = '/api/v2/responsemanagement/libraries/{libraryId}';
+  _path = _path.replace('{' + 'libraryId' + '}', encodeURIComponent(String(libraryId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -724,19 +724,19 @@ export async function putResponsemanagementResponse(client, responseId, body, op
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/responsemanagement/responses/{responseId}';
-  path = path.replace('{' + 'responseId' + '}', encodeURIComponent(String(responseId)));
+  let _path = '/api/v2/responsemanagement/responses/{responseId}';
+  _path = _path.replace('{' + 'responseId' + '}', encodeURIComponent(String(responseId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (expand !== undefined && expand !== null) {
-    query.set('expand', String(expand));
+    _query.set('expand', String(expand));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -754,16 +754,16 @@ export async function putResponsemanagementResponseasset(client, responseAssetId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/responsemanagement/responseassets/{responseAssetId}';
-  path = path.replace('{' + 'responseAssetId' + '}', encodeURIComponent(String(responseAssetId)));
+  let _path = '/api/v2/responsemanagement/responseassets/{responseAssetId}';
+  _path = _path.replace('{' + 'responseAssetId' + '}', encodeURIComponent(String(responseAssetId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

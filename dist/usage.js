@@ -11,22 +11,22 @@ export async function getUsageAggregatesQueryJob(client, jobId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, after, signal } = options || {};
-  let path = '/api/v2/usage/aggregates/query/jobs/{jobId}';
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/usage/aggregates/query/jobs/{jobId}';
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -43,23 +43,23 @@ export async function getUsageClientClientIdAggregatesQueryJob(client, clientId,
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, after, signal } = options || {};
-  let path = '/api/v2/usage/client/{clientId}/aggregates/query/jobs/{jobId}';
-  path = path.replace('{' + 'clientId' + '}', encodeURIComponent(String(clientId)));
-  path = path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
+  let _path = '/api/v2/usage/client/{clientId}/aggregates/query/jobs/{jobId}';
+  _path = _path.replace('{' + 'clientId' + '}', encodeURIComponent(String(clientId)));
+  _path = _path.replace('{' + 'jobId' + '}', encodeURIComponent(String(jobId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -78,16 +78,16 @@ export async function getUsageQueryExecutionIdResults(client, executionId, optio
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/usage/query/{executionId}/results';
-  path = path.replace('{' + 'executionId' + '}', encodeURIComponent(String(executionId)));
+  let _path = '/api/v2/usage/query/{executionId}/results';
+  _path = _path.replace('{' + 'executionId' + '}', encodeURIComponent(String(executionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -106,22 +106,22 @@ export async function getUsageSimplesearchExecutionIdResults(client, executionId
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { after, pageSize, signal } = options || {};
-  let path = '/api/v2/usage/simplesearch/{executionId}/results';
-  path = path.replace('{' + 'executionId' + '}', encodeURIComponent(String(executionId)));
+  let _path = '/api/v2/usage/simplesearch/{executionId}/results';
+  _path = _path.replace('{' + 'executionId' + '}', encodeURIComponent(String(executionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (after !== undefined && after !== null) {
-    query.set('after', String(after));
+    _query.set('after', String(after));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -139,15 +139,15 @@ export async function postUsageAggregatesQueryJobs(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/usage/aggregates/query/jobs';
+  const _path = '/api/v2/usage/aggregates/query/jobs';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -167,16 +167,16 @@ export async function postUsageClientClientIdAggregatesQueryJobs(client, clientI
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/usage/client/{clientId}/aggregates/query/jobs';
-  path = path.replace('{' + 'clientId' + '}', encodeURIComponent(String(clientId)));
+  let _path = '/api/v2/usage/client/{clientId}/aggregates/query/jobs';
+  _path = _path.replace('{' + 'clientId' + '}', encodeURIComponent(String(clientId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -196,15 +196,15 @@ export async function postUsageQuery(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/usage/query';
+  const _path = '/api/v2/usage/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -224,15 +224,15 @@ export async function postUsageSimplesearch(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/usage/simplesearch';
+  const _path = '/api/v2/usage/simplesearch';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

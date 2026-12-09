@@ -10,15 +10,15 @@ export async function getAuditsQueryRealtimeServicemapping(client, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/audits/query/realtime/servicemapping';
+  const _path = '/api/v2/audits/query/realtime/servicemapping';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -33,15 +33,15 @@ export async function getAuditsQueryServicemapping(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/audits/query/servicemapping';
+  const _path = '/api/v2/audits/query/servicemapping';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -57,16 +57,16 @@ export async function getAuditsQueryTransactionId(client, transactionId, options
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/audits/query/{transactionId}';
-  path = path.replace('{' + 'transactionId' + '}', encodeURIComponent(String(transactionId)));
+  let _path = '/api/v2/audits/query/{transactionId}';
+  _path = _path.replace('{' + 'transactionId' + '}', encodeURIComponent(String(transactionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -82,30 +82,30 @@ export async function getAuditsQueryTransactionIdResults(client, transactionId, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { cursor, pageSize, expand, allowRedirect, signal } = options || {};
-  let path = '/api/v2/audits/query/{transactionId}/results';
-  path = path.replace('{' + 'transactionId' + '}', encodeURIComponent(String(transactionId)));
+  let _path = '/api/v2/audits/query/{transactionId}/results';
+  _path = _path.replace('{' + 'transactionId' + '}', encodeURIComponent(String(transactionId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (cursor !== undefined && cursor !== null) {
-    query.set('cursor', String(cursor));
+    _query.set('cursor', String(cursor));
   }
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (allowRedirect !== undefined && allowRedirect !== null) {
-    query.set('allowRedirect', String(allowRedirect));
+    _query.set('allowRedirect', String(allowRedirect));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -123,15 +123,15 @@ export async function postAuditsQuery(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/audits/query';
+  const _path = '/api/v2/audits/query';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -150,20 +150,20 @@ export async function postAuditsQueryRealtime(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/audits/query/realtime';
+  const _path = '/api/v2/audits/query/realtime';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -180,20 +180,20 @@ export async function postAuditsQueryRealtimeRelated(client, body, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/audits/query/realtime/related';
+  const _path = '/api/v2/audits/query/realtime/related';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

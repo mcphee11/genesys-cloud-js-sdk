@@ -13,16 +13,16 @@ export async function deleteVoicemailMessage(client, messageId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/voicemail/messages/{messageId}';
-  path = path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
+  let _path = '/api/v2/voicemail/messages/{messageId}';
+  _path = _path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -37,15 +37,15 @@ export async function deleteVoicemailMessages(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/voicemail/messages';
+  const _path = '/api/v2/voicemail/messages';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('DELETE', path, {
-    query,
-    headers,
+  return client.request('DELETE', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -61,16 +61,16 @@ export async function getVoicemailGroupMailbox(client, groupId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/voicemail/groups/{groupId}/mailbox';
-  path = path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
+  let _path = '/api/v2/voicemail/groups/{groupId}/mailbox';
+  _path = _path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -86,22 +86,22 @@ export async function getVoicemailGroupMessages(client, groupId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  let path = '/api/v2/voicemail/groups/{groupId}/messages';
-  path = path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
+  let _path = '/api/v2/voicemail/groups/{groupId}/messages';
+  _path = _path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -142,16 +142,16 @@ export async function getVoicemailGroupPolicy(client, groupId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/voicemail/groups/{groupId}/policy';
-  path = path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
+  let _path = '/api/v2/voicemail/groups/{groupId}/policy';
+  _path = _path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -166,15 +166,15 @@ export async function getVoicemailMailbox(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/voicemail/mailbox';
+  const _path = '/api/v2/voicemail/mailbox';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -189,15 +189,15 @@ export async function getVoicemailMeMailbox(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/voicemail/me/mailbox';
+  const _path = '/api/v2/voicemail/me/mailbox';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -212,21 +212,21 @@ export async function getVoicemailMeMessages(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  const path = '/api/v2/voicemail/me/messages';
+  const _path = '/api/v2/voicemail/me/messages';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -265,15 +265,15 @@ export async function getVoicemailMePolicy(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/voicemail/me/policy';
+  const _path = '/api/v2/voicemail/me/policy';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -289,21 +289,21 @@ export async function getVoicemailMessage(client, messageId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  let path = '/api/v2/voicemail/messages/{messageId}';
-  path = path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
+  let _path = '/api/v2/voicemail/messages/{messageId}';
+  _path = _path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -321,19 +321,19 @@ export async function getVoicemailMessageMedia(client, messageId, options = {}) 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { formatId, signal } = options || {};
-  let path = '/api/v2/voicemail/messages/{messageId}/media';
-  path = path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
+  let _path = '/api/v2/voicemail/messages/{messageId}/media';
+  _path = _path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (formatId !== undefined && formatId !== null) {
-    query.set('formatId', String(formatId));
+    _query.set('formatId', String(formatId));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -348,23 +348,23 @@ export async function getVoicemailMessages(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { ids, expand, signal } = options || {};
-  const path = '/api/v2/voicemail/messages';
+  const _path = '/api/v2/voicemail/messages';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (ids !== undefined && ids !== null) {
-    query.set('ids', String(ids));
+    _query.set('ids', String(ids));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -379,15 +379,15 @@ export async function getVoicemailPolicy(client, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/voicemail/policy';
+  const _path = '/api/v2/voicemail/policy';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -403,22 +403,22 @@ export async function getVoicemailQueueMessages(client, queueId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  let path = '/api/v2/voicemail/queues/{queueId}/messages';
-  path = path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
+  let _path = '/api/v2/voicemail/queues/{queueId}/messages';
+  _path = _path.replace('{' + 'queueId' + '}', encodeURIComponent(String(queueId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -459,23 +459,23 @@ export async function getVoicemailSearch(client, q64, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, signal } = options || {};
-  const path = '/api/v2/voicemail/search';
+  const _path = '/api/v2/voicemail/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (q64 !== undefined && q64 !== null) {
-    query.set('q64', String(q64));
+    _query.set('q64', String(q64));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -491,16 +491,16 @@ export async function getVoicemailUserMailbox(client, userId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/voicemail/users/{userId}/mailbox';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/voicemail/users/{userId}/mailbox';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -516,22 +516,22 @@ export async function getVoicemailUserMessages(client, userId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { pageSize, pageNumber, signal } = options || {};
-  let path = '/api/v2/voicemail/users/{userId}/messages';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/voicemail/users/{userId}/messages';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (pageSize !== undefined && pageSize !== null) {
-    query.set('pageSize', String(pageSize));
+    _query.set('pageSize', String(pageSize));
   }
   if (pageNumber !== undefined && pageNumber !== null) {
-    query.set('pageNumber', String(pageNumber));
+    _query.set('pageNumber', String(pageNumber));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -572,16 +572,16 @@ export async function getVoicemailUserpolicy(client, userId, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/voicemail/userpolicies/{userId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/voicemail/userpolicies/{userId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -598,16 +598,16 @@ export async function patchVoicemailGroupPolicy(client, groupId, body, options =
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/voicemail/groups/{groupId}/policy';
-  path = path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
+  let _path = '/api/v2/voicemail/groups/{groupId}/policy';
+  _path = _path.replace('{' + 'groupId' + '}', encodeURIComponent(String(groupId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -624,15 +624,15 @@ export async function patchVoicemailMePolicy(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/voicemail/me/policy';
+  const _path = '/api/v2/voicemail/me/policy';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -652,16 +652,16 @@ export async function patchVoicemailMessage(client, messageId, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/voicemail/messages/{messageId}';
-  path = path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
+  let _path = '/api/v2/voicemail/messages/{messageId}';
+  _path = _path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -679,16 +679,16 @@ export async function patchVoicemailUserpolicy(client, userId, body, options = {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/voicemail/userpolicies/{userId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/voicemail/userpolicies/{userId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PATCH', path, {
-    query,
-    headers,
+  return client.request('PATCH', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -705,15 +705,15 @@ export async function postVoicemailMessages(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/voicemail/messages';
+  const _path = '/api/v2/voicemail/messages';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -730,15 +730,15 @@ export async function postVoicemailSearch(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/voicemail/search';
+  const _path = '/api/v2/voicemail/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -758,16 +758,16 @@ export async function putVoicemailMessage(client, messageId, body, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/voicemail/messages/{messageId}';
-  path = path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
+  let _path = '/api/v2/voicemail/messages/{messageId}';
+  _path = _path.replace('{' + 'messageId' + '}', encodeURIComponent(String(messageId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -784,15 +784,15 @@ export async function putVoicemailPolicy(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/voicemail/policy';
+  const _path = '/api/v2/voicemail/policy';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -810,16 +810,16 @@ export async function putVoicemailUserpolicy(client, userId, body, options = {})
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  let path = '/api/v2/voicemail/userpolicies/{userId}';
-  path = path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
+  let _path = '/api/v2/voicemail/userpolicies/{userId}';
+  _path = _path.replace('{' + 'userId' + '}', encodeURIComponent(String(userId)));
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('PUT', path, {
-    query,
-    headers,
+  return client.request('PUT', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });

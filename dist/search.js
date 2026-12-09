@@ -11,18 +11,18 @@ export async function getDocumentationGknSearch(client, q64, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/documentation/gkn/search';
+  const _path = '/api/v2/documentation/gkn/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (q64 !== undefined && q64 !== null) {
-    query.set('q64', String(q64));
+    _query.set('q64', String(q64));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -38,18 +38,18 @@ export async function getDocumentationSearch(client, q64, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/documentation/search';
+  const _path = '/api/v2/documentation/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (q64 !== undefined && q64 !== null) {
-    query.set('q64', String(q64));
+    _query.set('q64', String(q64));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -65,26 +65,26 @@ export async function getSearch(client, q64, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, profile, signal } = options || {};
-  const path = '/api/v2/search';
+  const _path = '/api/v2/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (q64 !== undefined && q64 !== null) {
-    query.set('q64', String(q64));
+    _query.set('q64', String(q64));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (profile !== undefined && profile !== null) {
-    query.set('profile', String(profile));
+    _query.set('profile', String(profile));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -100,26 +100,26 @@ export async function getSearchSuggest(client, q64, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { expand, profile, signal } = options || {};
-  const path = '/api/v2/search/suggest';
+  const _path = '/api/v2/search/suggest';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (q64 !== undefined && q64 !== null) {
-    query.set('q64', String(q64));
+    _query.set('q64', String(q64));
   }
   if (Array.isArray(expand)) {
     for (const item of expand) {
-      if (item !== undefined && item !== null) query.append('expand', String(item));
+      if (item !== undefined && item !== null) _query.append('expand', String(item));
     }
   }
   if (profile !== undefined && profile !== null) {
-    query.set('profile', String(profile));
+    _query.set('profile', String(profile));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('GET', path, {
-    query,
-    headers,
+  return client.request('GET', _path, {
+    query: _query,
+    headers: _headers,
     signal,
   });
 }
@@ -135,15 +135,15 @@ export async function postDocumentationGknSearch(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/documentation/gkn/search';
+  const _path = '/api/v2/documentation/gkn/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -160,15 +160,15 @@ export async function postDocumentationSearch(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/documentation/search';
+  const _path = '/api/v2/documentation/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -185,18 +185,18 @@ export async function postSearch(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { profile, signal } = options || {};
-  const path = '/api/v2/search';
+  const _path = '/api/v2/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (profile !== undefined && profile !== null) {
-    query.set('profile', String(profile));
+    _query.set('profile', String(profile));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -213,18 +213,18 @@ export async function postSearchSuggest(client, body, options = {}) {
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { profile, signal } = options || {};
-  const path = '/api/v2/search/suggest';
+  const _path = '/api/v2/search/suggest';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
   if (profile !== undefined && profile !== null) {
-    query.set('profile', String(profile));
+    _query.set('profile', String(profile));
   }
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
@@ -241,15 +241,15 @@ export async function postSpeechandtextanalyticsTranscriptsSearch(client, body, 
     throw new TypeError('Expected a GenesysPKCEClient instance');
   }
   const { signal } = options || {};
-  const path = '/api/v2/speechandtextanalytics/transcripts/search';
+  const _path = '/api/v2/speechandtextanalytics/transcripts/search';
 
-  const query = new URLSearchParams();
+  const _query = new URLSearchParams();
 
-  const headers = {};
+  const _headers = {};
 
-  return client.request('POST', path, {
-    query,
-    headers,
+  return client.request('POST', _path, {
+    query: _query,
+    headers: _headers,
     body,
     signal,
   });
