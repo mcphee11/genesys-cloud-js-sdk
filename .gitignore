@@ -37,3 +37,4 @@ build.sh
 index.html
 code.js
 swagger.json
+local/*
