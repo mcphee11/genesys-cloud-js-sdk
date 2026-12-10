@@ -26,7 +26,9 @@ Genesys Cloud Official Platform SDK:
 `v261.0.0 - Size 1,739KB - 1 file`
 
 My Genesys Cloud SDK:
-`v0.1.0 - Size 
+`v0.1.0 - Size 'client.min.js': 11.1KB, 'users.min.js': 42.8KB - file for each group`
+
+While the Official SDK loads well i more often then not only need a few items so individual files makes it much smaller but more so support for OOTB 429 handling and 'AllPages' additional support makes it easier to use.
 
 ## Installing:
 
