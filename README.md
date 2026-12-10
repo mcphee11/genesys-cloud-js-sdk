@@ -21,6 +21,13 @@ The below features are baked into the SDK and you don't need to worry about impl
 - Automatic MaxRetries (default 4)
 - Additional `AllPages` Function to allow the SDK to do paging and return a concat response entity
 
+In my testing the below results are from my linux machine serving the min.js files to the browser:
+Genesys Cloud Official Platform SDK: 
+`v261.0.0 - Size 1,739KB - 1 file`
+
+My Genesys Cloud SDK:
+`v0.1.0 - Size 
+
 ## Installing:
 
 To use this SDK in a direct .js file:
