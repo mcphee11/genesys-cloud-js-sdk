@@ -30,13 +30,16 @@ type Operation struct {
 }
 
 type Parameter struct {
-	Name     string  `json:"name"`
-	In       string  `json:"in"` // "path", "query", "body", "header"
-	Required bool    `json:"required"`
-	Type     string  `json:"type"`
-	Format   string  `json:"format"`
-	Schema   *Schema `json:"schema"`
-	Items    *Items  `json:"items"`
+	Name        string  `json:"name"`
+	In          string  `json:"in"` // "path", "query", "body", "header"
+	Required    bool    `json:"required"`
+	Type        string  `json:"type"`
+	Format      string  `json:"format"`
+	Description string  `json:"description"`
+	Enum        []any   `json:"enum"`
+	Default     any     `json:"default"`
+	Schema      *Schema `json:"schema"`
+	Items       *Items  `json:"items"`
 }
 
 type Response struct {
@@ -48,6 +51,11 @@ type Schema struct {
 	Ref                  string                `json:"$ref"`
 	Type                 string                `json:"type"`
 	Format               string                `json:"format"`
+	Description          string                `json:"description"`
+	Default              any                   `json:"default"`
+	ReadOnly             bool                  `json:"readOnly"`
+	Minimum              *float64              `json:"minimum"`
+	Maximum              *float64              `json:"maximum"`
 	Items                *Schema               `json:"items"`
 	Properties           map[string]Schema     `json:"properties"`
 	Required             []string              `json:"required"`
@@ -79,6 +87,7 @@ type Items struct {
 	Type   string `json:"type"`
 	Format string `json:"format"`
 	Ref    string `json:"$ref"`
+	Enum   []any  `json:"enum"`
 }
 
 // --- Intermediate Model for JS + DTS Templates ---
@@ -97,6 +106,7 @@ type ParamData struct {
 	TSType   string
 	IsArray  bool
 	Required bool
+	DocLines []string
 }
 
 type OptionFieldData struct {
@@ -105,6 +115,7 @@ type OptionFieldData struct {
 	WireName string
 	TSType   string
 	IsArray  bool
+	DocLines []string
 }
 
 type EndpointData struct {
@@ -116,9 +127,11 @@ type EndpointData struct {
 	OptionFields        []OptionFieldData
 	HasBody             bool
 	BodyTSType          string
+	BodyDoc             []string
 	HasReturn           bool
 	ReturnRefName       string
 	ReturnTSType        string
+	ReturnDoc           []string
 	DocLines            []string
 	Deprecated          bool
 	Paged               *PagedData
@@ -128,10 +141,12 @@ type TSPropertyData struct {
 	Name     string
 	Optional bool
 	TSType   string
+	DocLines []string
 }
 
 type TSInterfaceData struct {
 	Name       string
+	DocLines   []string
 	Properties []TSPropertyData
 }
 
@@ -373,16 +388,26 @@ func buildEndpoint(method, path string, op Operation, defs map[string]Schema) (E
 	for _, p := range op.Parameters {
 		switch p.In {
 		case "path":
+			tsType := swaggerPrimitiveToTS(p.Type, p.Format)
+			if u := enumUnion(p.Enum); u != "" && p.Type == "string" {
+				tsType = u
+			}
 			ep.PathParams = append(ep.PathParams, ParamData{
 				JSName:   safeJSParamName(p.Name, usedParams),
 				WireName: p.Name,
-				TSType:   swaggerPrimitiveToTS(p.Type, p.Format),
+				TSType:   tsType,
 				IsArray:  p.Type == "array",
 				Required: true,
+				DocLines: paramDocLines(p),
 			})
 		case "query":
 			isArray := p.Type == "array"
 			tsType := swaggerPrimitiveToTS(p.Type, p.Format)
+			if !isArray && p.Type == "string" {
+				if u := enumUnion(p.Enum); u != "" {
+					tsType = u
+				}
+			}
 			if isArray {
 				elemTS := "unknown"
 				if p.Items != nil {
@@ -392,9 +417,18 @@ func buildEndpoint(method, path string, op Operation, defs map[string]Schema) (E
 						elemTS = sanitizeTSIdent(refName)
 					} else {
 						elemTS = swaggerPrimitiveToTS(p.Items.Type, p.Items.Format)
+						if p.Items.Type == "string" {
+							if u := enumUnion(p.Items.Enum); u != "" {
+								elemTS = "(" + u + ")"
+							}
+						}
 					}
 				}
 				tsType = elemTS + "[]"
+			}
+			docs := paramDocLines(p)
+			if isArray && p.Items != nil && len(p.Enum) == 0 {
+				docs = appendEnumLines(docs, p.Items.Enum)
 			}
 			if p.Required {
 				ep.RequiredQueryParams = append(ep.RequiredQueryParams, ParamData{
@@ -403,6 +437,7 @@ func buildEndpoint(method, path string, op Operation, defs map[string]Schema) (E
 					TSType:   tsType,
 					IsArray:  isArray,
 					Required: true,
+					DocLines: docs,
 				})
 			} else {
 				ep.OptionFields = append(ep.OptionFields, OptionFieldData{
@@ -411,19 +446,26 @@ func buildEndpoint(method, path string, op Operation, defs map[string]Schema) (E
 					WireName: p.Name,
 					TSType:   tsType,
 					IsArray:  isArray,
+					DocLines: docs,
 				})
 			}
 		case "header":
+			tsType := swaggerPrimitiveToTS(p.Type, p.Format)
+			if u := enumUnion(p.Enum); u != "" && p.Type == "string" {
+				tsType = u
+			}
 			ep.OptionFields = append(ep.OptionFields, OptionFieldData{
 				Kind:     "header",
 				JSName:   safeJSOptionName(p.Name, usedOpts),
 				WireName: p.Name,
-				TSType:   swaggerPrimitiveToTS(p.Type, p.Format),
+				TSType:   tsType,
+				DocLines: paramDocLines(p),
 			})
 		case "body":
 			if p.Schema != nil {
 				ep.HasBody = true
 				ep.BodyTSType = resolveSchemaTSType(p.Schema, defs, usedDefs)
+				ep.BodyDoc = buildDocLines("", p.Description)
 			}
 		}
 	}
@@ -434,6 +476,7 @@ func buildEndpoint(method, path string, op Operation, defs map[string]Schema) (E
 			ep.ReturnRefName = refToName(schema.Ref)
 		}
 		ep.ReturnTSType = resolveSchemaTSType(schema, defs, usedDefs)
+		ep.ReturnDoc = buildDocLines("", selectSuccessDescription(op.Responses))
 	} else {
 		ep.ReturnTSType = "void"
 	}
@@ -543,6 +586,7 @@ func buildTSInterfaces(defNames map[string]bool, defs map[string]Schema) []TSInt
 
 		out = append(out, TSInterfaceData{
 			Name:       sanitizeTSIdent(defName),
+			DocLines:   buildDocLines("", schema.Description),
 			Properties: props,
 		})
 	}
@@ -598,6 +642,7 @@ func collectTSProperties(s Schema, defs map[string]Schema, reqSet map[string]boo
 			Name:     formattedKey,
 			Optional: !reqSet[propName],
 			TSType:   tsType,
+			DocLines: schemaDocLines(propSchema),
 		}
 	}
 }
@@ -668,6 +713,8 @@ func sanitizeTSIdent(raw string) string {
 	return res
 }
 
+// --- Documentation helpers ---
+
 func buildDocLines(summary, description string) []string {
 	s := strings.TrimSpace(summary)
 	d := strings.TrimSpace(description)
@@ -708,6 +755,73 @@ func buildDocLines(summary, description string) []string {
 		prevBlank = false
 	}
 
+	// drop a trailing blank line
+	for len(lines) > 0 && lines[len(lines)-1] == "" {
+		lines = lines[:len(lines)-1]
+	}
+
+	return lines
+}
+
+func escapeDoc(s string) string {
+	return strings.ReplaceAll(s, "*/", "* /")
+}
+
+func stringEnumValues(enum []any) []string {
+	var vals []string
+	for _, ev := range enum {
+		if es, ok := ev.(string); ok && es != "" {
+			vals = append(vals, es)
+		}
+	}
+	return vals
+}
+
+// enumUnion returns a TS string-literal union for small string enums, else "".
+func enumUnion(enum []any) string {
+	vals := stringEnumValues(enum)
+	if len(vals) == 0 || len(vals) > 12 {
+		return ""
+	}
+	lits := make([]string, len(vals))
+	for i, v := range vals {
+		lits[i] = fmt.Sprintf("%q", v)
+	}
+	return strings.Join(lits, " | ")
+}
+
+func appendEnumLines(lines []string, enum []any) []string {
+	vals := stringEnumValues(enum)
+	if len(vals) == 0 {
+		return lines
+	}
+	return append(lines, escapeDoc("Allowed values: "+strings.Join(vals, ", ")))
+}
+
+func paramDocLines(p Parameter) []string {
+	lines := buildDocLines("", p.Description)
+	lines = appendEnumLines(lines, p.Enum)
+	if p.Default != nil {
+		lines = append(lines, escapeDoc(fmt.Sprintf("Default: %v", p.Default)))
+	}
+	return lines
+}
+
+func schemaDocLines(s Schema) []string {
+	lines := buildDocLines("", s.Description)
+	lines = appendEnumLines(lines, s.Enum)
+	if s.Default != nil {
+		lines = append(lines, escapeDoc(fmt.Sprintf("Default: %v", s.Default)))
+	}
+	if s.Minimum != nil {
+		lines = append(lines, fmt.Sprintf("Minimum: %v", *s.Minimum))
+	}
+	if s.Maximum != nil {
+		lines = append(lines, fmt.Sprintf("Maximum: %v", *s.Maximum))
+	}
+	if s.ReadOnly {
+		lines = append(lines, "@readonly")
+	}
 	return lines
 }
 
@@ -729,6 +843,25 @@ func selectSuccessSchema(responses map[string]Response) *Schema {
 		return responses[extra[0]].Schema
 	}
 	return nil
+}
+
+func selectSuccessDescription(responses map[string]Response) string {
+	for _, code := range []string{"200", "201", "202", "206", "207"} {
+		if resp, ok := responses[code]; ok && resp.Schema != nil {
+			return resp.Description
+		}
+	}
+	var extra []string
+	for code, resp := range responses {
+		if strings.HasPrefix(code, "2") && resp.Schema != nil {
+			extra = append(extra, code)
+		}
+	}
+	sort.Strings(extra)
+	if len(extra) > 0 {
+		return responses[extra[0]].Description
+	}
+	return ""
 }
 
 func refToName(ref string) string {
@@ -855,8 +988,21 @@ func isJSReservedWord(s string) bool {
 	}
 }
 
+// join concatenates non-empty doc lines onto one line.
+func joinDoc(lines []string, sep string) string {
+	parts := make([]string, 0, len(lines))
+	for _, l := range lines {
+		if strings.TrimSpace(l) != "" {
+			parts = append(parts, l)
+		}
+	}
+	return strings.Join(parts, sep)
+}
+
 func renderToFile(path, tmplText string, data any) error {
-	tmpl, err := template.New("jsgen").Parse(tmplText)
+	tmpl, err := template.New("jsgen").Funcs(template.FuncMap{
+		"join": joinDoc,
+	}).Parse(tmplText)
 	if err != nil {
 		return err
 	}
@@ -1793,22 +1939,51 @@ export async function {{ $ep.Paged.FuncName }}(client, {{ range $ep.PathParams }
 
 const moduleDTSTmpl = `import type { GenesysPKCEClient } from './client.js';
 {{ range .Interfaces }}
+{{- if .DocLines }}
+/**
+{{- range .DocLines }}
+ * {{ . }}
+{{- end }}
+ */
+{{- end }}
 export interface {{ .Name }} {
 {{- range .Properties }}
+{{- if .DocLines }}
+  /**
+{{- range .DocLines }}
+   * {{ . }}
+{{- end }}
+   */
+{{- end }}
   {{ .Name }}{{ if .Optional }}?{{ end }}: {{ .TSType }};
 {{- end }}
 }
 {{ end }}{{ range .Endpoints }}{{ $ep := . }}
+/** Options for {@link {{ $ep.FuncName }}}. */
 export interface {{ $ep.FuncName }}Options {
 {{- range $ep.OptionFields }}
+{{- if .DocLines }}
+  /**
+{{- range .DocLines }}
+   * {{ . }}
+{{- end }}
+   */
+{{- end }}
   {{ .JSName }}?: {{ .TSType }};
 {{- end }}
+  /** Abort signal to cancel the request. */
   signal?: AbortSignal;
 }
 
+/**
+ * {{ $ep.FuncName }} calls the {{ $ep.Method }} {{ $ep.Path }} endpoint.{{ with $ep.DocLines }} {{ index . 0 }}{{ end }}
+{{- range $i, $l := $ep.DocLines }}{{ if gt $i 0 }}
+ * {{ $l }}
+{{- end }}{{ end }}
 {{- if $ep.Deprecated }}
-/** @deprecated */
+ * @deprecated
 {{- end }}
+ */
 export declare function {{ $ep.FuncName }}(
   client: GenesysPKCEClient,
 {{- range $ep.PathParams }}
@@ -1822,9 +1997,16 @@ export declare function {{ $ep.FuncName }}(
 {{- end }}
   options?: {{ $ep.FuncName }}Options
 ): Promise<{{ $ep.ReturnTSType }}>;
-{{ if $ep.Paged }}{{- if $ep.Deprecated }}
-/** @deprecated */
+{{ if $ep.Paged }}
+/**
+ * {{ $ep.Paged.FuncName }} calls the {{ $ep.Method }} {{ $ep.Path }} endpoint for every page and returns all entities.{{ with $ep.DocLines }} {{ index . 0 }}{{ end }}
+{{- range $i, $l := $ep.DocLines }}{{ if gt $i 0 }}
+ * {{ $l }}
+{{- end }}{{ end }}
+{{- if $ep.Deprecated }}
+ * @deprecated
 {{- end }}
+ */
 export declare function {{ $ep.Paged.FuncName }}(
   client: GenesysPKCEClient,
 {{- range $ep.PathParams }}
