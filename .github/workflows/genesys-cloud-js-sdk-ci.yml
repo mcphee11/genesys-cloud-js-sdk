@@ -9,6 +9,10 @@ on:
         description: "Run check/codegen/minify without pushing tags, pages or releases"
         type: boolean
         default: true
+      dot_release:
+        description: "Dot release: force a rebuild even if swagger is unchanged and bump the patch number (v0.1.0 -> v0.1.1)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -40,6 +44,7 @@ jobs:
         id: check_header
         env:
           SWAGGER_URL: "https://api.mypurecloud.com/api/v2/docs/swagger"
+          DOT_RELEASE: ${{ github.event_name == 'workflow_dispatch' && inputs.dot_release }}
         run: |
           HEADERS=$(curl -sfIL --retry 3 "$SWAGGER_URL" | tr -d '\r')
           BUILD_VERSION=$(echo "$HEADERS" | awk -F': ' 'tolower($1)=="x-amz-meta-pubapi-build-version" {print $2}' | tail -n1)
@@ -59,9 +64,14 @@ jobs:
           echo "Current build version: $BUILD_VERSION (built: $BUILD_TIME, etag: $ETAG)"
           echo "Last recorded version: $LAST_VERSION"
 
-          if [ "$BUILD_VERSION" != "$LAST_VERSION" ]; then
+          # Always expose the current build version so a dot release records it too
+          echo "build_version=$BUILD_VERSION" >> "$GITHUB_OUTPUT"
+
+          if [ "$DOT_RELEASE" = "true" ]; then
+            echo "Dot release requested: forcing rebuild"
             echo "changed=true" >> "$GITHUB_OUTPUT"
-            echo "build_version=$BUILD_VERSION" >> "$GITHUB_OUTPUT"
+          elif [ "$BUILD_VERSION" != "$LAST_VERSION" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           else
             echo "changed=false" >> "$GITHUB_OUTPUT"
           fi
@@ -120,6 +130,7 @@ jobs:
         if: steps.gate.outputs.publish == 'true'
         env:
           BUILD_VERSION: ${{ steps.check_header.outputs.build_version }}
+          DOT_RELEASE: ${{ github.event_name == 'workflow_dispatch' && inputs.dot_release }}
         run: |
           echo "$BUILD_VERSION" > .swagger-build-version
 
@@ -129,9 +140,17 @@ jobs:
           else
             CLEAN_TAG="${LATEST_TAG#v}"
             IFS='.' read -r MAJOR MINOR PATCH <<< "$CLEAN_TAG"
-            NEXT_MINOR=$((MINOR + 1))
-            NEXT_TAG="v${MAJOR}.${NEXT_MINOR}.0"
+            if [ "$DOT_RELEASE" = "true" ]; then
+              # Dot release: v0.1.0 -> v0.1.1
+              NEXT_PATCH=$((PATCH + 1))
+              NEXT_TAG="v${MAJOR}.${MINOR}.${NEXT_PATCH}"
+            else
+              # Swagger change: v0.1.1 -> v0.2.0
+              NEXT_MINOR=$((MINOR + 1))
+              NEXT_TAG="v${MAJOR}.${NEXT_MINOR}.0"
+            fi
           fi
+          echo "Latest tag: ${LATEST_TAG:-none} -> next tag: $NEXT_TAG (dot release: $DOT_RELEASE)"
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
